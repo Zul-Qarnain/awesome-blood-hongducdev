@@ -1,0 +1,1161 @@
+{
+ "project": "awesome-blood",
+ "repo": "https://github.com/hongducdev/awesome-blood",
+ "sections": [
+  {
+   "key": "Official",
+   "en": "Official (Anomaly)",
+   "vi": "Chính thức (Anomaly)",
+   "count": 20
+  },
+  {
+   "key": "learning",
+   "en": "Learning",
+   "vi": "Học Blood",
+   "count": 6
+  },
+  {
+   "key": "editors",
+   "en": "Editors and IDEs",
+   "vi": "Editor và IDE",
+   "count": 3
+  },
+  {
+   "key": "tools",
+   "en": "Developer tools",
+   "vi": "Công cụ cho dev",
+   "count": 14
+  },
+  {
+   "key": "libraries",
+   "en": "Libraries",
+   "vi": "Thư viện",
+   "count": 37
+  },
+  {
+   "key": "db",
+   "en": "Databases and storage",
+   "vi": "Cơ sở dữ liệu và lưu trữ",
+   "count": 3
+  },
+  {
+   "key": "net",
+   "en": "Networking and infrastructure",
+   "vi": "Mạng và hạ tầng",
+   "count": 3
+  },
+  {
+   "key": "desktop",
+   "en": "Desktop apps",
+   "vi": "App desktop",
+   "count": 12
+  },
+  {
+   "key": "mobile",
+   "en": "Mobile apps",
+   "vi": "App mobile",
+   "count": 3
+  },
+  {
+   "key": "web",
+   "en": "Web apps and browsers",
+   "vi": "App web và trình duyệt",
+   "count": 3
+  },
+  {
+   "key": "games",
+   "en": "Games, graphics and media",
+   "vi": "Game, đồ hoạ và media",
+   "count": 14
+  },
+  {
+   "key": "ai",
+   "en": "AI and agents",
+   "vi": "AI và agent",
+   "count": 16
+  },
+  {
+   "key": "bench",
+   "en": "Benchmarks and performance",
+   "vi": "Benchmark và hiệu năng",
+   "count": 3
+  },
+  {
+   "key": "packaging",
+   "en": "Packaging and distributions",
+   "vi": "Đóng gói và phân phối",
+   "count": 4
+  },
+  {
+   "key": "community",
+   "en": "Community and trackers",
+   "vi": "Cộng đồng và tracker",
+   "count": 4
+  },
+  {
+   "key": "other",
+   "en": "Other awesome lists",
+   "vi": "Các list awesome khác",
+   "count": 6
+  }
+ ],
+ "entries": [
+  {
+   "name": "Blood",
+   "url": "https://github.com/anomalyco/blood",
+   "en": "The language: compiler, standard library, first-party packages and apps. MIT.",
+   "vi": "Ngôn ngữ: compiler, standard library, package và app first-party. Giấy phép MIT.",
+   "section": "Official"
+  },
+  {
+   "name": "blood-lang.org",
+   "url": "https://blood-lang.org",
+   "en": "Official site: install, benchmarks against ripgrep, jq and Zig, and the pitch.",
+   "vi": "Trang chủ: cách cài, benchmark so với ripgrep, jq và Zig, kèm phần giới thiệu.",
+   "section": "Official"
+  },
+  {
+   "name": "Guide",
+   "url": "https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md",
+   "en": "The official guide to syntax, ownership, effects, services and packages.",
+   "vi": "Hướng dẫn chính thức về cú pháp, ownership, effect, service và package.",
+   "section": "Official"
+  },
+  {
+   "name": "Examples",
+   "url": "https://github.com/anomalyco/blood/blob/dev/examples/README.md",
+   "en": "Small runnable programs that ship with the compiler.",
+   "vi": "Các chương trình nhỏ chạy được, đi kèm compiler.",
+   "section": "Official"
+  },
+  {
+   "name": "blood guide",
+   "url": "https://github.com/anomalyco/blood/blob/dev/compiler/README.md",
+   "en": "Built into the CLI: `blood guide` explains the language, `blood guide std` the standard library.",
+   "vi": "Có sẵn trong CLI: `blood guide` giải thích ngôn ngữ, `blood guide std` giải thích standard library.",
+   "section": "Official"
+  },
+  {
+   "name": "Skills for coding agents",
+   "url": "https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md",
+   "en": "Agent-facing instructions (plus references) the maintainers give their own coding agents.",
+   "vi": "Hướng dẫn dành cho coding agent (kèm reference) mà chính maintainer dùng cho agent của họ.",
+   "section": "Official"
+  },
+  {
+   "name": "llms.txt",
+   "url": "https://blood-lang.org/llms.txt",
+   "en": "One-file onboarding for LLMs: install, editors, checked examples.",
+   "vi": "File onboarding cho LLM: cách cài, editor, ví dụ đã kiểm chứng.",
+   "section": "Official"
+  },
+  {
+   "name": "Changelog",
+   "url": "https://blood-lang.org/changelog",
+   "en": "Release notes; the language still breaks between versions (pre-alpha).",
+   "vi": "Ghi chú phát hành; ngôn ngữ vẫn thay đổi phá vỡ tương thích giữa các bản (tiền-alpha).",
+   "section": "Official"
+  },
+  {
+   "name": "Releases",
+   "url": "https://github.com/anomalyco/blood/releases",
+   "en": "Prebuilt compilers for macOS (Apple Silicon), Linux x86-64/arm64, and Windows (experimental).",
+   "vi": "Compiler dựng sẵn cho macOS (Apple Silicon), Linux x86-64/arm64 và Windows (thử nghiệm).",
+   "section": "Official"
+  },
+  {
+   "name": "Windows bootstrap guide",
+   "url": "https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md",
+   "en": "How the experimental Windows toolchain is put together.",
+   "vi": "Cách bộ toolchain Windows (đang thử nghiệm) được dựng nên.",
+   "section": "Official"
+  },
+  {
+   "name": "bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "en": "A code-first film studio written in Blood.",
+   "vi": "Studio làm phim theo kiểu code-first, viết bằng Blood.",
+   "section": "Official"
+  },
+  {
+   "name": "blood-watch",
+   "url": "https://github.com/anomalyco/blood-watch",
+   "en": "Tracks public Blood repositories: counts, diffs, charts, CSV/JSON downloads. Written in Blood.",
+   "vi": "Theo dõi các repo Blood công khai: số liệu, diff, biểu đồ, tải CSV/JSON. Viết bằng Blood.",
+   "section": "Official"
+  },
+  {
+   "name": "blood-benchmarks",
+   "url": "https://github.com/anomalyco/blood-benchmarks",
+   "en": "Reproducible, zero-unsafe benchmarks against Rust, C, C++, Go, Zig and Rattle.",
+   "vi": "Benchmark tái lập được, zero-unsafe, so với Rust, C, C++, Go, Zig và Rattle.",
+   "section": "Official"
+  },
+  {
+   "name": "thorn",
+   "url": "https://github.com/anomalyco/thorn",
+   "en": "Package manager and build system with JavaScript recipes, written in Blood.",
+   "vi": "Package manager kiêm build system với recipe viết bằng JavaScript, viết bằng Blood.",
+   "section": "Official"
+  },
+  {
+   "name": "thorn-packages",
+   "url": "https://github.com/anomalyco/thorn-packages",
+   "en": "The default package registry for thorn.",
+   "vi": "Registry package mặc định của thorn.",
+   "section": "Official"
+  },
+  {
+   "name": "casket",
+   "url": "https://github.com/anomalyco/casket",
+   "en": "Native build isolation for Linux and macOS, written in Blood.",
+   "vi": "Cô lập môi trường build native cho Linux và macOS, viết bằng Blood.",
+   "section": "Official"
+  },
+  {
+   "name": "bpack",
+   "url": "https://github.com/anomalyco/bpack",
+   "en": "Build Linux OCI images straight from Dockerfiles in Blood, no Docker or daemon.",
+   "vi": "Dựng image OCI cho Linux thẳng từ Dockerfile bằng Blood, không cần Docker hay daemon.",
+   "section": "Official"
+  },
+  {
+   "name": "tree-sitter-blood",
+   "url": "https://github.com/anomalyco/tree-sitter-blood",
+   "en": "Tree-sitter grammar for Blood (generated parser mirror of the editor tooling).",
+   "vi": "Grammar Tree-sitter cho Blood (bản parser sinh tự động, mirror của phần editor).",
+   "section": "Official"
+  },
+  {
+   "name": "blood-textmate",
+   "url": "https://github.com/anomalyco/blood-textmate",
+   "en": "TextMate grammar (source.blood) used by the VS Code and Sublime packages.",
+   "vi": "Grammar TextMate (source.blood) dùng cho package VS Code và Sublime.",
+   "section": "Official"
+  },
+  {
+   "name": "homebrew-tap",
+   "url": "https://github.com/anomalyco/homebrew-tap",
+   "en": "Homebrew tap for installing Blood on macOS.",
+   "vi": "Homebrew tap để cài Blood trên macOS.",
+   "section": "Official"
+  },
+  {
+   "name": "bloodlings",
+   "url": "https://github.com/mcncl/bloodlings",
+   "en": "A guided tour of the language by fixing small broken programs.",
+   "vi": "Học ngôn ngữ theo kiểu hướng dẫn, sửa các chương trình nhỏ bị lỗi.",
+   "section": "learning"
+  },
+  {
+   "name": "bloodbath",
+   "url": "https://github.com/akshat-OwO/bloodbath",
+   "en": "Rustlings-style interactive exercises for Blood.",
+   "vi": "Bài tập tương tác kiểu Rustlings dành cho Blood.",
+   "section": "learning"
+  },
+  {
+   "name": "blood-by-example",
+   "url": "https://github.com/Auhely/blood-by-example",
+   "en": "Runnable examples, tests and exercises, in English and Spanish.",
+   "vi": "Ví dụ chạy được, test và bài tập, bằng tiếng Anh và Tây Ban Nha.",
+   "section": "learning"
+  },
+  {
+   "name": "blood-samples",
+   "url": "https://github.com/closetheloop-dev/blood-samples",
+   "en": "Sample programs written for TypeScript and Rust developers.",
+   "vi": "Chương trình mẫu viết cho dev TypeScript và Rust.",
+   "section": "learning"
+  },
+  {
+   "name": "paint2blood",
+   "url": "https://github.com/haalp/paint2blood",
+   "en": "Port Python, Go, TypeScript and Rust code to Blood function by function; checks and benchmarks each one.",
+   "vi": "Chuyển code Python, Go, TypeScript, Rust sang Blood từng hàm một; kiểm và benchmark từng hàm.",
+   "section": "learning"
+  },
+  {
+   "name": "blood-anything",
+   "url": "https://github.com/QromaDigital/blood-anything",
+   "en": "Port TypeScript, Python, Java, Kotlin or C to Blood one piece at a time, verified against the original.",
+   "vi": "Chuyển TypeScript, Python, Java, Kotlin hay C sang Blood từng phần, đối chiếu với bản gốc.",
+   "section": "learning"
+  },
+  {
+   "name": "Editor setup (official)",
+   "url": "https://github.com/anomalyco/blood/blob/dev/editors/README.md",
+   "en": "Highlighting and setup for VS Code/Cursor/Windsurf/VSCodium, Zed, Neovim and Sublime Text.",
+   "vi": "Highlight và cách cài cho VS Code/Cursor/Windsurf/VSCodium, Zed, Neovim và Sublime Text.",
+   "section": "editors"
+  },
+  {
+   "name": "snav",
+   "url": "https://github.com/m7b-io/snav",
+   "en": "Interactive symbol finder for Blood projects.",
+   "vi": "Tìm symbol tương tác cho project Blood.",
+   "section": "editors"
+  },
+  {
+   "name": "bliggity",
+   "url": "https://github.com/Den1zzDev/bliggity",
+   "en": "Unofficial rewrite of ziggity: zero-subprocess Git reads for Blood tooling.",
+   "vi": "Bản viết lại (không chính thức) của ziggity: đọc Git không cần subprocess cho tool Blood.",
+   "section": "editors"
+  },
+  {
+   "name": "bandage",
+   "url": "https://github.com/anveld-dev/bandage",
+   "en": "Finds dead code, unused dependencies, import cycles, duplicated code and tangled functions in Blood workspaces.",
+   "vi": "Tìm code chết, dependency không dùng, vòng import, code lặp và hàm rối trong workspace Blood.",
+   "section": "tools"
+  },
+  {
+   "name": "bloodfmt",
+   "url": "https://github.com/devalade/bloodfmt",
+   "en": "A source formatter for Blood, written in Blood.",
+   "vi": "Formatter mã nguồn Blood, viết bằng Blood.",
+   "section": "tools"
+  },
+  {
+   "name": "krew",
+   "url": "https://github.com/crqch/krew",
+   "en": "A preprocessor for the Blood language, written in Blood.",
+   "vi": "Preprocessor cho ngôn ngữ Blood, viết bằng Blood.",
+   "section": "tools"
+  },
+  {
+   "name": "blood-scanner",
+   "url": "https://github.com/hashgraph-online/blood-scanner",
+   "en": "Static security scanner and trust scoring for Blood projects.",
+   "vi": "Scanner bảo mật tĩnh và chấm điểm tin cậy cho project Blood.",
+   "section": "tools"
+  },
+  {
+   "name": "pathogen",
+   "url": "https://github.com/drj613/pathogen",
+   "en": "Mutation testing for Blood.",
+   "vi": "Mutation testing cho Blood.",
+   "section": "tools"
+  },
+  {
+   "name": "typ0",
+   "url": "https://github.com/galfrevn/typ0",
+   "en": "Aiming to be the smallest, fastest terminal coding agent.",
+   "vi": "Hướng tới là terminal coding agent nhỏ và nhanh nhất.",
+   "section": "tools"
+  },
+  {
+   "name": "Term1zz",
+   "url": "https://github.com/Den1zzDev/Term1zz",
+   "en": "Terminal environment manager and dotfile orchestrator for Linux and macOS, built on batatui.",
+   "vi": "Quản lý môi trường terminal và dotfile cho Linux/macOS, dựng trên batatui.",
+   "section": "tools"
+  },
+  {
+   "name": "bpip",
+   "url": "https://github.com/tryalan-ai/bpip",
+   "en": "Drop-in pip implementation: single ~3.7 MB binary, claims 1.5-7.1x faster than uv.",
+   "vi": "Bản pip thay thế trực tiếp: một binary ~3,7 MB, tác giả nói nhanh hơn uv 1,5-7,1 lần.",
+   "section": "tools"
+  },
+  {
+   "name": "uv-blood",
+   "url": "https://github.com/wired-layer-co-labs/uv-blood",
+   "en": "A rewrite of uv in Blood.",
+   "vi": "Bản viết lại của uv bằng Blood.",
+   "section": "tools"
+  },
+  {
+   "name": "gush",
+   "url": "https://github.com/Grandbusta/gush",
+   "en": "Drop-in npm replacement that installs from a shared store using the same package-lock.",
+   "vi": "Bản thay thế npm: cài từ store dùng chung, đọc đúng package-lock cũ.",
+   "section": "tools"
+  },
+  {
+   "name": "uq",
+   "url": "https://github.com/kaumnen/uq",
+   "en": "Fast command-line processor for YAML, JSON, XML, TOML and more.",
+   "vi": "Xử lý YAML, JSON, XML, TOML và hơn nữa ngay trên command line.",
+   "section": "tools"
+  },
+  {
+   "name": "bgron",
+   "url": "https://github.com/vzkn/bgron",
+   "en": "Gron rewritten in Blood: make JSON greppable, author reports ~27x faster.",
+   "vi": "Gron viết lại bằng Blood: biến JSON thành dạng grep được, tác giả nói nhanh hơn ~27 lần.",
+   "section": "tools"
+  },
+  {
+   "name": "bh",
+   "url": "https://github.com/maria-rcks/bh",
+   "en": "The GitHub CLI as a single binary that starts instantly.",
+   "vi": "GitHub CLI (gh) đóng thành một binary, khởi động tức thì.",
+   "section": "tools"
+  },
+  {
+   "name": "slice",
+   "url": "https://github.com/Artemis-Development-Group/slice",
+   "en": "A low-memory reimplementation of Android's Soong build system.",
+   "vi": "Bản làm lại, ngốn ít RAM, của hệ thống build Soong trong Android.",
+   "section": "tools"
+  },
+  {
+   "name": "batatui",
+   "url": "https://github.com/orhun/batatui",
+   "en": "A Blood library for terminal UIs — a rewrite of Ratatui.",
+   "vi": "Thư viện làm terminal UI cho Blood — bản viết lại của Ratatui.",
+   "section": "libraries"
+  },
+  {
+   "name": "hyper-blood",
+   "url": "https://github.com/tunnckoCoreHQ/hyper-blood",
+   "en": "Web framework: write an API once, get server, OpenAPI, MCP server and auth.",
+   "vi": "Web framework: viết API một lần, có server, OpenAPI, MCP server và auth.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-oath",
+   "url": "https://github.com/baronunread/blood-oath",
+   "en": "Accounts and sign-in for Blood apps.",
+   "vi": "Tài khoản và đăng nhập cho app Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "spatter",
+   "url": "https://github.com/rvcas/spatter",
+   "en": "A Drizzle-like type-safe SQL query builder.",
+   "vi": "Query builder SQL type-safe theo kiểu Drizzle.",
+   "section": "libraries"
+  },
+  {
+   "name": "hemocharts",
+   "url": "https://github.com/fcaravaca/hemocharts",
+   "en": "Data visualization with a zero-dependency core: 35 chart types, spatial and streaming layouts.",
+   "vi": "Vẽ dữ liệu với core không phụ thuộc: 35 loại chart, layout không gian và streaming.",
+   "section": "libraries"
+  },
+  {
+   "name": "artery",
+   "url": "https://github.com/matthewp/artery",
+   "en": "Cloudflare Workers in Blood.",
+   "vi": "Cloudflare Workers bằng Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "blade",
+   "url": "https://github.com/ryuzcorp/blade",
+   "en": "Actor durable execution: a Durable Objects runtime in Blood.",
+   "vi": "Actor durable execution: runtime Durable Objects viết bằng Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "capnp-blood",
+   "url": "https://github.com/Hebilicious/capnp-blood",
+   "en": "Cap'n Proto wire format, framing and level-1 RPC runtime.",
+   "vi": "Wire format, framing và RPC level 1 của Cap'n Proto.",
+   "section": "libraries"
+  },
+  {
+   "name": "restate-sdk-blood",
+   "url": "https://github.com/MohamedBassem/restate-sdk-blood",
+   "en": "Restate SDK for Blood, built on the shared SDK core.",
+   "vi": "SDK Restate cho Blood, dựng trên shared core của SDK.",
+   "section": "libraries"
+  },
+  {
+   "name": "s2-sdk-blood",
+   "url": "https://github.com/s2-streamstore/s2-sdk-blood",
+   "en": "Blood SDK for S2, the durable streams API.",
+   "vi": "SDK Blood cho S2, API durable streams.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-aws",
+   "url": "https://github.com/guizmaii-opensource/blood-aws",
+   "en": "Unofficial AWS SDK for Blood, generated from AWS's Smithy models.",
+   "vi": "SDK AWS (không chính thức) cho Blood, sinh từ Smithy model của AWS.",
+   "section": "libraries"
+  },
+  {
+   "name": "discord.blood",
+   "url": "https://github.com/infinitytmbots/discord.blood",
+   "en": "Discord bot library: slash commands, components, typed events.",
+   "vi": "Thư viện bot Discord: slash command, component, event có kiểu.",
+   "section": "libraries"
+  },
+  {
+   "name": "mongo.blood",
+   "url": "https://github.com/infinitytmbots/mongo.blood",
+   "en": "A MongoDB client for Blood.",
+   "vi": "Client MongoDB cho Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "humanize.blood",
+   "url": "https://github.com/infinitytmbots/humanize.blood",
+   "en": "Numbers, byte sizes, durations and times as readable text.",
+   "vi": "Đổi số, dung lượng, khoảng thời gian và thời điểm thành chữ dễ đọc.",
+   "section": "libraries"
+  },
+  {
+   "name": "slaughterhouse",
+   "url": "https://github.com/oorestisime/slaughterhouse",
+   "en": "A native ClickHouse client — no HTTP, no C.",
+   "vi": "Client ClickHouse native — không qua HTTP, không dùng C.",
+   "section": "libraries"
+  },
+  {
+   "name": "btorrent",
+   "url": "https://github.com/nexxeln/btorrent",
+   "en": "BitTorrent library in Blood.",
+   "vi": "Thư viện BitTorrent bằng Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-supercluster",
+   "url": "https://github.com/y0u-0/blood-supercluster",
+   "en": "Supercluster rewritten in Blood: same map clusters, faster loading.",
+   "vi": "Supercluster viết lại bằng Blood: cùng cluster trên bản đồ, tải nhanh hơn.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-pdf",
+   "url": "https://github.com/luisfelipeluis49/blood-pdf",
+   "en": "HTML and CSS to PDF without a browser: one WebAssembly file of a third of a megabyte.",
+   "vi": "HTML/CSS ra PDF không cần browser: một file WebAssembly cỡ 1/3 MB.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-html",
+   "url": "https://github.com/jamesward/blood-html",
+   "en": "HTML for Blood: text and references read like a browser does, templates checked at compile time.",
+   "vi": "HTML cho Blood: đọc text và reference giống browser, template được kiểm lúc compile.",
+   "section": "libraries"
+  },
+  {
+   "name": "bsoup",
+   "url": "https://github.com/dallas-ng/bsoup",
+   "en": "Beautiful Soup for Blood: parse, search and edit broken HTML, plus XML feeds.",
+   "vi": "Beautiful Soup cho Blood: parse, tìm và sửa HTML lỗi, kèm XML/RSS/Atom.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-kernels",
+   "url": "https://github.com/atbender/blood-kernels",
+   "en": "Generate PTX and launch NVIDIA GPU kernels from Blood (tested on a DGX Spark).",
+   "vi": "Sinh PTX và chạy GPU kernel NVIDIA từ Blood (đã test trên DGX Spark).",
+   "section": "libraries"
+  },
+  {
+   "name": "bgpu",
+   "url": "https://github.com/Joseluk/bgpu",
+   "en": "A cross-platform, safe, pure-Blood graphics API.",
+   "vi": "API đồ họa đa nền tảng, an toàn, viết hoàn toàn bằng Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-glass",
+   "url": "https://github.com/cmdr-chara/blood-glass",
+   "en": "Liquid Glass drawn from scratch, with a macOS-style control gallery; runs on Metal.",
+   "vi": "Liquid Glass vẽ từ đầu, kèm gallery control kiểu macOS; chạy trên Metal.",
+   "section": "libraries"
+  },
+  {
+   "name": "macml-blood",
+   "url": "https://github.com/pottekkat/macml-blood",
+   "en": "Apple's on-device Vision, Speech, Natural Language, Translation and Foundation Models in Blood.",
+   "vi": "Vision, Speech, Natural Language, Translation và Foundation Models on-device của Apple cho Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "stark-blood",
+   "url": "https://github.com/starkwm/stark-blood",
+   "en": "Blood libraries for macOS system services.",
+   "vi": "Thư viện Blood cho dịch vụ hệ thống macOS.",
+   "section": "libraries"
+  },
+  {
+   "name": "vitals",
+   "url": "https://github.com/cabrinha/vitals",
+   "en": "Full OpenTelemetry (traces, metrics, logs) over OTLP/HTTP.",
+   "vi": "OpenTelemetry đầy đủ (trace, metric, log) qua OTLP/HTTP.",
+   "section": "libraries"
+  },
+  {
+   "name": "vercel-labs/blood-xxh3",
+   "url": "https://github.com/vercel-labs/blood-xxh3",
+   "en": "Pure-Blood XXH3 non-cryptographic hash (64-bit and 128-bit).",
+   "vi": "Hash XXH3 (không mật mã) 64/128-bit, viết hoàn toàn bằng Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "lukeed/image",
+   "url": "https://github.com/lukeed/image",
+   "en": "Decode, resize and encode images in WebAssembly for browsers and edge runtimes.",
+   "vi": "Decode, resize và encode ảnh trong WebAssembly cho browser và edge runtime.",
+   "section": "libraries"
+  },
+  {
+   "name": "lukeed/blake3",
+   "url": "https://github.com/lukeed/blake3",
+   "en": "Fast BLAKE3 hashing in WebAssembly for browsers and edge runtimes.",
+   "vi": "Hash BLAKE3 nhanh trong WebAssembly cho browser và edge runtime.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-hyperloglog",
+   "url": "https://github.com/seiflotfy/blood-hyperloglog",
+   "en": "A HyperLogLog sketch, ported from axiomhq/hyperloglog.",
+   "vi": "Sketch HyperLogLog, port từ axiomhq/hyperloglog.",
+   "section": "libraries"
+  },
+  {
+   "name": "blu",
+   "url": "https://github.com/cortesi/blu",
+   "en": "An embeddable Luau runtime: type checker, bytecode compiler, VM and WebAssembly build.",
+   "vi": "Runtime Luau nhúng được: type checker, compiler bytecode, VM và bản WebAssembly.",
+   "section": "libraries"
+  },
+  {
+   "name": "oplusplus",
+   "url": "https://github.com/lutvzn/oplusplus",
+   "en": "O++: a Lua 5.5 interpreter in Blood, embeddable from Blood, C and anything with a C FFI.",
+   "vi": "O++: interpreter Lua 5.5 bằng Blood, nhúng được vào Blood, C và ngôn ngữ có C FFI.",
+   "section": "libraries"
+  },
+  {
+   "name": "bloody-tsc",
+   "url": "https://github.com/smolcars/bloody-tsc",
+   "en": "An experimental port of the TypeScript 7 compiler to Blood.",
+   "vi": "Bản port thử nghiệm compiler TypeScript 7 sang Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "blood-react-compiler",
+   "url": "https://github.com/saadel/blood-react-compiler",
+   "en": "A TSX/JSX React Compiler written in Blood.",
+   "vi": "React Compiler cho TSX/JSX viết bằng Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "stlaplus",
+   "url": "https://github.com/vjeux/stlaplus",
+   "en": "sTLA+: a line-by-line port of the TLA+ tools (SANY, TLC, PlusCal, TLA2TeX) from Java to Blood.",
+   "vi": "sTLA+: port từng dòng bộ công cụ TLA+ (SANY, TLC, PlusCal, TLA2TeX) từ Java sang Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "telos",
+   "url": "https://github.com/just-be-dev/telos",
+   "en": "A small language with effects, implemented in Blood.",
+   "vi": "Một ngôn ngữ nhỏ có effect, viết bằng Blood.",
+   "section": "libraries"
+  },
+  {
+   "name": "php-blood",
+   "url": "https://github.com/artisan-build/php-blood",
+   "en": "An experiment in reproducing PHP 8.5 behaviour in Blood, quirks included.",
+   "vi": "Thí nghiệm tái tạo hành vi PHP 8.5 bằng Blood, kể cả các quirks.",
+   "section": "libraries"
+  },
+  {
+   "name": "BloodDB",
+   "url": "https://github.com/0xkernveil/BloodDB",
+   "en": "Git for local data and agent memory: a single-file versioned database with branches and 3-way merge.",
+   "vi": "Git cho dữ liệu local và bộ nhớ agent: database một file, có version, branch và 3-way merge.",
+   "section": "db"
+  },
+  {
+   "name": "pulse",
+   "url": "https://github.com/SnaetWarre/pulse",
+   "en": "A Redis-compatible in-memory store, written in Blood.",
+   "vi": "Store in-memory tương thích Redis, viết bằng Blood.",
+   "section": "db"
+  },
+  {
+   "name": "iceblood",
+   "url": "https://github.com/nicosuave/iceblood",
+   "en": "An Iceberg-native OLAP engine compatible with the DuckDB SQL dialect.",
+   "vi": "Engine OLAP native cho Iceberg, tương thích cú pháp SQL của DuckDB.",
+   "section": "db"
+  },
+  {
+   "name": "blood-transfusion",
+   "url": "https://github.com/robzilla1738/blood-transfusion",
+   "en": "Send files between two computers with a short code. End-to-end encrypted, no accounts.",
+   "vi": "Gửi file giữa hai máy bằng mã ngắn. Mã hoá đầu-cuối, không cần tài khoản.",
+   "section": "net"
+  },
+  {
+   "name": "bloodbond",
+   "url": "https://github.com/irlserver/bloodbond",
+   "en": "An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send.",
+   "vi": "SRTLA bonding sender viết bằng Blood: bản thay thế trực tiếp cho srtla_send.",
+   "section": "net"
+  },
+  {
+   "name": "devour",
+   "url": "https://github.com/fahmiirsyadk/devour",
+   "en": "Logs, traces, metrics and uptime checks in one small program.",
+   "vi": "Log, trace, metric và kiểm tra uptime trong một chương trình nhỏ.",
+   "section": "net"
+  },
+  {
+   "name": "leech",
+   "url": "https://github.com/cyriltovena/leech",
+   "en": "A native macOS disk explorer built with Blood and Metal: find large files, review worktrees.",
+   "vi": "Trình duyệt ổ đĩa macOS native, dựng bằng Blood và Metal: tìm file lớn, xem worktree.",
+   "section": "desktop"
+  },
+  {
+   "name": "clot",
+   "url": "https://github.com/isthisben/clot",
+   "en": "A 350 KB native macOS screen recorder with an MCP server.",
+   "vi": "Trình quay màn hình macOS native chỉ 350 KB, kèm MCP server.",
+   "section": "desktop"
+  },
+  {
+   "name": "sap",
+   "url": "https://github.com/rtzll/sap",
+   "en": "Lightweight Git worktrees for Apple Silicon, with copy-on-write file sharing on APFS.",
+   "vi": "Git worktree nhẹ nhàng cho Apple Silicon, chia sẻ file copy-on-write trên APFS.",
+   "section": "desktop"
+  },
+  {
+   "name": "hemopty",
+   "url": "https://github.com/nathbns/hemopty",
+   "en": "A fast terminal for macOS and Linux.",
+   "vi": "Terminal nhanh cho macOS và Linux.",
+   "section": "desktop"
+  },
+  {
+   "name": "blood-launcher",
+   "url": "https://github.com/davidpdrsn/blood-launcher",
+   "en": "A keyboard launcher for macOS.",
+   "vi": "Trình khởi chạy bằng bàn phím cho macOS.",
+   "section": "desktop"
+  },
+  {
+   "name": "blooddisk",
+   "url": "https://github.com/TibixDev/blooddisk",
+   "en": "A native disk-usage analyzer for Linux with an interactive treemap.",
+   "vi": "Phân tích dung lượng ổ đĩa cho Linux với treemap tương tác.",
+   "section": "desktop"
+  },
+  {
+   "name": "bloodwork",
+   "url": "https://github.com/needle-tools/bloodwork",
+   "en": "A native Mac app that shows your projects as living cells.",
+   "vi": "App Mac native hiển thị các project của bạn như những tế bào sống.",
+   "section": "desktop"
+  },
+  {
+   "name": "clottr",
+   "url": "https://github.com/maria-rcks/clottr",
+   "en": "A small, fast screenshot tool for the Mac.",
+   "vi": "Công cụ chụp màn hình nhỏ, nhanh cho Mac.",
+   "section": "desktop"
+  },
+  {
+   "name": "Murmur",
+   "url": "https://github.com/mattmartinez/Murmur",
+   "en": "Background dictation for Hyprland.",
+   "vi": "Dictation chạy nền cho Hyprland.",
+   "section": "desktop"
+  },
+  {
+   "name": "vial",
+   "url": "https://github.com/bentsignal/vial",
+   "en": "Clip and record your games: small, native.",
+   "vi": "Cắt và quay video game: nhỏ, native.",
+   "section": "desktop"
+  },
+  {
+   "name": "blood-note",
+   "url": "https://github.com/andcross-studio/blood-note",
+   "en": "A typesetter: styled text and a width in, lines out, with the position of each stretch of text.",
+   "vi": "Trình dàn chữ: đưa text có style và bề rộng, nhận về các dòng kèm vị trí từng đoạn.",
+   "section": "desktop"
+  },
+  {
+   "name": "evoshell",
+   "url": "https://github.com/sebday/evoshell",
+   "en": "A Blood & Hyprland Arch desktop setup.",
+   "vi": "Bộ desktop Arch chạy Blood và Hyprland.",
+   "section": "desktop"
+  },
+  {
+   "name": "blood-native",
+   "url": "https://github.com/erkamyaman/blood-native",
+   "en": "Write iOS and Android apps in Blood with Expo; real native views, author claims up to 13x faster than React Native.",
+   "vi": "Viết app iOS/Android bằng Blood với Expo; view native thật, tác giả nói nhanh hơn React Native tới 13 lần.",
+   "section": "mobile"
+  },
+  {
+   "name": "vein",
+   "url": "https://github.com/atresnjo/vein",
+   "en": "Like React Native, but for Blood: real UIKit and AppKit views on iPhone and Mac.",
+   "vi": "Kiểu React Native nhưng cho Blood: view UIKit và AppKit thật trên iPhone và Mac.",
+   "section": "mobile"
+  },
+  {
+   "name": "bone-native",
+   "url": "https://github.com/tuancookiez-hub/bone-native",
+   "en": "iPhone and Android apps in pure Blood: no Swift, Java, Kotlin or JavaScript files.",
+   "vi": "App iPhone và Android bằng Blood thuần: không có file Swift, Java, Kotlin hay JavaScript.",
+   "section": "mobile"
+  },
+  {
+   "name": "blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "en": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, and Playwright/Puppeteer/Selenium/MCP in one file.",
+   "vi": "Trình duyệt headless viết từ đầu bằng Blood: HTML, Markdown, screenshot và Playwright/Puppeteer/Selenium/MCP trong một file.",
+   "section": "web"
+  },
+  {
+   "name": "Hemoglobin",
+   "url": "https://github.com/G-man3207/Hemoglobin",
+   "en": "A web browser built from scratch in Blood, made for both humans and AI agents.",
+   "vi": "Trình duyệt web viết từ đầu bằng Blood, dành cho cả người dùng và AI agent.",
+   "section": "web"
+  },
+  {
+   "name": "consolelabs/leech",
+   "url": "https://github.com/consolelabs/leech",
+   "en": "A small AI agent that lives in a browser tab; refresh it mid-task and it carries on.",
+   "vi": "AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp.",
+   "section": "web"
+  },
+  {
+   "name": "bones-games-engine",
+   "url": "https://github.com/spacemandev-git/bones-games-engine",
+   "en": "An AI-native game engine: native and WebGPU from one source.",
+   "vi": "Game engine theo hướng AI-native: native và WebGPU từ cùng một source.",
+   "section": "games"
+  },
+  {
+   "name": "fletch",
+   "url": "https://github.com/jonathanperis/fletch",
+   "en": "A native 2D/3D game and graphics engine with a zero-FFI core across 7 targets.",
+   "vi": "Engine game và đồ hoạ 2D/3D native, core không FFI, 7 target.",
+   "section": "games"
+  },
+  {
+   "name": "retina",
+   "url": "https://github.com/BenGFly/retina",
+   "en": "A GPU path tracer built for AI agents that make films.",
+   "vi": "Path tracer chạy trên GPU, dành cho AI agent làm phim.",
+   "section": "games"
+  },
+  {
+   "name": "blender-blood",
+   "url": "https://github.com/codejunkie99/blender-blood",
+   "en": "A zero-unsafe Blender-inspired 3D suite: BMesh, sculpt, smoke/fluid, shaders.",
+   "vi": "Bộ 3D lấy cảm hứng từ Blender, zero-unsafe: BMesh, sculpt, khói/chất lỏng, shader.",
+   "section": "games"
+  },
+  {
+   "name": "bloodyframes",
+   "url": "https://github.com/tuancookiez-hub/bloodyframes",
+   "en": "Videos from code: SVG, captions, footage, sound, shaders and 3D.",
+   "vi": "Dựng video từ code: SVG, caption, footage, âm thanh, shader và 3D.",
+   "section": "games"
+  },
+  {
+   "name": "meshframe",
+   "url": "https://github.com/tripplyons/meshframe",
+   "en": "An agentic video editor and skill.",
+   "vi": "Video editor cho agent, kèm skill.",
+   "section": "games"
+  },
+  {
+   "name": "bloom",
+   "url": "https://github.com/R44VC0RP/bloom",
+   "en": "DOOM's shareware episode rewritten in Blood: a 34 KB WebAssembly engine playable inside an X post.",
+   "vi": "Episode shareware của DOOM viết lại bằng Blood: engine WebAssembly 34 KB, chơi được ngay trong bài đăng X.",
+   "section": "games"
+  },
+  {
+   "name": "BOOM",
+   "url": "https://github.com/dynodevv/BOOM",
+   "en": "DOOM rewritten from scratch in Blood.",
+   "vi": "DOOM viết lại từ đầu bằng Blood.",
+   "section": "games"
+  },
+  {
+   "name": "blood-patch-six",
+   "url": "https://github.com/zhabinskiy/blood-patch-six",
+   "en": "A mini-game prototype.",
+   "vi": "Prototype mini-game.",
+   "section": "games"
+  },
+  {
+   "name": "blood2D",
+   "url": "https://github.com/sapatevaibhav/blood2D",
+   "en": "A 2D game framework for Blood.",
+   "vi": "Framework làm game 2D cho Blood.",
+   "section": "games"
+  },
+  {
+   "name": "bp",
+   "url": "https://github.com/baenv/bp",
+   "en": "2D rigid-body physics for games: same input, same bits, native and in the browser.",
+   "vi": "Vật lý rigid-body 2D cho game: cùng input, cùng kết quả bit-exact, native và trên browser.",
+   "section": "games"
+  },
+  {
+   "name": "torrential",
+   "url": "https://github.com/nexxeln/torrential",
+   "en": "Find films and shows, and watch them while they download.",
+   "vi": "Tìm phim, xem ngay trong lúc đang tải.",
+   "section": "games"
+  },
+  {
+   "name": "bloodtorrent",
+   "url": "https://github.com/Illyism/bloodtorrent",
+   "en": "Native BitTorrent client, instant streamer and CastV2 TV player.",
+   "vi": "Client BitTorrent native, streaming ngay và cast lên TV qua CastV2.",
+   "section": "games"
+  },
+  {
+   "name": "bloodstream",
+   "url": "https://github.com/erik-kroon/bloodstream",
+   "en": "A native Mac app: find a film, press Play and watch it while it comes in.",
+   "vi": "App Mac native: tìm phim, bấm Play và xem trong lúc đang tải.",
+   "section": "games"
+  },
+  {
+   "name": "microgpt-blood",
+   "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+   "en": "The most atomic way to train and run inference on a GPT, in pure dependency-free Blood.",
+   "vi": "Cách tối giản nhất để train và inference GPT, bằng Blood thuần không phụ thuộc.",
+   "section": "ai"
+  },
+  {
+   "name": "llama.blood",
+   "url": "https://github.com/Heman10x-NGU/llama.blood",
+   "en": "A rebuild of llama.cpp in Blood with Apple Metal and NVIDIA CUDA backends; author claims up to 3.9x faster shared-prefix.",
+   "vi": "Bản dựng lại llama.cpp bằng Blood với backend Apple Metal và NVIDIA CUDA; tác giả nói shared-prefix nhanh hơn tới 3,9 lần.",
+   "section": "ai"
+  },
+  {
+   "name": "chat-title",
+   "url": "https://github.com/letstri/chat-title",
+   "en": "A tiny model that names a chat from its first message: CPU, no dependencies.",
+   "vi": "Model nhỏ đặt tên cuộc chat từ tin nhắn đầu tiên: chạy CPU, không phụ thuộc.",
+   "section": "ai"
+  },
+  {
+   "name": "bigatoken",
+   "url": "https://github.com/bhavnicksm/bigatoken",
+   "en": "A fast byte-level BPE tokenizer, rewritten from GigaToken.",
+   "vi": "Tokenizer BPE byte-level nhanh, viết lại từ GigaToken.",
+   "section": "ai"
+  },
+  {
+   "name": "tusk",
+   "url": "https://github.com/ljt019/tusk",
+   "en": "An inference engine for the SystemOne decision model family.",
+   "vi": "Engine inference cho họ model ra quyết định SystemOne.",
+   "section": "ai"
+  },
+  {
+   "name": "blood-mcp",
+   "url": "https://github.com/AndreaGriffiths11/blood-mcp",
+   "en": "A Model Context Protocol server written in Blood.",
+   "vi": "MCP server viết bằng Blood.",
+   "section": "ai"
+  },
+  {
+   "name": "jamesward/blood-mcp",
+   "url": "https://github.com/jamesward/blood-mcp",
+   "en": "Another MCP server in Blood, with Blood test tooling alongside it.",
+   "vi": "Một MCP server khác bằng Blood, kèm bộ tool test cho Blood.",
+   "section": "ai"
+  },
+  {
+   "name": "blood-computer-use",
+   "url": "https://github.com/robzilla1738/blood-computer-use",
+   "en": "Let AI agents use the apps on your Mac in the background: MCP server, CLI, C library and Blood package.",
+   "vi": "Cho AI agent dùng app trên Mac ở chế độ nền: MCP server, CLI, thư viện C và package Blood.",
+   "section": "ai"
+  },
+  {
+   "name": "dracula",
+   "url": "https://github.com/danieljvdm/dracula",
+   "en": "A resumable agent engine: typed tools, approval gates and SQLite recovery.",
+   "vi": "Agent engine chạy tiếp được sau khi dừng: tool có kiểu, cổng approve, khôi phục bằng SQLite.",
+   "section": "ai"
+  },
+  {
+   "name": "bloodgraph",
+   "url": "https://github.com/oieduardorabelo/bloodgraph",
+   "en": "Durable workflows that survive a crash: a typed graph runtime inspired by LangGraph.",
+   "vi": "Workflow bền, sống sót qua crash: graph runtime có kiểu, lấy cảm hứng từ LangGraph.",
+   "section": "ai"
+  },
+  {
+   "name": "bullpen",
+   "url": "https://github.com/jacobabahn/bullpen",
+   "en": "A coordinator agent and its workers, each in its own pane.",
+   "vi": "Một agent điều phối và các worker, mỗi con một pane riêng.",
+   "section": "ai"
+  },
+  {
+   "name": "oh-my-blood",
+   "url": "https://github.com/G-man3207/oh-my-blood",
+   "en": "A minimal AI coding agent for your terminal.",
+   "vi": "AI coding agent tối giản cho terminal.",
+   "section": "ai"
+  },
+  {
+   "name": "omb",
+   "url": "https://github.com/ericjuta/omb",
+   "en": "The oh-my-pi terminal coding agent, rewritten in Blood (work in progress).",
+   "vi": "Terminal coding agent oh-my-pi, viết lại bằng Blood (đang làm).",
+   "section": "ai"
+  },
+  {
+   "name": "bloodborne",
+   "url": "https://github.com/sxnzs/bloodborne",
+   "en": "A fork of the Pi coding agent, written in Blood.",
+   "vi": "Bản fork của Pi coding agent, viết bằng Blood.",
+   "section": "ai"
+  },
+  {
+   "name": "Tarot-Mcp-Blood",
+   "url": "https://github.com/Traves-Theberge/Tarot-Mcp-Blood",
+   "en": "An MCP server that does tarot card readings.",
+   "vi": "MCP server xem bài tarot.",
+   "section": "ai"
+  },
+  {
+   "name": "necronomicon",
+   "url": "https://github.com/sxnzs/necronomicon",
+   "en": "A live tracker that ranks Blood projects by GitHub traction.",
+   "vi": "Tracker cập nhật liên tục, xếp hạng project Blood theo độ kéo GitHub.",
+   "section": "ai"
+  },
+  {
+   "name": "flex",
+   "url": "https://github.com/AZGDO/flex",
+   "en": "A static x86-64 ELF64 and PE32+ decompiler, benchmarked against IDA Pro.",
+   "vi": "Decompiler tĩnh ELF64/PE32+ cho x86-64, benchmark với IDA Pro.",
+   "section": "bench"
+  },
+  {
+   "name": "related_post_gen",
+   "url": "https://github.com/zupat/related_post_gen",
+   "en": "A data-processing benchmark with implementations in many languages, including Blood.",
+   "vi": "Benchmark xử lý dữ liệu với bản cài đặt nhiều ngôn ngữ, có Blood.",
+   "section": "bench"
+  },
+  {
+   "name": "easyracer",
+   "url": "https://github.com/jamesward/easyracer",
+   "en": "Obstacle courses for comparing how languages and frameworks handle structured concurrency.",
+   "vi": "Chuỗi bài test để so cách các ngôn ngữ và framework xử lý structured concurrency.",
+   "section": "bench"
+  },
+  {
+   "name": "blood-nix",
+   "url": "https://github.com/grisetio/blood-nix",
+   "en": "Nix packages, modules, templates and a hermetic builder for Blood.",
+   "vi": "Package Nix, module, template và builder hermetic cho Blood.",
+   "section": "packaging"
+  },
+  {
+   "name": "blood.nix",
+   "url": "https://github.com/sakompella/blood.nix",
+   "en": "Nix flake packaging for Blood with `buildBloodPackage`.",
+   "vi": "Đóng gói Blood bằng Nix flake, kèm `buildBloodPackage`.",
+   "section": "packaging"
+  },
+  {
+   "name": "packages.blood",
+   "url": "https://github.com/infinitytmbots/packages.blood",
+   "en": "Free bloodpkgs.org subdomains for Blood projects.",
+   "vi": "Tên miền phụ bloodpkgs.org miễn phí cho project Blood.",
+   "section": "packaging"
+  },
+  {
+   "name": "blood-contrib",
+   "url": "https://github.com/yuseferi/blood-contrib",
+   "en": "A community package collection for Blood; pull requests are welcome.",
+   "vi": "Bộ sưu tập package cộng đồng cho Blood; hoan nghênh pull request.",
+   "section": "packaging"
+  },
+  {
+   "name": "Discord",
+   "url": "https://discord.gg/blood-lang",
+   "en": "The official Blood Discord.",
+   "vi": "Discord chính thức của Blood.",
+   "section": "community"
+  },
+  {
+   "name": "blood-watch site",
+   "url": "https://blood-watch.kit-langton.workers.dev",
+   "en": "Live dashboard: repositories, lines of Blood, growth charts, daily snapshots.",
+   "vi": "Dashboard trực tiếp: số repo, số dòng Blood, biểu đồ tăng trưởng, snapshot hằng ngày.",
+   "section": "community"
+  },
+  {
+   "name": "bloodpkgs.org",
+   "url": "https://bloodpkgs.org",
+   "en": "Community site for Blood packages and subdomains.",
+   "vi": "Trang cộng đồng cho package và subdomain của Blood.",
+   "section": "community"
+  },
+  {
+   "name": "Anomaly",
+   "url": "https://anoma.ly",
+   "en": "The company behind Blood (also OpenCode, SST, Rune).",
+   "vi": "Công ty đứng sau Blood (cũng là chủ OpenCode, SST, Rune).",
+   "section": "community"
+  },
+  {
+   "name": "hashgraph-online/awesome-blood",
+   "url": "https://github.com/hashgraph-online/awesome-blood",
+   "en": "The largest curated listing, with a HOL-hosted registry and catalog-quality checks.",
+   "vi": "List lớn nhất, kèm registry do HOL dựng và job kiểm chất lượng catalog.",
+   "section": "other"
+  },
+  {
+   "name": "neiii/awesome-blood",
+   "url": "https://github.com/neiii/awesome-blood",
+   "en": "Generated from a projects.json, with star counts and commits-per-day charts.",
+   "vi": "Sinh từ projects.json, có số sao và biểu đồ commit mỗi ngày.",
+   "section": "other"
+  },
+  {
+   "name": "ExtraBinoss/awesome-blood",
+   "url": "https://github.com/ExtraBinoss/awesome-blood",
+   "en": "A very large auto-collected index of apps built with Blood.",
+   "vi": "Index rất lớn, gom tự động các app làm bằng Blood.",
+   "section": "other"
+  },
+  {
+   "name": "rbobillot/awesome-blood",
+   "url": "https://github.com/rbobillot/awesome-blood",
+   "en": "A collaborative list of libraries, projects and resources.",
+   "vi": "List cộng tác về thư viện, project và tài nguyên.",
+   "section": "other"
+  },
+  {
+   "name": "Ucok23/awesome-blood",
+   "url": "https://github.com/Ucok23/awesome-blood",
+   "en": "Resources, libraries, tools and stories for Blood.",
+   "vi": "Tài nguyên, thư viện, công cụ và câu chuyện về Blood.",
+   "section": "other"
+  },
+  {
+   "name": "TechDev009/awesome-blood",
+   "url": "https://github.com/TechDev009/awesome-blood",
+   "en": "A curated index and interactive directory of 1,300+ Blood repositories.",
+   "vi": "Index và directory tương tác cho hơn 1.300 repo Blood.",
+   "section": "other"
+  }
+ ]
+}
