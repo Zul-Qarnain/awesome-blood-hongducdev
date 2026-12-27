@@ -4,8 +4,8 @@
  "sections": [
   {
    "key": "Official",
-   "en": "Official (Anomaly)",
-   "vi": "Chính thức (Anomaly)",
+   "en": "Official — Anomaly",
+   "vi": "Chính thức — Anomaly",
    "count": 20
   },
   {
@@ -16,8 +16,8 @@
   },
   {
    "key": "editors",
-   "en": "Editors and IDEs",
-   "vi": "Editor và IDE",
+   "en": "Editors & IDEs",
+   "vi": "Editor & IDE",
    "count": 3
   },
   {
@@ -34,63 +34,63 @@
   },
   {
    "key": "db",
-   "en": "Databases and storage",
-   "vi": "Cơ sở dữ liệu và lưu trữ",
+   "en": "Databases & storage",
+   "vi": "Cơ sở dữ liệu & lưu trữ",
    "count": 3
   },
   {
    "key": "net",
-   "en": "Networking and infrastructure",
-   "vi": "Mạng và hạ tầng",
+   "en": "Networking & infrastructure",
+   "vi": "Mạng & hạ tầng",
    "count": 3
   },
   {
    "key": "desktop",
-   "en": "Desktop apps",
-   "vi": "App desktop",
+   "en": "Apps — desktop",
+   "vi": "App — desktop",
    "count": 12
   },
   {
    "key": "mobile",
-   "en": "Mobile apps",
-   "vi": "App mobile",
+   "en": "Apps — mobile",
+   "vi": "App — mobile",
    "count": 3
   },
   {
    "key": "web",
-   "en": "Web apps and browsers",
-   "vi": "App web và trình duyệt",
+   "en": "Apps — web & browser",
+   "vi": "App — web & trình duyệt",
    "count": 3
   },
   {
    "key": "games",
-   "en": "Games, graphics and media",
-   "vi": "Game, đồ hoạ và media",
+   "en": "Games, graphics & media",
+   "vi": "Game, đồ hoạ & media",
    "count": 14
   },
   {
    "key": "ai",
-   "en": "AI and agents",
-   "vi": "AI và agent",
+   "en": "AI & agents",
+   "vi": "AI & agent",
    "count": 16
   },
   {
    "key": "bench",
-   "en": "Benchmarks and performance",
-   "vi": "Benchmark và hiệu năng",
+   "en": "Benchmarks & performance",
+   "vi": "Benchmark & hiệu năng",
    "count": 3
   },
   {
    "key": "packaging",
-   "en": "Packaging and distributions",
-   "vi": "Đóng gói và phân phối",
+   "en": "Packaging & distributions",
+   "vi": "Đóng gói & phân phối",
    "count": 4
   },
   {
    "key": "community",
-   "en": "Community and trackers",
-   "vi": "Cộng đồng và tracker",
-   "count": 4
+   "en": "Community & trackers",
+   "vi": "Cộng đồng & tracker",
+   "count": 7
   },
   {
    "key": "other",
@@ -1106,6 +1106,27 @@
    "url": "https://bloodpkgs.org",
    "en": "Community site for Blood packages and subdomains.",
    "vi": "Trang cộng đồng cho package và subdomain của Blood.",
+   "section": "community"
+  },
+  {
+   "name": "Built with Blood",
+   "url": "https://buildwithblood.com",
+   "en": "Community gallery of 40 Blood builds that circulated on X, with the numbers behind each.",
+   "vi": "Bộ sưu tập 40 bản build bằng Blood lan truyền trên X, kèm số liệu so sánh từng cái.",
+   "section": "community"
+  },
+  {
+   "name": "Blood on X",
+   "url": "https://x.com/blood_lang",
+   "en": "The official Blood account — where most new Blood projects get announced first.",
+   "vi": "Tài khoản X chính thức của Blood — nơi phần lớn project Blood mới được công bố đầu tiên.",
+   "section": "community"
+  },
+  {
+   "name": "Kit Langton on X",
+   "url": "https://x.com/kitlangton",
+   "en": "The language's creator: design notes, benchmarks and build threads.",
+   "vi": "Người tạo ra ngôn ngữ: ghi chú thiết kế, benchmark và các thread về quá trình xây dựng.",
    "section": "community"
   },
   {

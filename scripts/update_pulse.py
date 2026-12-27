@@ -1,52 +1,55 @@
 #!/usr/bin/env python3
-"""Refresh the auto blocks in README.md / README.vi.md from blood-watch data.
+"""Refresh the auto blocks in every README from blood-watch data.
 
-Rewrites, in both READMEs:
+Rewrites, in each README (README.md, README.vi.md, README.zh-CN.md, README.ja.md,
+README.es.md, README.pt-BR.md):
   * the project-count badge (projects-<N>-)
   * the <!-- fresh:start --> ... <!-- fresh:end --> table (new repos, last 14 days)
   * the <!-- pulse:start --> ... <!-- pulse:end --> table (ecosystem totals)
 
+Labels come from data/i18n/<code>.json (chrome.pulse_labels), so adding a language
+needs no change here: drop a JSON file in data/i18n and a README in the repo root.
+
 Stats source: https://github.com/anomalyco/blood-watch (data/latest.json),
-the tracker maintained by Anomaly and written in Blood. Run from the repo root:
+the tracker maintained by Anomaly and written in Blood.
 
     python3 scripts/update_pulse.py
 """
 import datetime as dt
+import glob
 import json
+import os
 import re
 import sys
 import urllib.request
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = "https://raw.githubusercontent.com/anomalyco/blood-watch/main/data/latest.json"
-TARGETS = (("README.md", "en"), ("README.vi.md", "vi"))
 FRESH_DAYS = 14
 FRESH_MIN_STARS = 5
 FRESH_LIMIT = 8
 
-LABELS = {
-    "en": {
-        "repos": "Public repositories tracked",
-        "owners": "Owners",
-        "files": "Blood files",
-        "lines": "Lines of Blood",
-        "dup": "Duplicate lines ignored by the tracker",
-        "date": "Snapshot date",
-        "cols": ("Metric", "Value"),
-        "fresh_cols": ("New repository", "What it is", "Stars"),
-        "fresh_empty": "No new repositories tracked in the last 14 days yet.",
-    },
-    "vi": {
-        "repos": "Repo công khai được theo dõi",
-        "owners": "Chủ repo",
-        "files": "File Blood",
-        "lines": "Dòng Blood",
-        "dup": "Dòng trùng bị tracker bỏ qua",
-        "date": "Ngày chụp số liệu",
-        "cols": ("Chỉ số", "Giá trị"),
-        "fresh_cols": ("Repo mới", "Là gì", "Sao"),
-        "fresh_empty": "Chưa có repo mới nào được theo dõi trong 14 ngày qua.",
-    },
-}
+
+def targets():
+    files = sorted(glob.glob(os.path.join(ROOT, "README*.md")))
+    out = []
+    for path in files:
+        name = os.path.basename(path)
+        code = "en" if name == "README.md" else name[len("README."):-len(".md")]
+        labels = os.path.join(ROOT, "data", "i18n", f"{code}.json")
+        out.append((path, code, labels if os.path.exists(labels) else None))
+    return out
+
+
+def labels_for(code, path):
+    if path:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)["chrome"]["pulse_labels"]
+    return {
+        "repos": "Public repositories tracked", "owners": "Owners", "files": "Blood files", "lines": "Lines of Blood",
+        "dup": "Duplicate lines ignored by the tracker", "date": "Snapshot date", "cols": ["Metric", "Value"],
+        "fresh_cols": ["New repository", "What it is", "Stars"], "fresh_empty": "No new repositories tracked yet.",
+    }
 
 
 def fetch():
@@ -54,9 +57,8 @@ def fetch():
         return json.load(r)
 
 
-def pulse_block(data, lang):
+def pulse_block(data, lab):
     t = data["totals"]
-    lab = LABELS[lang]
     rows = [
         (lab["repos"], f"{t['repos']:,}"),
         (lab["owners"], f"{t['owners']:,}"),
@@ -75,18 +77,17 @@ def parse_dt(s):
     return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
-def fresh_block(data, lang, existing_text):
-    lab = LABELS[lang]
+def fresh_block(data, lab, existing_text):
     now = dt.datetime.now(dt.timezone.utc)
     cutoff = now - dt.timedelta(days=FRESH_DAYS)
     cands = []
+    seen = set()
     for r in data["repos"]:
         if r.get("group") == "core" or r.get("archived"):
             continue
         desc = (r.get("description") or "").strip()
         if not desc or r.get("stars", 0) < FRESH_MIN_STARS:
             continue
-        # must actually be a Blood project: say so, or be mostly Blood code
         if "blood" not in desc.lower() and r.get("bloodShare", 0) < 0.5:
             continue
         try:
@@ -95,8 +96,9 @@ def fresh_block(data, lang, existing_text):
             continue
         if created < cutoff:
             continue
-        if f"github.com/{r['name']}" in existing_text:
+        if f"github.com/{r['name']}" in existing_text or r["name"] in seen:
             continue
+        seen.add(r["name"])
         cands.append(r)
     cands.sort(key=lambda r: (-r["stars"], r["name"]))
     picked = cands[:FRESH_LIMIT]
@@ -125,18 +127,19 @@ def count_entries(text):
 
 def main():
     data = fetch()
-    for name, lang in TARGETS:
-        with open(name, encoding="utf-8") as f:
+    for path, code, labels_path in targets():
+        lab = labels_for(code, labels_path)
+        with open(path, encoding="utf-8") as f:
             text = f.read()
         original = text
-        text = re.sub(r"<!-- pulse:start -->.*?<!-- pulse:end -->", pulse_block(data, lang), text, flags=re.S)
-        text = re.sub(r"<!-- fresh:start -->.*?<!-- fresh:end -->", fresh_block(data, lang, text), text, flags=re.S)
+        text = re.sub(r"<!-- pulse:start -->.*?<!-- pulse:end -->", pulse_block(data, lab), text, flags=re.S)
+        text = re.sub(r"<!-- fresh:start -->.*?<!-- fresh:end -->", fresh_block(data, lab, text), text, flags=re.S)
         n = count_entries(text)
         text = re.sub(r"badge/projects-\d+-", f"badge/projects-{n}-", text)
         if text != original:
-            with open(name, "w", encoding="utf-8") as f:
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(text)
-        print(f"{name}: {'updated' if text != original else 'unchanged'} (entries={n})")
+        print(f"{os.path.basename(path)}: {'updated' if text != original else 'unchanged'} (entries={n})")
     return 0
 
 

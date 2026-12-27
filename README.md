@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-151-dc1f3a?style=flat-square)](#contents)
+[![Projects](https://img.shields.io/badge/projects-154-dc1f3a?style=flat-square)](#contents)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -13,7 +13,7 @@
 
 **A hand-picked list of everything worth knowing in the [Blood](https://blood-lang.org) ecosystem** — official tools, learning material, editors, libraries, apps, games and AI agents.
 
-English · [Tiếng Việt](README.vi.md)
+Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 </div>
 
@@ -40,7 +40,7 @@ English · [Tiếng Việt](README.vi.md)
 - [AI and agents](#ai-and-agents) (16)
 - [Benchmarks and performance](#benchmarks-and-performance) (3)
 - [Packaging and distributions](#packaging-and-distributions) (4)
-- [Community and trackers](#community-and-trackers) (4)
+- [Community and trackers](#community-and-trackers) (7)
 - [Other awesome lists](#other-awesome-lists) (6)
 - [Fresh this week](#fresh-this-week)
 - [Ecosystem pulse](#ecosystem-pulse)
@@ -76,7 +76,7 @@ Then read the [guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/REA
 
 Star counts are live badges, so they age well.
 
-| Project | What it is | Stars |
+| Project | | Stars |
 | --- | --- | --- |
 | [anomalyco/blood](https://github.com/anomalyco/blood) | the compiler, std and first-party packages | ![stars](https://img.shields.io/github/stars/anomalyco/blood?style=flat-square&color=dc1f3a) |
 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | a headless browser written from scratch in Blood | ![stars](https://img.shields.io/github/stars/context-dot-dev/blood-browser?style=flat-square&color=dc1f3a) |
@@ -303,6 +303,9 @@ Star counts are live badges, so they age well.
 - [Discord](https://discord.gg/blood-lang) - The official Blood Discord.
 - [blood-watch site](https://blood-watch.kit-langton.workers.dev) - Live dashboard: repositories, lines of Blood, growth charts, daily snapshots.
 - [bloodpkgs.org](https://bloodpkgs.org) - Community site for Blood packages and subdomains.
+- [Built with Blood](https://buildwithblood.com) - Community gallery of 40 Blood builds that circulated on X, with the numbers behind each.
+- [Blood on X](https://x.com/blood_lang) - The official Blood account — where most new Blood projects get announced first.
+- [Kit Langton on X](https://x.com/kitlangton) - The language's creator: design notes, benchmarks and build threads.
 - [Anomaly](https://anoma.ly) - The company behind Blood (also OpenCode, SST, Rune).
 
 **[⬆ Back to contents](#contents)**
@@ -323,15 +326,7 @@ Star counts are live badges, so they age well.
 New public Blood repositories from the last 14 days, ranked by stars, excluding anything already listed above.
 
 <!-- fresh:start -->
-| New repository | What it is | Stars |
-| --- | --- | --- |
-| [danielwh2/native-kit](https://github.com/danielwh2/native-kit) | Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. | ![stars](https://img.shields.io/github/stars/danielwh2/native-kit?style=flat-square&color=dc1f3a) |
-| [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) | Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve. | ![stars](https://img.shields.io/github/stars/kllymx/firecrawl-blood?style=flat-square&color=dc1f3a) |
-| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
-| [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
-| [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
-| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
-| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | LLM inference written in Blood | ![stars](https://img.shields.io/github/stars/Traves-Theberge/llama.blood?style=flat-square&color=dc1f3a) |
+No new repositories tracked in the last 14 days yet.
 <!-- fresh:end -->
 
 ## Ecosystem pulse

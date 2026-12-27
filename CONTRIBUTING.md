@@ -26,11 +26,23 @@ Thanks for helping. This list is curated by hand: fewer, better entries beat lon
 - Closed-source products, unless they are official Blood tooling.
 - Self-promotion of something that does not exist yet (a landing page without code).
 
-## Language
+## Languages
 
-- `README.md` is English and `README.vi.md` is Vietnamese. Both must stay in sync: same entries, same order.
+The list ships in six languages and every file must stay in sync — same entries, same order:
+
+| File | Language |
+| --- | --- |
+| `README.md` | English |
+| `README.vi.md` | Tiếng Việt |
+| `README.zh-CN.md` | 简体中文 |
+| `README.ja.md` | 日本語 |
+| `README.es.md` | Español |
+| `README.pt-BR.md` | Português (Brasil) |
+
 - English descriptions: sentence case, capital first letter, period at the end, no trailing exclamation mark.
-- Vietnamese descriptions: natural Vietnamese, keep technical terms and product names as they are.
+- Other languages: natural phrasing, keep technical terms and product names as they are.
+- Site and stats data live in `data/entries.json` and `data/i18n/<code>.json`; regenerate with `python3 scripts/build_site.py` and `python3 scripts/update_pulse.py`.
+- Translating a missing language? Copy `data/i18n/en.json` to `data/i18n/<code>.json`, translate its `desc` and `chrome` values, add a row to the table above, and run the two scripts.
 
 ## Fixing or removing
 

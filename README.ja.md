@@ -1,0 +1,356 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Awesome Blood — a hand-picked list for the Blood programming language" width="100%">
+
+# Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+[![Projects](https://img.shields.io/badge/projects-154-dc1f3a?style=flat-square)](#目次)
+[![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+[![Last commit](https://img.shields.io/github/last-commit/hongducdev/awesome-blood?style=flat-square)](https://github.com/hongducdev/awesome-blood/commits/main)
+[![Stars](https://img.shields.io/github/stars/hongducdev/awesome-blood?style=flat-square&color=dc1f3a)](https://github.com/hongducdev/awesome-blood)
+
+**[Blood](https://blood-lang.org) エコシステムで知っておくべきものの厳選リスト** — 公式ツール、学習資料、エディタ、ライブラリ、アプリ、ゲーム、AI エージェント。
+
+他の言語： [English](README.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · **日本語** · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+</div>
+
+> [!WARNING]
+> **Blood は早期プレアルファです。** リリース間で互換性が壊れ、暗号と TLS は未監査、owner チェックには[既知の抜け](https://github.com/anomalyco/blood/blob/dev/.github/SECURITY.md)があります。以下のプロジェクトはすべて実験的とみなしてください。
+
+## 目次
+
+- [このリストの違い](#このリストの違い)
+- [Blood とは](#blood-とは)
+- [はじめに](#はじめに)
+- [いま注目のプロジェクト](#いま注目のプロジェクト)
+- [公式（Anomaly）](#公式anomaly) (20)
+- [学習](#学習) (6)
+- [エディタと IDE](#エディタと-ide) (3)
+- [開発ツール](#開発ツール) (14)
+- [ライブラリ](#ライブラリ) (37)
+- [データベースとストレージ](#データベースとストレージ) (3)
+- [ネットワークと基盤](#ネットワークと基盤) (3)
+- [デスクトップアプリ](#デスクトップアプリ) (12)
+- [モバイルアプリ](#モバイルアプリ) (3)
+- [Web アプリとブラウザ](#web-アプリとブラウザ) (3)
+- [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (14)
+- [AI とエージェント](#ai-とエージェント) (16)
+- [ベンチマークと性能](#ベンチマークと性能) (3)
+- [パッケージングと配布](#パッケージングと配布) (4)
+- [コミュニティとトラッカー](#コミュニティとトラッカー) (7)
+- [他の awesome リスト](#他の-awesome-リスト) (6)
+- [今週の新着](#今週の新着)
+- [エコシステムの鼓動](#エコシステムの鼓動)
+- [コントリビュート](#コントリビュート)
+- [注記](#注記)
+
+## このリストの違い
+
+- **手で厳選、スクレイピングなし** — 追加前に必ず読んでいます。自動収集の大量投下はありません。
+- **検証済み** — すべて実際の Blood コード、生きているリンク、ライセンスがあります。push のたびに CI が全リンクを再確認。
+- **多言語同期** — 英語・ベトナム語・中国語・日本語・韓国語・スペイン語・ポルトガル語・ロシア語が項目ごとに対応。
+- **自動更新** — エコシステム表と「今週の新着」はスクリプトが blood-watch のデータから再生成します。
+
+## Blood とは
+
+Blood は [Anomaly](https://anoma.ly) による汎用言語で、ネイティブコードと WebAssembly にコンパイルされます。コンパイル時の owner チェックでメモリ安全、**ガベージコレクタなし**。**typed effects** によりテストでサービスを差し替え可能。チェックとテストは増分実行。コンパイル時の **`@derive`** コード生成。ネイティブ UI、SQL、HTTP、JSON などのライブラリを同梱。2026 年 12 月に公開し、2 週間で 14,000 スターを超えました。
+
+## はじめに
+
+```sh
+curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh &&
+  sh install.sh
+export PATH="$HOME/.blood/bin:$PATH"
+
+blood new hello && cd hello
+blood test
+blood run
+```
+
+次に[ガイド](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md)を読み、`blood guide` と `blood guide std` を実行し、[エディタ](https://github.com/anomalyco/blood/blob/dev/editors/README.md)を設定します。コーディングエージェントを使うなら、先に [skills/blood/SKILL.md](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) または [blood-lang.org/llms.txt](https://blood-lang.org/llms.txt) を渡してください。
+
+## いま注目のプロジェクト
+
+スター数はライブバッジなので古くなりません。
+
+| Project | | Stars |
+| --- | --- | --- |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | コンパイラ、標準ライブラリ、ファーストパーティのパッケージ | ![stars](https://img.shields.io/github/stars/anomalyco/blood?style=flat-square&color=dc1f3a) |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | Blood でゼロから書いたヘッドレスブラウザ | ![stars](https://img.shields.io/github/stars/context-dot-dev/blood-browser?style=flat-square&color=dc1f3a) |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | コードファーストの映画スタジオ | ![stars](https://img.shields.io/github/stars/anomalyco/bloodshot?style=flat-square&color=dc1f3a) |
+| [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) | Expo で作るネイティブ iOS/Android アプリ | ![stars](https://img.shields.io/github/stars/erkamyaman/blood-native?style=flat-square&color=dc1f3a) |
+| [cyriltovena/leech](https://github.com/cyriltovena/leech) | Metal で作ったネイティブ macOS ディスクエクスプローラ | ![stars](https://img.shields.io/github/stars/cyriltovena/leech?style=flat-square&color=dc1f3a) |
+| [orhun/batatui](https://github.com/orhun/batatui) | Blood 向けに書き直された Ratatui | ![stars](https://img.shields.io/github/stars/orhun/batatui?style=flat-square&color=dc1f3a) |
+| [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) | エージェント向けのバージョン管理・ブランチ対応データストア | ![stars](https://img.shields.io/github/stars/0xkernveil/BloodDB?style=flat-square&color=dc1f3a) |
+| [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) | 依存なしで GPT を学習・実行 | ![stars](https://img.shields.io/github/stars/vixhal-baraiya/microgpt-blood?style=flat-square&color=dc1f3a) |
+
+## 公式（Anomaly）
+
+- [Blood](https://github.com/anomalyco/blood) - 言語本体：コンパイラ、標準ライブラリ、ファーストパーティのパッケージとアプリ。MIT。
+- [blood-lang.org](https://blood-lang.org) - 公式サイト：インストール、ripgrep・jq・Zig とのベンチマーク、そして宣言。
+- [Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - 公式ガイド：構文、owner、effect、service、パッケージ。
+- [Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - コンパイラに同梱されている小さな実行可能サンプル。
+- [blood guide](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - CLI に内蔵：`blood guide` が言語を、`blood guide std` が標準ライブラリを説明。
+- [Skills for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - エージェント向けの指示と参考資料。メンテナ自身が自分のコーディングエージェントに渡しているもの。
+- [llms.txt](https://blood-lang.org/llms.txt) - LLM 向けの 1 ファイル入門：インストール、エディタ、検証済みサンプル。
+- [Changelog](https://blood-lang.org/changelog) - リリースノート。バージョン間で互換性が壊れます（プレアルファ）。
+- [Releases](https://github.com/anomalyco/blood/releases) - ビルド済みコンパイラ：macOS（Apple Silicon）、Linux x86-64/arm64、Windows（実験的）。
+- [Windows bootstrap guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - 実験的な Windows ツールチェーンの組み立て方。
+- [bloodshot](https://github.com/anomalyco/bloodshot) - Blood で書かれたコードファーストの映画スタジオ。
+- [blood-watch](https://github.com/anomalyco/blood-watch) - 公開 Blood リポジトリを追跡：数、差分、グラフ、CSV/JSON ダウンロード。Blood 製。
+- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - 再現可能なゼロ unsafe ベンチマーク。Rust、C、C++、Go、Zig、Rattle と比較。
+- [thorn](https://github.com/anomalyco/thorn) - JavaScript レシピのパッケージマネージャ兼ビルドシステム。本体は Blood。
+- [thorn-packages](https://github.com/anomalyco/thorn-packages) - thorn のデフォルトパッケージレジストリ。
+- [casket](https://github.com/anomalyco/casket) - Linux と macOS のネイティブなビルド分離。Blood 製。
+- [bpack](https://github.com/anomalyco/bpack) - Dockerfile から Blood で直接 Linux OCI イメージを構築。Docker もデーモンも不要。
+- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Blood の Tree-sitter 文法（エディタ用パーサの生成ミラー）。
+- [blood-textmate](https://github.com/anomalyco/blood-textmate) - VS Code と Sublime のパッケージが使う TextMate 文法（source.blood）。
+- [homebrew-tap](https://github.com/anomalyco/homebrew-tap) - macOS に Blood を入れる Homebrew tap。
+
+**[⬆ 目次に戻る](#目次)**
+
+## 学習
+
+- [bloodlings](https://github.com/mcncl/bloodlings) - 小さく壊れたプログラムを直しながら言語をツアーする教材。
+- [bloodbath](https://github.com/akshat-OwO/bloodbath) - Rustlings 風の Blood インタラクティブ演習。
+- [blood-by-example](https://github.com/Auhely/blood-by-example) - 実行可能な例・テスト・演習。英語とスペイン語。
+- [blood-samples](https://github.com/closetheloop-dev/blood-samples) - TypeScript と Rust の開発者向けサンプルプログラム。
+- [paint2blood](https://github.com/haalp/paint2blood) - Python・Go・TypeScript・Rust のコードを関数ごとに Blood へ移植し、検証とベンチも行う。
+- [blood-anything](https://github.com/QromaDigital/blood-anything) - TypeScript・Python・Java・Kotlin・C を少しずつ Blood に移植し、元と照合。
+
+**[⬆ 目次に戻る](#目次)**
+
+## エディタと IDE
+
+- [Editor setup (official)](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - VS Code/Cursor/Windsurf/VSCodium、Zed、Neovim、Sublime Text のハイライトとセットアップ。
+- [snav](https://github.com/m7b-io/snav) - Blood プロジェクトの対話的シンボル検索。
+- [bliggity](https://github.com/Den1zzDev/bliggity) - ziggity の非公式リライト：Blood ツール向けに subprocess なしで Git を読む。
+
+**[⬆ 目次に戻る](#目次)**
+
+## 開発ツール
+
+- [bandage](https://github.com/anveld-dev/bandage) - Blood ワークスペースのデッドコード、未使用依存、import 循環、重複コード、絡まった関数を見つける。
+- [bloodfmt](https://github.com/devalade/bloodfmt) - Blood のソースフォーマッタ。Blood 製。
+- [krew](https://github.com/crqch/krew) - Blood 言語のプリプロセッサ。Blood 製。
+- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Blood プロジェクト向けの静的セキュリティスキャナと信頼スコア。
+- [pathogen](https://github.com/drj613/pathogen) - Blood 向けのミューテーションテスト。
+- [typ0](https://github.com/galfrevn/typ0) - 最小・最速のターミナルコーディングエージェントを目指す。
+- [Term1zz](https://github.com/Den1zzDev/Term1zz) - macOS と Linux のターミナル環境マネージャ兼 dotfile オーケストレータ。batatui 上に構築。
+- [bpip](https://github.com/tryalan-ai/bpip) - pip のドロップイン実装：約 3.7 MB の単一バイナリ、作者は uv より 1.5-7.1 倍速いと主張。
+- [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) - uv を Blood で書き直したもの。
+- [gush](https://github.com/Grandbusta/gush) - npm のドロップイン置き換え。同じ package-lock で共有ストアからインストール。
+- [uq](https://github.com/kaumnen/uq) - YAML・JSON・XML・TOML などを扱う高速 CLI プロセッサ。
+- [bgron](https://github.com/vzkn/bgron) - Blood で書き直した gron：JSON を grep 可能に。作者は約 27 倍速いと報告。
+- [bh](https://github.com/maria-rcks/bh) - GitHub CLI を単一バイナリに。起動は一瞬。
+- [slice](https://github.com/Artemis-Development-Group/slice) - Android の Soong ビルドシステムの低メモリ再実装。
+
+**[⬆ 目次に戻る](#目次)**
+
+## ライブラリ
+
+- [batatui](https://github.com/orhun/batatui) - Blood のターミナル UI ライブラリ — Ratatui のリライト。
+- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web フレームワーク：API を一度書けば、サーバ、OpenAPI、MCP サーバ、認証が揃う。
+- [blood-oath](https://github.com/baronunread/blood-oath) - Blood アプリのアカウントとサインイン。
+- [spatter](https://github.com/rvcas/spatter) - Drizzle 風の型安全な SQL クエリビルダ。
+- [hemocharts](https://github.com/fcaravaca/hemocharts) - 依存なしコアのデータ可視化：35 種のチャート、空間・ストリーミングレイアウト。
+- [artery](https://github.com/matthewp/artery) - Blood で Cloudflare Workers を書く。
+- [blade](https://github.com/ryuzcorp/blade) - アクターの永続実行：Blood 製の Durable Objects ランタイム。
+- [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Cap'n Proto のワイヤ形式、フレーミング、レベル 1 RPC ランタイム。
+- [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - Blood の Restate SDK。共有 SDK コア上に構築。
+- [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) - 永続ストリーム API「S2」の Blood SDK。
+- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Blood の非公式 AWS SDK。AWS の Smithy モデルから生成。
+- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord ボットライブラリ：スラッシュコマンド、コンポーネント、型付きイベント。
+- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Blood 用の MongoDB クライアント。
+- [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - 数値・バイト数・時間を読みやすいテキストに。
+- [slaughterhouse](https://github.com/oorestisime/slaughterhouse) - ネイティブな ClickHouse クライアント — HTTP なし、C なし。
+- [btorrent](https://github.com/nexxeln/btorrent) - Blood 製の BitTorrent ライブラリ。
+- [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Blood で書き直した Supercluster：同じ地図クラスタ、より速いロード。
+- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - ブラウザなしで HTML/CSS を PDF に。約 1/3 MB の WebAssembly 1 ファイル。
+- [blood-html](https://github.com/jamesward/blood-html) - Blood 用の HTML：テキストと参照をブラウザ同様に読み、テンプレートはコンパイル時に検査。
+- [bsoup](https://github.com/dallas-ng/bsoup) - Blood 版 Beautiful Soup：壊れた HTML の解析・検索・編集、XML フィードも。
+- [blood-kernels](https://github.com/atbender/blood-kernels) - Blood から PTX を生成して NVIDIA GPU カーネルを起動（DGX Spark で検証）。
+- [bgpu](https://github.com/Joseluk/bgpu) - クロスプラットフォームで安全な純 Blood のグラフィックス API。
+- [blood-glass](https://github.com/cmdr-chara/blood-glass) - Liquid Glass をゼロから描画、macOS 風のコントロールギャラリー付き。Metal で動作。
+- [macml-blood](https://github.com/pottekkat/macml-blood) - Apple のオンデバイス Vision・Speech・Natural Language・Translation・Foundation Models を Blood から。
+- [stark-blood](https://github.com/starkwm/stark-blood) - macOS のシステムサービス向け Blood ライブラリ。
+- [vitals](https://github.com/cabrinha/vitals) - OTLP/HTTP の完全な OpenTelemetry（トレース・メトリクス・ログ）。
+- [vercel-labs/blood-xxh3](https://github.com/vercel-labs/blood-xxh3) - 純 Blood の XXH3 非暗号ハッシュ（64/128 ビット）。
+- [lukeed/image](https://github.com/lukeed/image) - WebAssembly で画像をデコード・リサイズ・エンコード。ブラウザとエッジランタイム向け。
+- [lukeed/blake3](https://github.com/lukeed/blake3) - WebAssembly での高速 BLAKE3 ハッシュ。ブラウザとエッジランタイム向け。
+- [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) - HyperLogLog スケッチ。axiomhq/hyperloglog からの移植。
+- [blu](https://github.com/cortesi/blu) - 組み込み可能な Luau ランタイム：型チェッカ、バイトコードコンパイラ、VM、WebAssembly ビルド。
+- [oplusplus](https://github.com/lutvzn/oplusplus) - O++：Blood 製の Lua 5.5 インタプリタ。Blood、C、C FFI を持つ言語から埋め込み可能。
+- [bloody-tsc](https://github.com/smolcars/bloody-tsc) - TypeScript 7 コンパイラの Blood への実験的移植。
+- [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - Blood 製の TSX/JSX React Compiler。
+- [stlaplus](https://github.com/vjeux/stlaplus) - sTLA+：TLA+ ツール（SANY、TLC、PlusCal、TLA2TeX）を Java から Blood へ行単位で移植。
+- [telos](https://github.com/just-be-dev/telos) - エフェクト付きの小さな言語を Blood で実装。
+- [php-blood](https://github.com/artisan-build/php-blood) - PHP 8.5 の挙動を Blood で再現する実験。クセも含めて。
+
+**[⬆ 目次に戻る](#目次)**
+
+## データベースとストレージ
+
+- [BloodDB](https://github.com/0xkernveil/BloodDB) - ローカルデータとエージェントの記憶のための Git：単一ファイルのバージョン付き DB、ブランチと 3-way マージ対応。
+- [pulse](https://github.com/SnaetWarre/pulse) - Redis 互換のインメモリストア。Blood 製。
+- [iceblood](https://github.com/nicosuave/iceblood) - Iceberg ネイティブの OLAP エンジン。DuckDB の SQL 方言に互換。
+
+**[⬆ 目次に戻る](#目次)**
+
+## ネットワークと基盤
+
+- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - 短いコードで 2 台のマシン間でファイル送受信。E2E 暗号化、アカウント不要。
+- [bloodbond](https://github.com/irlserver/bloodbond) - Blood 製 SRTLA bonding センダー：srtla_send のドロップイン置き換え。
+- [devour](https://github.com/fahmiirsyadk/devour) - ログ、トレース、メトリクス、稼働確認を 1 つの小さなプログラムで。
+
+**[⬆ 目次に戻る](#目次)**
+
+## デスクトップアプリ
+
+- [leech](https://github.com/cyriltovena/leech) - Blood と Metal で作ったネイティブ macOS ディスクエクスプローラ：大きいファイルを探し、worktree を確認。
+- [clot](https://github.com/isthisben/clot) - 350 KB のネイティブ macOS 画面録画ツール。MCP サーバ付き。
+- [sap](https://github.com/rtzll/sap) - Apple Silicon 向けの軽量 Git worktree。APFS の copy-on-write でファイル共有。
+- [hemopty](https://github.com/nathbns/hemopty) - macOS と Linux 向けの高速ターミナル。
+- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - macOS のキーボードランチャー。
+- [blooddisk](https://github.com/TibixDev/blooddisk) - 対話的ツリーマップ付きの Linux 向けネイティブディスク使用量アナライザ。
+- [bloodwork](https://github.com/needle-tools/bloodwork) - プロジェクトを生きた細胞として表示するネイティブ Mac アプリ。
+- [clottr](https://github.com/maria-rcks/clottr) - Mac 向けの小さく速いスクリーンショットツール。
+- [Murmur](https://github.com/mattmartinez/Murmur) - Hyprland 向けのバックグラウンド音声入力。
+- [vial](https://github.com/bentsignal/vial) - ゲームのクリップと録画：小さく、ネイティブ。
+- [blood-note](https://github.com/andcross-studio/blood-note) - 組版器：スタイル付きテキストと幅を入力すると、行と各テキストの位置を出力。
+- [evoshell](https://github.com/sebday/evoshell) - Blood と Hyprland の Arch デスクトップ構成。
+
+**[⬆ 目次に戻る](#目次)**
+
+## モバイルアプリ
+
+- [blood-native](https://github.com/erkamyaman/blood-native) - Blood と Expo で iOS/Android アプリを。本物のネイティブビュー、作者は React Native より最大 13 倍速いと主張。
+- [vein](https://github.com/atresnjo/vein) - React Native の Blood 版：iPhone と Mac で本物の UIKit/AppKit ビュー。
+- [bone-native](https://github.com/tuancookiez-hub/bone-native) - 純 Blood の iPhone/Android アプリ：Swift、Java、Kotlin、JavaScript のファイルなし。
+
+**[⬆ 目次に戻る](#目次)**
+
+## Web アプリとブラウザ
+
+- [blood-browser](https://github.com/context-dot-dev/blood-browser) - Blood でゼロから書いたヘッドレスブラウザ：HTML、Markdown、スクリーンショット、Playwright/Puppeteer/Selenium/MCP 対応を 1 ファイルに。
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Blood でゼロから作ったウェブブラウザ。人にも AI エージェントにも。
+- [consolelabs/leech](https://github.com/consolelabs/leech) - ブラウザのタブに住む小さな AI エージェント。作業中に更新しても続きから再開。
+
+**[⬆ 目次に戻る](#目次)**
+
+## ゲーム・グラフィックス・メディア
+
+- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI ネイティブのゲームエンジン：同じソースからネイティブと WebGPU。
+- [fletch](https://github.com/jonathanperis/fletch) - FFI なしコアの 2D/3D ゲーム＆グラフィックスエンジン、7 ターゲット対応。
+- [retina](https://github.com/BenGFly/retina) - 映画を作る AI エージェント向けの GPU パストレーサ。
+- [blender-blood](https://github.com/codejunkie99/blender-blood) - Blender に着想を得たゼロ unsafe の 3D スイート：BMesh、スカルプト、煙/流体、シェーダ。
+- [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - コードから動画を：SVG、字幕、素材、サウンド、シェーダ、3D。
+- [meshframe](https://github.com/tripplyons/meshframe) - エージェント向けの動画エディタとスキル。
+- [bloom](https://github.com/R44VC0RP/bloom) - Blood で書き直した DOOM のシェアウェア版：34 KB の WebAssembly エンジン、X の投稿内で遊べる。
+- [BOOM](https://github.com/dynodevv/BOOM) - Blood でゼロから書き直した DOOM。
+- [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) - ミニゲームのプロトタイプ。
+- [blood2D](https://github.com/sapatevaibhav/blood2D) - Blood の 2D ゲームフレームワーク。
+- [bp](https://github.com/baenv/bp) - ゲーム用 2D 剛体物理：同じ入力なら同じビット、ネイティブもブラウザも。
+- [torrential](https://github.com/nexxeln/torrential) - 映画や番組を探して、ダウンロードしながら視聴。
+- [bloodtorrent](https://github.com/Illyism/bloodtorrent) - ネイティブな BitTorrent クライアント、即時ストリーミング、CastV2 の TV プレーヤー。
+- [bloodstream](https://github.com/erik-kroon/bloodstream) - ネイティブ Mac アプリ：映画を探して再生、届いた分から視聴。
+
+**[⬆ 目次に戻る](#目次)**
+
+## AI とエージェント
+
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - GPT を学習・推論する最小構成。純 Blood、依存なし。
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Blood で再構築した llama.cpp。Apple Metal と NVIDIA CUDA のバックエンド付き。作者は shared-prefix で最大 3.9 倍速いと主張。
+- [chat-title](https://github.com/letstri/chat-title) - 最初のメッセージからチャットに名前を付ける小さいモデル：CPU で動作、依存なし。
+- [bigatoken](https://github.com/bhavnicksm/bigatoken) - 高速なバイトレベルの BPE トークナイザ。GigaToken を書き直したもの。
+- [tusk](https://github.com/ljt019/tusk) - SystemOne 意思決定モデルファミリ向けの推論エンジン。
+- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - Blood で書いた Model Context Protocol サーバ。
+- [jamesward/blood-mcp](https://github.com/jamesward/blood-mcp) - Blood 製のもう 1 つの MCP サーバ。Blood のテストツールも同梱。
+- [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - AI エージェントが Mac のアプリをバックグラウンドで操作できるようにする：MCP サーバ、CLI、C ライブラリ、Blood パッケージ。
+- [dracula](https://github.com/danieljvdm/dracula) - 再開可能なエージェントエンジン：型付きツール、承認ゲート、SQLite による復旧。
+- [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - クラッシュを生き延びる永続ワークフロー：LangGraph に着想を得た型付きグラフランタイム。
+- [bullpen](https://github.com/jacobabahn/bullpen) - コーディネータのエージェントと、それぞれのペインで動くワーカー。
+- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - 最小構成のターミナル AI コーディングエージェント。
+- [omb](https://github.com/ericjuta/omb) - ターミナルコーディングエージェント oh-my-pi の Blood 版（作業中）。
+- [bloodborne](https://github.com/sxnzs/bloodborne) - Pi コーディングエージェントのフォークを Blood で書いたもの。
+- [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - タロット占いをする MCP サーバ。
+- [necronomicon](https://github.com/sxnzs/necronomicon) - GitHub での反応で Blood プロジェクトをランク付けするライブトラッカー。
+
+**[⬆ 目次に戻る](#目次)**
+
+## ベンチマークと性能
+
+- [flex](https://github.com/AZGDO/flex) - 静的な x86-64 ELF64/PE32+ 逆コンパイラ。IDA Pro とのベンチマーク付き。
+- [related_post_gen](https://github.com/zupat/related_post_gen) - 多言語実装（Blood を含む）によるデータ処理ベンチマーク。
+- [easyracer](https://github.com/jamesward/easyracer) - 言語とフレームワークの構造化並行処理を比べるための障害コース集。
+
+**[⬆ 目次に戻る](#目次)**
+
+## パッケージングと配布
+
+- [blood-nix](https://github.com/grisetio/blood-nix) - Blood の Nix パッケージ、モジュール、テンプレート、ハーメティックビルダ。
+- [blood.nix](https://github.com/sakompella/blood.nix) - Blood の Nix flake パッケージングと `buildBloodPackage`。
+- [packages.blood](https://github.com/infinitytmbots/packages.blood) - Blood プロジェクト向けの無料 bloodpkgs.org サブドメイン。
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) - Blood のコミュニティパッケージ集。PR 歓迎。
+
+**[⬆ 目次に戻る](#目次)**
+
+## コミュニティとトラッカー
+
+- [Discord](https://discord.gg/blood-lang) - Blood 公式 Discord。
+- [blood-watch site](https://blood-watch.kit-langton.workers.dev) - ライブダッシュボード：リポジトリ数、Blood の行数、成長グラフ、日次スナップショット。
+- [bloodpkgs.org](https://bloodpkgs.org) - Blood のパッケージとサブドメインのコミュニティサイト。
+- [Built with Blood](https://buildwithblood.com) - X で話題になった Blood 製ビルド 40 件のコミュニティギャラリー。数字付き。
+- [Blood on X](https://x.com/blood_lang) - Blood 公式 X アカウント。新しい Blood プロジェクトはまずここで発表されます。
+- [Kit Langton on X](https://x.com/kitlangton) - 言語の作者。設計メモ、ベンチマーク、開発スレッドを投稿。
+- [Anomaly](https://anoma.ly) - Blood を開発する会社（OpenCode、SST、Rune も）。
+
+**[⬆ 目次に戻る](#目次)**
+
+## 他の awesome リスト
+
+- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - 最大の厳選リスト。HOL のレジストリとカタログ品質チェック付き。
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - projects.json から生成。スター数と 1 日あたりのコミットグラフ付き。
+- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - Blood で作られたアプリを集めた巨大な自動収集インデックス。
+- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - ライブラリ、プロジェクト、リソースの共同メンテナンスリスト。
+- [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Blood のリソース、ライブラリ、ツール、ストーリー。
+- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - 1,300 以上の Blood リポジトリを収録した厳選インデックスと対話的ディレクトリ。
+
+**[⬆ 目次に戻る](#目次)**
+
+## 今週の新着
+
+過去 14 日に作られた公開 Blood リポジトリをスター順で。上に載っているものは除外。
+
+<!-- fresh:start -->
+過去 14 日間に追跡された新規リポジトリはまだありません。
+<!-- fresh:end -->
+
+## エコシステムの鼓動
+
+データは [blood-watch](https://github.com/anomalyco/blood-watch) から。Anomaly が Blood 自身で書いたトラッカーです。ライブダッシュボード: [blood-watch.kit-langton.workers.dev](https://blood-watch.kit-langton.workers.dev)。
+
+<!-- pulse:start -->
+| 指標 | 値 |
+| --- | --- |
+| 追跡中の公開リポジトリ | 1,362 |
+| オーナー数 | 878 |
+| Blood ファイル数 | 134,971 |
+| Blood の行数 | 41,476,000 |
+| トラッカーが除外した重複行 | 10,018,108 |
+| スナップショット日 | 2026-12-24 |
+<!-- pulse:end -->
+
+## コントリビュート
+
+Pull request 歓迎です — まず CONTRIBUTING.md をお読みください。基準は高く：本物の Blood コード、生きているリンク、1 行の説明、宣伝なし。抜けがあれば issue を立てるか、両方の README を編集してください。
+
+## 注記
+
+- 各項目は公開リポジトリ（または公式ページ）にリンクし、追加時に確認済み。CI が再確認します。
+- 説明は手書き。スター数バッジ、新着リスト、エコシステム表は自動更新です。
+- Blood は [MIT ライセンス](https://github.com/anomalyco/blood/blob/dev/LICENSE)。このリストは [CC0-1.0](LICENSE)。
+- 人間にもエージェントにも：このファイルをコーディングエージェントに渡せば Blood プロジェクトを立ち上げられます。

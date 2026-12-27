@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Awesome Blood — danh sách chọn lọc cho ngôn ngữ Blood" width="100%">
+<img src="assets/banner.svg" alt="Awesome Blood — a hand-picked list for the Blood programming language" width="100%">
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-151-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-154-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -13,7 +13,7 @@
 
 **Danh sách chọn lọc mọi thứ đáng biết trong hệ sinh thái [Blood](https://blood-lang.org)** — công cụ chính thức, tài liệu học, editor, thư viện, app, game và AI agent.
 
-[English](README.md) · Tiếng Việt
+Đọc bằng: [English](README.md) · **Tiếng Việt** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 </div>
 
@@ -40,7 +40,7 @@
 - [AI và agent](#ai-và-agent) (16)
 - [Benchmark và hiệu năng](#benchmark-và-hiệu-năng) (3)
 - [Đóng gói và phân phối](#đóng-gói-và-phân-phối) (4)
-- [Cộng đồng và tracker](#cộng-đồng-và-tracker) (4)
+- [Cộng đồng và tracker](#cộng-đồng-và-tracker) (7)
 - [Các list awesome khác](#các-list-awesome-khác) (6)
 - [Mới trong tuần](#mới-trong-tuần)
 - [Nhịp hệ sinh thái](#nhịp-hệ-sinh-thái)
@@ -76,7 +76,7 @@ Sau đó đọc [guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/R
 
 Số sao là badge động nên không bị cũ.
 
-| Project | Là gì | Sao |
+| Project | | Stars |
 | --- | --- | --- |
 | [anomalyco/blood](https://github.com/anomalyco/blood) | compiler, std và các package first-party | ![stars](https://img.shields.io/github/stars/anomalyco/blood?style=flat-square&color=dc1f3a) |
 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | trình duyệt headless viết từ đầu bằng Blood | ![stars](https://img.shields.io/github/stars/context-dot-dev/blood-browser?style=flat-square&color=dc1f3a) |
@@ -303,6 +303,9 @@ Số sao là badge động nên không bị cũ.
 - [Discord](https://discord.gg/blood-lang) - Discord chính thức của Blood.
 - [blood-watch site](https://blood-watch.kit-langton.workers.dev) - Dashboard trực tiếp: số repo, số dòng Blood, biểu đồ tăng trưởng, snapshot hằng ngày.
 - [bloodpkgs.org](https://bloodpkgs.org) - Trang cộng đồng cho package và subdomain của Blood.
+- [Built with Blood](https://buildwithblood.com) - Bộ sưu tập 40 bản build bằng Blood lan truyền trên X, kèm số liệu so sánh từng cái.
+- [Blood on X](https://x.com/blood_lang) - Tài khoản X chính thức của Blood — nơi phần lớn project Blood mới được công bố đầu tiên.
+- [Kit Langton on X](https://x.com/kitlangton) - Người tạo ra ngôn ngữ: ghi chú thiết kế, benchmark và các thread về quá trình xây dựng.
 - [Anomaly](https://anoma.ly) - Công ty đứng sau Blood (cũng là chủ OpenCode, SST, Rune).
 
 **[⬆ Về mục lục](#mục-lục)**
@@ -323,20 +326,12 @@ Số sao là badge động nên không bị cũ.
 Các repo Blood công khai mới trong 14 ngày qua, xếp theo số sao, bỏ những mục đã có ở trên.
 
 <!-- fresh:start -->
-| Repo mới | Là gì | Sao |
-| --- | --- | --- |
-| [danielwh2/native-kit](https://github.com/danielwh2/native-kit) | Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. | ![stars](https://img.shields.io/github/stars/danielwh2/native-kit?style=flat-square&color=dc1f3a) |
-| [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) | Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve. | ![stars](https://img.shields.io/github/stars/kllymx/firecrawl-blood?style=flat-square&color=dc1f3a) |
-| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
-| [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
-| [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
-| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
-| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | LLM inference written in Blood | ![stars](https://img.shields.io/github/stars/Traves-Theberge/llama.blood?style=flat-square&color=dc1f3a) |
+Chưa có repo mới nào được theo dõi trong 14 ngày qua.
 <!-- fresh:end -->
 
 ## Nhịp hệ sinh thái
 
-Số liệu từ blood-watch, tracker mà chính Anomaly viết bằng Blood. Dashboard trực tiếp: [blood-watch.kit-langton.workers.dev](https://blood-watch.kit-langton.workers.dev).
+Số liệu từ [blood-watch](https://github.com/anomalyco/blood-watch), tracker mà chính Anomaly viết bằng Blood. Dashboard trực tiếp: [blood-watch.kit-langton.workers.dev](https://blood-watch.kit-langton.workers.dev).
 
 <!-- pulse:start -->
 | Chỉ số | Giá trị |
