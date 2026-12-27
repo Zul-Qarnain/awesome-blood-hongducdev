@@ -49,7 +49,9 @@ def main() -> int:
         print("push:", p.returncode, p.stderr.strip()[:200])
 
     # 2) bot jobs
-    job = "check-links" if (args.all_links or dt.datetime.now().weekday() == 0) else "review-pr"
+    now = dt.datetime.now()
+    weekly_links = now.weekday() == 0 and now.hour < 8   # one link sweep on monday morning
+    job = "check-links" if (args.all_links or weekly_links) else "review-pr"
     r = run([PY, "scripts/blood_bot.py", job])
     print(r.stdout.strip() or r.stderr.strip())
     r = run([PY, "scripts/blood_bot.py", "find-new"])
