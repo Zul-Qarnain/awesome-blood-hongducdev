@@ -179,6 +179,8 @@
   "https://github.com/robzilla1738/blood-transfusion": "Gửi file giữa hai máy bằng mã ngắn. Mã hoá đầu-cuối, không cần tài khoản.",
   "https://github.com/irlserver/bloodbond": "SRTLA bonding sender viết bằng Blood: bản thay thế trực tiếp cho srtla_send.",
   "https://github.com/fahmiirsyadk/devour": "Log, trace, metric và kiểm tra uptime trong một chương trình nhỏ.",
+  "https://github.com/ChloeVPin/Bloodcast": "Trình khởi chạy macOS nhỏ viết bằng Blood, có Liquid Glass native.",
+  "https://github.com/BackplaneWorks/kicad-blood": "Bản port thử nghiệm engine board/schematic của KiCad sang Blood, kèm editor desktop.",
   "https://github.com/cyriltovena/leech": "Trình duyệt ổ đĩa macOS native, dựng bằng Blood và Metal: tìm file lớn, xem worktree.",
   "https://github.com/isthisben/clot": "Trình quay màn hình macOS native chỉ 350 KB, kèm MCP server.",
   "https://github.com/rtzll/sap": "Git worktree nhẹ nhàng cho Apple Silicon, chia sẻ file copy-on-write trên APFS.",

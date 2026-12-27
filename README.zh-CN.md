@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-159-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-161-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -33,7 +33,7 @@
 - [库](#库) (38)
 - [数据库与存储](#数据库与存储) (3)
 - [网络与基础设施](#网络与基础设施) (3)
-- [桌面应用](#桌面应用) (12)
+- [桌面应用](#桌面应用) (14)
 - [移动应用](#移动应用) (3)
 - [Web 应用与浏览器](#web-应用与浏览器) (3)
 - [游戏、图形与媒体](#游戏图形与媒体) (15)
@@ -214,6 +214,8 @@ blood run
 
 ## 桌面应用
 
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - 用 Blood 写的小型 macOS 启动器，带原生 Liquid Glass。
+- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - 把 KiCad 的板级与原理图引擎实验性移植到 Blood，并附带桌面编辑器。
 - [leech](https://github.com/cyriltovena/leech) - 用 Blood 与 Metal 构建的原生 macOS 磁盘浏览器：找大文件、查看 worktree。
 - [clot](https://github.com/isthisben/clot) - 350 KB 的原生 macOS 录屏工具，附带 MCP server。
 - [sap](https://github.com/rtzll/sap) - 面向 Apple Silicon 的轻量 Git worktree，APFS 上写时复制共享文件。

@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-159-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-161-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -33,7 +33,7 @@
 - [Thư viện](#thư-viện) (38)
 - [Cơ sở dữ liệu và lưu trữ](#cơ-sở-dữ-liệu-và-lưu-trữ) (3)
 - [Mạng và hạ tầng](#mạng-và-hạ-tầng) (3)
-- [App desktop](#app-desktop) (12)
+- [App desktop](#app-desktop) (14)
 - [App mobile](#app-mobile) (3)
 - [App web và trình duyệt](#app-web-và-trình-duyệt) (3)
 - [Game, đồ hoạ và media](#game-đồ-hoạ-và-media) (15)
@@ -214,6 +214,8 @@ Số sao là badge động nên không bị cũ.
 
 ## App desktop
 
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Trình khởi chạy macOS nhỏ viết bằng Blood, có Liquid Glass native.
+- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - Bản port thử nghiệm engine board/schematic của KiCad sang Blood, kèm editor desktop.
 - [leech](https://github.com/cyriltovena/leech) - Trình duyệt ổ đĩa macOS native, dựng bằng Blood và Metal: tìm file lớn, xem worktree.
 - [clot](https://github.com/isthisben/clot) - Trình quay màn hình macOS native chỉ 350 KB, kèm MCP server.
 - [sap](https://github.com/rtzll/sap) - Git worktree nhẹ nhàng cho Apple Silicon, chia sẻ file copy-on-write trên APFS.

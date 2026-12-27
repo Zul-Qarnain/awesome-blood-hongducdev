@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-159-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-161-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -33,7 +33,7 @@
 - [ライブラリ](#ライブラリ) (38)
 - [データベースとストレージ](#データベースとストレージ) (3)
 - [ネットワークと基盤](#ネットワークと基盤) (3)
-- [デスクトップアプリ](#デスクトップアプリ) (12)
+- [デスクトップアプリ](#デスクトップアプリ) (14)
 - [モバイルアプリ](#モバイルアプリ) (3)
 - [Web アプリとブラウザ](#web-アプリとブラウザ) (3)
 - [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (15)
@@ -214,6 +214,8 @@ blood run
 
 ## デスクトップアプリ
 
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Blood で書かれた小さな macOS ランチャー。ネイティブ Liquid Glass 付き。
+- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。
 - [leech](https://github.com/cyriltovena/leech) - Blood と Metal で作ったネイティブ macOS ディスクエクスプローラ：大きいファイルを探し、worktree を確認。
 - [clot](https://github.com/isthisben/clot) - 350 KB のネイティブ macOS 画面録画ツール。MCP サーバ付き。
 - [sap](https://github.com/rtzll/sap) - Apple Silicon 向けの軽量 Git worktree。APFS の copy-on-write でファイル共有。

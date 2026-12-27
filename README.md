@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-159-dc1f3a?style=flat-square)](#contents)
+[![Projects](https://img.shields.io/badge/projects-161-dc1f3a?style=flat-square)](#contents)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -33,7 +33,7 @@ Read this in: **English** · [Tiếng Việt](README.vi.md) · [简体中文](RE
 - [Libraries](#libraries) (38)
 - [Databases and storage](#databases-and-storage) (3)
 - [Networking and infrastructure](#networking-and-infrastructure) (3)
-- [Desktop apps](#desktop-apps) (12)
+- [Desktop apps](#desktop-apps) (14)
 - [Mobile apps](#mobile-apps) (3)
 - [Web apps and browsers](#web-apps-and-browsers) (3)
 - [Games, graphics and media](#games-graphics-and-media) (15)
@@ -214,6 +214,8 @@ Star counts are live badges, so they age well.
 
 ## Desktop apps
 
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - A small macOS launcher written in Blood, with native Liquid Glass.
+- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - An experimental port of KiCad's board and schematic engine to Blood, with a desktop editor.
 - [leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal: find large files, review worktrees.
 - [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server.
 - [sap](https://github.com/rtzll/sap) - Lightweight Git worktrees for Apple Silicon, with copy-on-write file sharing on APFS.

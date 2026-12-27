@@ -48,7 +48,7 @@
    "key": "desktop",
    "en": "Apps — desktop",
    "vi": "App — desktop",
-   "count": 12
+   "count": 14
   },
   {
    "key": "mobile",
@@ -729,6 +729,20 @@
    "en": "Logs, traces, metrics and uptime checks in one small program.",
    "vi": "Log, trace, metric và kiểm tra uptime trong một chương trình nhỏ.",
    "section": "net"
+  },
+  {
+   "name": "Bloodcast",
+   "url": "https://github.com/ChloeVPin/Bloodcast",
+   "en": "A small macOS launcher written in Blood, with native Liquid Glass.",
+   "vi": "Trình khởi chạy macOS nhỏ viết bằng Blood, có Liquid Glass native.",
+   "section": "desktop"
+  },
+  {
+   "name": "kicad-blood",
+   "url": "https://github.com/BackplaneWorks/kicad-blood",
+   "en": "An experimental port of KiCad's board and schematic engine to Blood, with a desktop editor.",
+   "vi": "Bản port thử nghiệm engine board/schematic của KiCad sang Blood, kèm editor desktop.",
+   "section": "desktop"
   },
   {
    "name": "leech",

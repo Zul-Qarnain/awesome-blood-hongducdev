@@ -179,6 +179,8 @@
   "https://github.com/robzilla1738/blood-transfusion": "Send files between two computers with a short code. End-to-end encrypted, no accounts.",
   "https://github.com/irlserver/bloodbond": "An SRTLA bonding sender in Blood: a drop-in rewrite of srtla_send.",
   "https://github.com/fahmiirsyadk/devour": "Logs, traces, metrics and uptime checks in one small program.",
+  "https://github.com/ChloeVPin/Bloodcast": "A small macOS launcher written in Blood, with native Liquid Glass.",
+  "https://github.com/BackplaneWorks/kicad-blood": "An experimental port of KiCad's board and schematic engine to Blood, with a desktop editor.",
   "https://github.com/cyriltovena/leech": "A native macOS disk explorer built with Blood and Metal: find large files, review worktrees.",
   "https://github.com/isthisben/clot": "A 350 KB native macOS screen recorder with an MCP server.",
   "https://github.com/rtzll/sap": "Lightweight Git worktrees for Apple Silicon, with copy-on-write file sharing on APFS.",
