@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import os
+import json
 import subprocess
 import sys
 
@@ -37,25 +38,58 @@ def main() -> int:
     args = ap.parse_args()
 
     git("pull", "--ff-only", "--quiet")
+    report: list[str] = []
 
     # 1) stats
     r = run([PY, "scripts/update_pulse.py"])
-    print(r.stdout.strip() or r.stderr.strip())
     if git("diff", "--quiet").returncode != 0:
         git("add", *[f for f in os.listdir(ROOT) if f.startswith("README") and f.endswith(".md")])
         c = git("commit", "-m", "🔧 chore(stats): refresh the ecosystem pulse and fresh list")
-        print(c.stdout.strip()[:200] or c.stderr.strip()[:200])
         p = git("push", "--quiet")
-        print("push:", p.returncode, p.stderr.strip()[:200])
+        sha = git("rev-parse", "--short", "HEAD").stdout.strip()
+        report.append(f"📊 stats refreshed and pushed ({sha}) push_rc={p.returncode}")
 
-    # 2) bot jobs
+    # 2) PR review
+    r = run([PY, "scripts/blood_bot.py", "review-pr", "--json", "--no-notify"])
+    try:
+        data = json.loads(r.stdout[r.stdout.index("{"):])
+    except Exception:
+        data = {}
+        report.append("⚠️ review-pr: " + (r.stdout or r.stderr).strip()[:400])
+    for rv in data.get("pr_reviews", []):
+        if rv.get("verdict") not in ("skipped",):
+            report.append(f"🔎 PR #{rv['number']}: {rv.get('verdict')} (commented={rv.get('commented')}) " + "; ".join(rv.get("problems", [])[:3]))
+
+    # 3) new projects
+    r = run([PY, "scripts/blood_bot.py", "find-new", "--json", "--no-notify"])
+    try:
+        data = json.loads(r.stdout[r.stdout.index("{"):])
+    except Exception:
+        data = {}
+        report.append("⚠️ find-new: " + (r.stdout or r.stderr).strip()[:400])
+    newp = data.get("new_projects", [])
+    if newp:
+        report.append(f"🩸 new Blood projects not in the list yet ({len(newp)}):")
+        report += [f"- {c['name']} ({c['stars']}★) — {c['desc'][:90]}" for c in newp]
+
+    # 4) links, once a week
     now = dt.datetime.now()
-    weekly_links = now.weekday() == 0 and now.hour < 8   # one link sweep on monday morning
-    job = "check-links" if (args.all_links or weekly_links) else "review-pr"
-    r = run([PY, "scripts/blood_bot.py", job])
-    print(r.stdout.strip() or r.stderr.strip())
-    r = run([PY, "scripts/blood_bot.py", "find-new"])
-    print(r.stdout.strip() or r.stderr.strip())
+    if args.all_links or (now.weekday() == 0 and now.hour < 8):
+        r = run([PY, "scripts/blood_bot.py", "check-links", "--json", "--no-notify"])
+        try:
+            data = json.loads(r.stdout[r.stdout.index("{"):])
+        except Exception:
+            data = {}
+            report.append("⚠️ check-links: " + (r.stdout or r.stderr).strip()[:400])
+        links = data.get("links", {})
+        if links:
+            report.append(f"🔗 links checked: {links.get('checked')}, failed: {len(links.get('failed', []))}")
+            report += [f"- {b['code']} {b['url']}" for b in links.get("failed", [])[:10]]
+
+    # silent run when nothing needs attention (hermes treats empty stdout as no message)
+    if report:
+        print("🩸 awesome-blood maintenance")
+        print("\n".join(report))
     return 0
 
 

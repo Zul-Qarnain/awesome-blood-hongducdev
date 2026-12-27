@@ -363,6 +363,7 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=15)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--no-notify", action="store_true", help="skip the built-in telegram send; the caller delivers")
     args = ap.parse_args()
 
     if not TOKEN:
@@ -399,7 +400,8 @@ def main() -> int:
         print(json.dumps(report, ensure_ascii=False, indent=1))
     else:
         print("\n".join(lines))
-    notify("\n".join(lines))
+    if not args.no_notify:
+        notify("\n".join(lines))
     return 0
 
 
