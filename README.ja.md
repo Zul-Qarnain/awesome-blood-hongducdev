@@ -333,13 +333,7 @@ blood run
 過去 14 日に作られた公開 Blood リポジトリをスター順で。上に載っているものは除外。
 
 <!-- fresh:start -->
-| 新しいリポジトリ | 内容 | スター |
-| --- | --- | --- |
-| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
-| [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
-| [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
-| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
-| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | LLM inference written in Blood | ![stars](https://img.shields.io/github/stars/Traves-Theberge/llama.blood?style=flat-square&color=dc1f3a) |
+過去 14 日間に追跡された新規リポジトリはまだありません。
 <!-- fresh:end -->
 
 ## エコシステムの鼓動
