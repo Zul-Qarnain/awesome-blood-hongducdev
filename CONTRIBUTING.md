@@ -1,0 +1,43 @@
+# Contributing to Awesome Blood
+
+Thanks for helping. This list is curated by hand: fewer, better entries beat long ones.
+
+## Adding a project
+
+1. Open a pull request that edits **both** `README.md` and `README.vi.md` (or open an issue and a maintainer will add it).
+2. Put the entry in the right section, in alphabetical order within that section.
+3. Use exactly this shape, one line, description ending with a period:
+
+   ```md
+   - [project-name](https://github.com/OWNER/REPO) - What it does, in one neutral sentence.
+   ```
+
+## What gets in
+
+- The project **contains real Blood code** (`.blood` files, not just a mention of Blood).
+- The link works, the repository is public, and it has a README.
+- The description is factual and short: what it is, not why it is amazing.
+- One entry per project; no duplicates, no re-listed forks without a difference worth noting.
+
+## What does not get in
+
+- Dead links, empty repositories, or repositories with no license file.
+- Marketing copy, superlatives, emoji-only descriptions, referral links, or affiliate links.
+- Closed-source products, unless they are official Blood tooling.
+- Self-promotion of something that does not exist yet (a landing page without code).
+
+## Language
+
+- `README.md` is English and `README.vi.md` is Vietnamese. Both must stay in sync: same entries, same order.
+- English descriptions: sentence case, capital first letter, period at the end, no trailing exclamation mark.
+- Vietnamese descriptions: natural Vietnamese, keep technical terms and product names as they are.
+
+## Fixing or removing
+
+Open a PR or an issue when an entry:
+
+- moved to a new owner or repository,
+- became archived or unmaintained,
+- no longer works with the current Blood release.
+
+Section order is intentional: official work first, then learning, editors, tools, libraries, apps, and the wider community.

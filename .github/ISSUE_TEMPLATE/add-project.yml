@@ -1,0 +1,57 @@
+name: Suggest a project
+description: Suggest a Blood project for the list (you can also open a pull request that edits both README files).
+title: "Add: <project-name>"
+labels: ["addition"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Short name to show in the list
+      placeholder: project-name
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Best section
+      options:
+        - Official (Anomaly)
+        - Learning
+        - Editors and IDEs
+        - Developer tools
+        - Libraries
+        - Databases and storage
+        - Networking and infrastructure
+        - Desktop apps
+        - Mobile apps
+        - Web apps and browsers
+        - Games, graphics and media
+        - AI and agents
+        - Benchmarks and performance
+        - Packaging and distributions
+        - Community and trackers
+    validations:
+      required: true
+  - type: textarea
+    id: desc
+    attributes:
+      label: One-line description (English)
+      description: What it is, factual, period at the end.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The repository contains real Blood code (.blood files)
+          required: true
+        - label: The link works and the repository has a README
+          required: true

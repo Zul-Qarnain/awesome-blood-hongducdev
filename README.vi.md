@@ -1,0 +1,357 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Awesome Blood — danh sách chọn lọc cho ngôn ngữ Blood" width="100%">
+
+# Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+[![Projects](https://img.shields.io/badge/projects-151-dc1f3a?style=flat-square)](#mục-lục)
+[![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+[![Last commit](https://img.shields.io/github/last-commit/hongducdev/awesome-blood?style=flat-square)](https://github.com/hongducdev/awesome-blood/commits/main)
+[![Stars](https://img.shields.io/github/stars/hongducdev/awesome-blood?style=flat-square&color=dc1f3a)](https://github.com/hongducdev/awesome-blood/stargazers)
+
+**Danh sách chọn lọc mọi thứ đáng biết trong hệ sinh thái [Blood](https://blood-lang.org)** — công cụ chính thức, tài liệu học, editor, thư viện, app, game và AI agent.
+
+[English](README.md) · Tiếng Việt
+
+</div>
+
+> [!WARNING]
+> **Blood còn ở giai đoạn tiền-alpha rất sớm.** Ngôn ngữ thay đổi phá vỡ tương thích giữa các bản, phần mật mã chưa được kiểm toán, và ownership checker còn [lỗ hổng đã biết](https://github.com/anomalyco/blood/blob/dev/.github/SECURITY.md). Hãy coi mọi project dưới đây là thử nghiệm.
+
+## List này khác gì?
+
+- **Chọn tay, không crawl** — mỗi mục đều được đọc trước khi thêm; không có bãi rác gom tự động.
+- **Có kiểm chứng** — mỗi mục có code Blood thật, link còn sống và có giấy phép; CI kiểm lại toàn bộ link mỗi lần push.
+- **Song ngữ** — tiếng Anh và tiếng Việt khớp nhau từng mục.
+- **Cập nhật liên tục** — bảng hệ sinh thái và danh sách "mới trong tuần" được sinh lại bằng script từ dữ liệu [blood-watch](https://github.com/anomalyco/blood-watch).
+
+## Blood là gì?
+
+Blood là ngôn ngữ lập trình đa dụng của [Anomaly](https://anoma.ly), biên dịch ra mã máy native và WebAssembly. An toàn bộ nhớ nhờ kiểm tra ownership lúc compile, **không có garbage collector**; có **typed effects** để test thay được service; **check và test tăng dần**; **`@derive`** sinh code lúc compile; và mang sẵn thư viện cho UI native, SQL, HTTP, JSON... Công khai từ tháng 12/2026 và vượt 14.000 sao trong hai tuần đầu.
+
+## Bắt đầu từ đây
+
+```sh
+curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh &&
+  sh install.sh
+export PATH="$HOME/.blood/bin:$PATH"
+
+blood new hello && cd hello
+blood test
+blood run
+```
+
+Sau đó đọc [guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md), chạy `blood guide` và `blood guide std`, rồi cài [editor](https://github.com/anomalyco/blood/blob/dev/editors/README.md). Làm việc với coding agent? Đưa nó [skills/blood/SKILL.md](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) hoặc [blood-lang.org/llms.txt](https://blood-lang.org/llms.txt) trước.
+
+## Đáng chú ý lúc này
+
+Số sao là badge động nên không bị cũ.
+
+| Project | Là gì | Sao |
+| --- | --- | --- |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | compiler, std và các package first-party | ![stars](https://img.shields.io/github/stars/anomalyco/blood?style=flat-square&color=dc1f3a) |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | trình duyệt headless viết từ đầu bằng Blood | ![stars](https://img.shields.io/github/stars/context-dot-dev/blood-browser?style=flat-square&color=dc1f3a) |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | studio làm phim theo kiểu code-first | ![stars](https://img.shields.io/github/stars/anomalyco/bloodshot?style=flat-square&color=dc1f3a) |
+| [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) | app iOS/Android native với Expo | ![stars](https://img.shields.io/github/stars/erkamyaman/blood-native?style=flat-square&color=dc1f3a) |
+| [cyriltovena/leech](https://github.com/cyriltovena/leech) | trình duyệt ổ đĩa macOS native trên Metal | ![stars](https://img.shields.io/github/stars/cyriltovena/leech?style=flat-square&color=dc1f3a) |
+| [orhun/batatui](https://github.com/orhun/batatui) | Ratatui viết lại cho Blood | ![stars](https://img.shields.io/github/stars/orhun/batatui?style=flat-square&color=dc1f3a) |
+| [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) | data store có version, có branch cho agent | ![stars](https://img.shields.io/github/stars/0xkernveil/BloodDB?style=flat-square&color=dc1f3a) |
+| [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) | train và chạy GPT không cần dependency | ![stars](https://img.shields.io/github/stars/vixhal-baraiya/microgpt-blood?style=flat-square&color=dc1f3a) |
+
+## Mục lục
+
+- [Chính thức (Anomaly)](#chính-thức-anomaly) (20)
+- [Học Blood](#học-blood) (6)
+- [Editor và IDE](#editor-và-ide) (3)
+- [Công cụ cho dev](#công-cụ-cho-dev) (14)
+- [Thư viện](#thư-viện) (37)
+- [Cơ sở dữ liệu và lưu trữ](#cơ-sở-dữ-liệu-và-lưu-trữ) (3)
+- [Mạng và hạ tầng](#mạng-và-hạ-tầng) (3)
+- [App desktop](#app-desktop) (12)
+- [App mobile](#app-mobile) (3)
+- [App web và trình duyệt](#app-web-và-trình-duyệt) (3)
+- [Game, đồ hoạ và media](#game-đồ-hoạ-và-media) (14)
+- [AI và agent](#ai-và-agent) (16)
+- [Benchmark và hiệu năng](#benchmark-và-hiệu-năng) (3)
+- [Đóng gói và phân phối](#đóng-gói-và-phân-phối) (4)
+- [Cộng đồng và tracker](#cộng-đồng-và-tracker) (4)
+- [Các list awesome khác](#các-list-awesome-khác) (6)
+- [Đáng chú ý lúc này](#đáng-chú-ý-lúc-này)
+- [Mới trong tuần](#mới-trong-tuần)
+- [Nhịp hệ sinh thái](#nhịp-hệ-sinh-thái)
+- [Đóng góp](#đóng-góp)
+
+## Chính thức (Anomaly)
+
+- [Blood](https://github.com/anomalyco/blood) - Ngôn ngữ: compiler, standard library, package và app first-party. Giấy phép MIT.
+- [blood-lang.org](https://blood-lang.org) - Trang chủ: cách cài, benchmark so với ripgrep/jq/zig và phần giới thiệu.
+- [Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - Hướng dẫn chính thức về cú pháp, ownership, effect, service và package.
+- [Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Các chương trình nhỏ chạy được, đi kèm compiler.
+- [blood guide](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - Có sẵn trong CLI: `blood guide` giải thích ngôn ngữ, `blood guide std` giải thích standard library.
+- [Skills for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Hướng dẫn dành cho coding agent (kèm reference) mà chính maintainer dùng cho agent của họ.
+- [llms.txt](https://blood-lang.org/llms.txt) - File onboarding cho LLM: cách cài, editor, ví dụ đã kiểm chứng.
+- [Changelog](https://blood-lang.org/changelog) - Ghi chú phát hành; ngôn ngữ vẫn thay đổi phá vỡ tương thích giữa các bản (tiền-alpha).
+- [Releases](https://github.com/anomalyco/blood/releases) - Compiler dựng sẵn cho macOS (Apple Silicon), Linux x86-64/arm64 và Windows (thử nghiệm).
+- [Windows bootstrap guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - Cách bộ toolchain Windows (đang thử nghiệm) được dựng nên.
+- [bloodshot](https://github.com/anomalyco/bloodshot) - Studio làm phim theo kiểu code-first, viết bằng Blood.
+- [blood-watch](https://github.com/anomalyco/blood-watch) - Theo dõi các repo Blood công khai: số liệu, diff, biểu đồ, tải CSV/JSON. Viết bằng Blood.
+- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Benchmark tái lập được, zero-unsafe, so với Rust, C, C++, Go, Zig và Rattle.
+- [thorn](https://github.com/anomalyco/thorn) - Package manager kiêm build system với recipe viết bằng JavaScript, viết bằng Blood.
+- [thorn-packages](https://github.com/anomalyco/thorn-packages) - Registry package mặc định của thorn.
+- [casket](https://github.com/anomalyco/casket) - Cô lập môi trường build native cho Linux và macOS, viết bằng Blood.
+- [bpack](https://github.com/anomalyco/bpack) - Dựng image OCI cho Linux thẳng từ Dockerfile bằng Blood, không cần Docker hay daemon.
+- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Grammar Tree-sitter cho Blood (bản parser sinh tự động, mirror của phần editor).
+- [blood-textmate](https://github.com/anomalyco/blood-textmate) - Grammar TextMate (source.blood) dùng cho package VS Code và Sublime.
+- [homebrew-tap](https://github.com/anomalyco/homebrew-tap) - Homebrew tap để cài Blood trên macOS.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Học Blood
+
+- [bloodlings](https://github.com/mcncl/bloodlings) - Học ngôn ngữ theo kiểu hướng dẫn, sửa các chương trình nhỏ bị lỗi.
+- [bloodbath](https://github.com/akshat-OwO/bloodbath) - Bài tập tương tác kiểu Rustlings dành cho Blood.
+- [blood-by-example](https://github.com/Auhely/blood-by-example) - Ví dụ chạy được, test và bài tập, bằng tiếng Anh và Tây Ban Nha.
+- [blood-samples](https://github.com/closetheloop-dev/blood-samples) - Chương trình mẫu viết cho dev TypeScript và Rust.
+- [paint2blood](https://github.com/haalp/paint2blood) - Chuyển code Python, Go, TypeScript, Rust sang Blood từng hàm một; kiểm và benchmark từng hàm.
+- [blood-anything](https://github.com/QromaDigital/blood-anything) - Chuyển TypeScript, Python, Java, Kotlin hay C sang Blood từng phần, đối chiếu với bản gốc.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Editor và IDE
+
+- [Editor setup (official)](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - Highlight và cách cài cho VS Code/Cursor/Windsurf/VSCodium, Zed, Neovim và Sublime Text.
+- [snav](https://github.com/m7b-io/snav) - Tìm symbol tương tác cho project Blood.
+- [bliggity](https://github.com/Den1zzDev/bliggity) - Bản viết lại (không chính thức) của ziggity: đọc Git không cần subprocess cho tool Blood.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Công cụ cho dev
+
+- [bandage](https://github.com/anveld-dev/bandage) - Tìm code chết, dependency không dùng, vòng import, code lặp và hàm rối trong workspace Blood.
+- [bloodfmt](https://github.com/devalade/bloodfmt) - Formatter mã nguồn Blood, viết bằng Blood.
+- [krew](https://github.com/crqch/krew) - Preprocessor cho ngôn ngữ Blood, viết bằng Blood.
+- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Scanner bảo mật tĩnh và chấm điểm tin cậy cho project Blood.
+- [pathogen](https://github.com/drj613/pathogen) - Mutation testing cho Blood.
+- [typ0](https://github.com/galfrevn/typ0) - Hướng tới là terminal coding agent nhỏ và nhanh nhất.
+- [Term1zz](https://github.com/Den1zzDev/Term1zz) - Quản lý môi trường terminal và dotfile cho Linux/macOS, dựng trên batatui.
+- [bpip](https://github.com/tryalan-ai/bpip) - Bản pip thay thế trực tiếp: một binary ~3,7 MB, tác giả nói nhanh hơn uv 1,5-7,1 lần.
+- [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) - Bản viết lại của uv bằng Blood.
+- [gush](https://github.com/Grandbusta/gush) - Bản thay thế npm: cài từ store dùng chung, đọc đúng package-lock cũ.
+- [uq](https://github.com/kaumnen/uq) - Xử lý YAML, JSON, XML, TOML và hơn nữa ngay trên command line.
+- [bgron](https://github.com/vzkn/bgron) - gron viết lại bằng Blood: biến JSON thành dạng grep được, tác giả nói nhanh hơn ~27 lần.
+- [bh](https://github.com/maria-rcks/bh) - gh, nhưng khởi động tức thì.
+- [slice](https://github.com/Artemis-Development-Group/slice) - Bản làm lại, ngốn ít RAM, của hệ thống build Soong trong Android.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Thư viện
+
+- [batatui](https://github.com/orhun/batatui) - Thư viện làm terminal UI cho Blood — bản viết lại của Ratatui.
+- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework: viết API một lần, có server, OpenAPI, MCP server và auth.
+- [blood-oath](https://github.com/baronunread/blood-oath) - Tài khoản và đăng nhập cho app Blood.
+- [spatter](https://github.com/rvcas/spatter) - Query builder SQL type-safe theo kiểu Drizzle.
+- [hemocharts](https://github.com/fcaravaca/hemocharts) - Vẽ dữ liệu với core không phụ thuộc: 35 loại chart, layout không gian và streaming.
+- [artery](https://github.com/matthewp/artery) - Cloudflare Workers bằng Blood.
+- [blade](https://github.com/ryuzcorp/blade) - Actor durable execution: runtime Durable Objects viết bằng Blood.
+- [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Wire format, framing và RPC level 1 của Cap'n Proto.
+- [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - SDK Restate cho Blood, dựng trên shared core của SDK.
+- [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) - SDK Blood cho S2, API durable streams.
+- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - SDK AWS (không chính thức) cho Blood, sinh từ Smithy model của AWS.
+- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Thư viện bot Discord: slash command, component, event có kiểu.
+- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Client MongoDB cho Blood.
+- [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Đổi số, dung lượng, khoảng thời gian và thời điểm thành chữ dễ đọc.
+- [slaughterhouse](https://github.com/oorestisime/slaughterhouse) - Client ClickHouse native — không qua HTTP, không dùng C.
+- [btorrent](https://github.com/nexxeln/btorrent) - Thư viện BitTorrent bằng Blood.
+- [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Supercluster viết lại bằng Blood: cùng cluster trên bản đồ, tải nhanh hơn.
+- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML/CSS ra PDF không cần browser: một file WebAssembly cỡ 1/3 MB.
+- [blood-html](https://github.com/jamesward/blood-html) - HTML cho Blood: đọc text và reference giống browser, template được kiểm lúc compile.
+- [bsoup](https://github.com/dallas-ng/bsoup) - Beautiful Soup cho Blood: parse, tìm và sửa HTML lỗi, kèm XML/RSS/Atom.
+- [blood-kernels](https://github.com/atbender/blood-kernels) - Sinh PTX và chạy GPU kernel NVIDIA từ Blood (đã test trên DGX Spark).
+- [bgpu](https://github.com/Joseluk/bgpu) - API đồ họa đa nền tảng, an toàn, viết hoàn toàn bằng Blood.
+- [blood-glass](https://github.com/cmdr-chara/blood-glass) - Liquid Glass vẽ từ đầu, kèm gallery control kiểu macOS; chạy trên Metal.
+- [macml-blood](https://github.com/pottekkat/macml-blood) - Vision, Speech, Natural Language, Translation và Foundation Models on-device của Apple cho Blood.
+- [stark-blood](https://github.com/starkwm/stark-blood) - Thư viện Blood cho dịch vụ hệ thống macOS.
+- [vitals](https://github.com/cabrinha/vitals) - OpenTelemetry đầy đủ (trace, metric, log) qua OTLP/HTTP.
+- [vercel-labs/blood-xxh3](https://github.com/vercel-labs/blood-xxh3) - Hash XXH3 (không mật mã) 64/128-bit, viết hoàn toàn bằng Blood.
+- [lukeed/image](https://github.com/lukeed/image) - Decode, resize và encode ảnh trong WebAssembly cho browser và edge runtime.
+- [lukeed/blake3](https://github.com/lukeed/blake3) - Hash BLAKE3 nhanh trong WebAssembly cho browser và edge runtime.
+- [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) - Sketch HyperLogLog, port từ axiomhq/hyperloglog.
+- [blu](https://github.com/cortesi/blu) - Runtime Luau nhúng được: type checker, compiler bytecode, VM và bản WebAssembly.
+- [oplusplus](https://github.com/lutvzn/oplusplus) - O++: interpreter Lua 5.5 bằng Blood, nhúng được vào Blood, C và ngôn ngữ có C FFI.
+- [bloody-tsc](https://github.com/smolcars/bloody-tsc) - Bản port thử nghiệm compiler TypeScript 7 sang Blood.
+- [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - React Compiler cho TSX/JSX viết bằng Blood.
+- [stlaplus](https://github.com/vjeux/stlaplus) - sTLA+: port từng dòng bộ công cụ TLA+ (SANY, TLC, PlusCal, TLA2TeX) từ Java sang Blood.
+- [telos](https://github.com/just-be-dev/telos) - Telos: một ngôn ngữ nhỏ có effect, viết bằng Blood.
+- [php-blood](https://github.com/artisan-build/php-blood) - Thí nghiệm tái tạo hành vi PHP 8.5 bằng Blood, kể cả các quirks.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Cơ sở dữ liệu và lưu trữ
+
+- [BloodDB](https://github.com/0xkernveil/BloodDB) - Git cho dữ liệu local và bộ nhớ agent: database một file, có version, branch và 3-way merge.
+- [pulse](https://github.com/SnaetWarre/pulse) - Store in-memory tương thích Redis, viết bằng Blood.
+- [iceblood](https://github.com/nicosuave/iceblood) - Engine OLAP native cho Iceberg, tương thích cú pháp SQL của DuckDB.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Mạng và hạ tầng
+
+- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Gửi file giữa hai máy bằng mã ngắn. Mã hoá đầu-cuối, không cần tài khoản.
+- [bloodbond](https://github.com/irlserver/bloodbond) - SRTLA bonding sender viết bằng Blood: bản thay thế trực tiếp cho srtla_send.
+- [devour](https://github.com/fahmiirsyadk/devour) - Log, trace, metric và kiểm tra uptime trong một chương trình nhỏ.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## App desktop
+
+- [leech](https://github.com/cyriltovena/leech) - Trình duyệt ổ đĩa macOS native, dựng bằng Blood và Metal: tìm file lớn, xem worktree.
+- [clot](https://github.com/isthisben/clot) - Trình quay màn hình macOS native chỉ 350 KB, kèm MCP server.
+- [sap](https://github.com/rtzll/sap) - Git worktree nhẹ nhàng cho Apple Silicon, chia sẻ file copy-on-write trên APFS.
+- [hemopty](https://github.com/nathbns/hemopty) - Terminal nhanh cho macOS và Linux.
+- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - Trình khởi chạy bằng bàn phím cho macOS.
+- [blooddisk](https://github.com/TibixDev/blooddisk) - Phân tích dung lượng ổ đĩa cho Linux với treemap tương tác.
+- [bloodwork](https://github.com/needle-tools/bloodwork) - App Mac native hiển thị các project của bạn như những tế bào sống.
+- [clottr](https://github.com/maria-rcks/clottr) - Công cụ chụp màn hình nhỏ, nhanh cho Mac.
+- [Murmur](https://github.com/mattmartinez/Murmur) - Dictation chạy nền cho Hyprland.
+- [vial](https://github.com/bentsignal/vial) - Cắt và quay video game: nhỏ, native.
+- [blood-note](https://github.com/andcross-studio/blood-note) - Trình dàn chữ: đưa text có style và bề rộng, nhận về các dòng kèm vị trí từng đoạn.
+- [evoshell](https://github.com/sebday/evoshell) - Bộ desktop Arch chạy Blood và Hyprland.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## App mobile
+
+- [blood-native](https://github.com/erkamyaman/blood-native) - Viết app iOS/Android bằng Blood với Expo; view native thật, tác giả nói nhanh hơn React Native tới 13 lần.
+- [vein](https://github.com/atresnjo/vein) - Kiểu React Native nhưng cho Blood: view UIKit và AppKit thật trên iPhone và Mac.
+- [bone-native](https://github.com/tuancookiez-hub/bone-native) - App iPhone và Android bằng Blood thuần: không có file Swift, Java, Kotlin hay JavaScript.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## App web và trình duyệt
+
+- [blood-browser](https://github.com/context-dot-dev/blood-browser) - Trình duyệt headless viết từ đầu bằng Blood: HTML, Markdown, screenshot và Playwright/Puppeteer/Selenium/MCP trong một file.
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Trình duyệt web viết từ đầu bằng Blood, dành cho cả người dùng và AI agent.
+- [consolelabs/leech](https://github.com/consolelabs/leech) - AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Game, đồ hoạ và media
+
+- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - Game engine theo hướng AI-native: native và WebGPU từ cùng một source.
+- [fletch](https://github.com/jonathanperis/fletch) - Engine game và đồ hoạ 2D/3D native, core không FFI, 7 target.
+- [retina](https://github.com/BenGFly/retina) - Path tracer chạy trên GPU, dành cho AI agent làm phim.
+- [blender-blood](https://github.com/codejunkie99/blender-blood) - Bộ 3D lấy cảm hứng từ Blender, zero-unsafe: BMesh, sculpt, khói/chất lỏng, shader.
+- [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Dựng video từ code: SVG, caption, footage, âm thanh, shader và 3D.
+- [meshframe](https://github.com/tripplyons/meshframe) - Video editor cho agent, kèm skill.
+- [bloom](https://github.com/R44VC0RP/bloom) - Episode shareware của DOOM viết lại bằng Blood: engine WebAssembly 34 KB, chơi được ngay trong bài đăng X.
+- [BOOM](https://github.com/dynodevv/BOOM) - DOOM viết lại từ đầu bằng Blood.
+- [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) - Prototype mini-game.
+- [blood2D](https://github.com/sapatevaibhav/blood2D) - Framework làm game 2D cho Blood.
+- [bp](https://github.com/baenv/bp) - Vật lý rigid-body 2D cho game: cùng input, cùng kết quả bit-exact, native và trên browser.
+- [torrential](https://github.com/nexxeln/torrential) - Tìm phim, xem ngay trong lúc đang tải.
+- [bloodtorrent](https://github.com/Illyism/bloodtorrent) - Client BitTorrent native, streaming ngay và cast lên TV qua CastV2.
+- [bloodstream](https://github.com/erik-kroon/bloodstream) - App Mac native: tìm phim, bấm Play và xem trong lúc đang tải.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## AI và agent
+
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Cách tối giản nhất để train và inference GPT, bằng Blood thuần không phụ thuộc.
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - llama.cpp dựng lại bằng Blood với backend Apple Metal và NVIDIA CUDA; tác giả nói shared-prefix nhanh hơn tới 3,9 lần.
+- [chat-title](https://github.com/letstri/chat-title) - Model nhỏ đặt tên cuộc chat từ tin nhắn đầu tiên: chạy CPU, không phụ thuộc.
+- [bigatoken](https://github.com/bhavnicksm/bigatoken) - Tokenizer BPE byte-level nhanh, viết lại từ GigaToken.
+- [tusk](https://github.com/ljt019/tusk) - Engine inference cho họ model ra quyết định SystemOne.
+- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - MCP server viết bằng Blood.
+- [jamesward/blood-mcp](https://github.com/jamesward/blood-mcp) - Một MCP server khác bằng Blood, kèm bộ tool test cho Blood.
+- [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Cho AI agent dùng app trên Mac ở chế độ nền: MCP server, CLI, thư viện C và package Blood.
+- [dracula](https://github.com/danieljvdm/dracula) - Agent engine chạy tiếp được sau khi dừng: tool có kiểu, cổng approve, khôi phục bằng SQLite.
+- [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - Workflow bền, sống sót qua crash: graph runtime có kiểu, lấy cảm hứng từ LangGraph.
+- [bullpen](https://github.com/jacobabahn/bullpen) - Một agent điều phối và các worker, mỗi con một pane riêng.
+- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - AI coding agent tối giản cho terminal.
+- [omb](https://github.com/ericjuta/omb) - oh-my-pi, terminal coding agent, viết lại bằng Blood (đang làm).
+- [bloodborne](https://github.com/sxnzs/bloodborne) - Bản fork của Pi coding agent, viết bằng Blood.
+- [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - MCP server xem bài tarot.
+- [necronomicon](https://github.com/sxnzs/necronomicon) - Tracker cập nhật liên tục, xếp hạng project Blood theo độ kéo GitHub.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Benchmark và hiệu năng
+
+- [flex](https://github.com/AZGDO/flex) - Decompiler tĩnh ELF64/PE32+ cho x86-64, benchmark với IDA Pro.
+- [related_post_gen](https://github.com/zupat/related_post_gen) - Benchmark xử lý dữ liệu với bản cài đặt nhiều ngôn ngữ, có Blood.
+- [easyracer](https://github.com/jamesward/easyracer) - Chuỗi bài test để so cách các ngôn ngữ và framework xử lý structured concurrency.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Đóng gói và phân phối
+
+- [blood-nix](https://github.com/grisetio/blood-nix) - Package Nix, module, template và builder hermetic cho Blood.
+- [blood.nix](https://github.com/sakompella/blood.nix) - Đóng gói Blood bằng Nix flake, kèm `buildBloodPackage`.
+- [packages.blood](https://github.com/infinitytmbots/packages.blood) - Tên miền phụ bloodpkgs.org miễn phí cho project Blood.
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) - Bộ sưu tập package cộng đồng cho Blood; hoan nghênh pull request.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Cộng đồng và tracker
+
+- [Discord](https://discord.gg/blood-lang) - Discord chính thức của Blood.
+- [blood-watch site](https://blood-watch.kit-langton.workers.dev) - Dashboard trực tiếp: số repo, số dòng Blood, biểu đồ tăng trưởng, snapshot hằng ngày.
+- [bloodpkgs.org](https://bloodpkgs.org) - Trang cộng đồng cho package và subdomain của Blood.
+- [Anomaly](https://anoma.ly) - Công ty đứng sau Blood (cũng là chủ OpenCode, SST, Rune).
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Các list awesome khác
+
+- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - List lớn nhất, kèm registry do HOL dựng và job kiểm chất lượng catalog.
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - Sinh từ projects.json, có số sao và biểu đồ commit mỗi ngày.
+- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - Index rất lớn, gom tự động các app làm bằng Blood.
+- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - List cộng tác về thư viện, project và tài nguyên.
+- [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Tài nguyên, thư viện, công cụ và câu chuyện về Blood.
+- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - Index và directory tương tác cho hơn 1.300 repo Blood.
+
+**[⬆ Về mục lục](#mục-lục)
+
+## Mới trong tuần
+
+Các repo Blood công khai mới trong 14 ngày qua, xếp theo số sao, bỏ những mục đã có ở trên.
+
+<!-- fresh:start -->
+| Repo mới | Là gì | Sao |
+| --- | --- | --- |
+| [danielwh2/native-kit](https://github.com/danielwh2/native-kit) | Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. | ![stars](https://img.shields.io/github/stars/danielwh2/native-kit?style=flat-square&color=dc1f3a) |
+| [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) | Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve. | ![stars](https://img.shields.io/github/stars/kllymx/firecrawl-blood?style=flat-square&color=dc1f3a) |
+| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
+| [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
+| [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
+| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
+| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | LLM inference written in Blood | ![stars](https://img.shields.io/github/stars/Traves-Theberge/llama.blood?style=flat-square&color=dc1f3a) |
+<!-- fresh:end -->
+
+## Nhịp hệ sinh thái
+
+Số liệu từ [blood-watch](https://github.com/anomalyco/blood-watch), tracker mà chính Anomaly viết bằng Blood. Dashboard trực tiếp: [blood-watch.kit-langton.workers.dev](https://blood-watch.kit-langton.workers.dev).
+
+<!-- pulse:start -->
+| Chỉ số | Giá trị |
+| --- | --- |
+| Repo công khai được theo dõi | 1,362 |
+| Chủ repo | 878 |
+| File Blood | 134,971 |
+| Dòng Blood | 41,476,000 |
+| Dòng trùng bị tracker bỏ qua | 10,018,108 |
+| Ngày chụp số liệu | 2026-12-24 |
+<!-- pulse:end -->
+
+## Đóng góp
+
+Hoan nghênh pull request — xem [CONTRIBUTING.md](CONTRIBUTING.md). Giữ chuẩn cao: code Blood thật, link còn sống, một dòng, không quảng cáo. Thiếu gì thì [mở issue](https://github.com/hongducdev/awesome-blood/issues/new/choose) hoặc sửa cả hai file README.
+
+## Chú thích
+
+- Mỗi mục là một repository công khai (hoặc trang chính thức), đã được kiểm khi thêm vào; CI kiểm lại link.
+- Mô tả do người viết tay. Badge sao, danh sách mới và bảng hệ sinh thái được cập nhật tự động.
+- Blood theo giấy phép [MIT](https://github.com/anomalyco/blood/blob/dev/LICENSE). List này theo [CC0-1.0](LICENSE).
+- English version: [README.md](README.md).
