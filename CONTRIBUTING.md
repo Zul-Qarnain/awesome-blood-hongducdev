@@ -67,3 +67,17 @@ python3 scripts/blood_bot.py all --dry-run                    # show what would 
 - `find-new` reads the blood-watch tracker plus repos tagged `topic:blood-lang`, ignores anything already linked in any README, and reports the rest (also to Telegram when `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` are set).
 - `review-pr` parses the entry lines added by each PR, flags duplicates, repos without `.blood` files and formatting problems, and leaves exactly one review comment per head commit.
 - State (already-reported projects, reviewed PR heads) lives in `data/bot-state.json`, which is git-ignored.
+
+### Running it from Hermes instead of GitHub Actions
+
+The scheduled work runs on the self-hosted Hermes agent (no Actions minutes). On the VPS:
+
+```sh
+# one command that refreshes stats, commits, reviews PRs and reports new projects
+hermes cron create "0 3 * * *" --name blood-daily --timezone Asia/Ho_Chi_Minh \
+  --workdir /root/awesome-blood --script scripts/cron_daily.py --no-agent --deliver telegram
+```
+
+`scripts/cron_daily.py` pulls the repo, runs `scripts/update_pulse.py` (commit + push when something
+changed), runs `scripts/blood_bot.py review-pr`, `blood_bot.py find-new`, and once a week
+`blood_bot.py check-links`. Needs `GITHUB_TOKEN` in the environment and a git remote that can push.

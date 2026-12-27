@@ -294,6 +294,39 @@ def review_prs(dry_run: bool) -> list[dict]:
     return out
 
 
+# ---------------------------------------------------------------- job: check-links
+SKIP_HOSTS = ("x.com", "twitter.com", "img.shields.io", "awesome.re")
+
+
+def check_links() -> dict:
+    """Human-free replacement for the lychee GitHub Action: verify every URL in every README."""
+    import concurrent.futures
+
+    urls: set[str] = set()
+    for text in load_readmes().values():
+        for u in URL_RE.findall(text):
+            urls.add(u.rstrip(".,);"))
+    targets = sorted(u for u in urls if not any(h in u for h in SKIP_HOSTS))
+
+    def probe(u: str) -> tuple[str, str]:
+        req = urllib.request.Request(u, method="GET", headers={"User-Agent": "Mozilla/5.0 (awesome-blood-bot)"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return u, str(r.status)
+        except urllib.error.HTTPError as e:
+            return u, str(e.code)
+        except Exception as e:
+            return u, type(e).__name__
+
+    bad = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+        for u, code in pool.map(probe, targets):
+            ok = code.isdigit() and 200 <= int(code) < 400
+            if not ok:
+                bad.append({"url": u, "code": code})
+    return {"checked": len(targets), "failed": bad}
+
+
 # ---------------------------------------------------------------- report
 def notify(text: str) -> None:
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
@@ -309,7 +342,7 @@ def notify(text: str) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("job", choices=["find-new", "review-pr", "all"])
+    ap.add_argument("job", choices=["find-new", "review-pr", "check-links", "all"])
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--limit", type=int, default=15)
     ap.add_argument("--dry-run", action="store_true")
@@ -338,6 +371,13 @@ def main() -> int:
         lines.append(f"\nOpen PRs: {len(reviews)}")
         for r in reviews:
             lines.append(f"- #{r['number']}: {r.get('verdict')} · commented={r.get('commented')}" + (f" · {r.get('note')}" if r.get("note") else ""))
+
+    if args.job in ("check-links", "all"):
+        links = check_links()
+        report["links"] = links
+        lines.append(f"\nLinks: {links['checked']} checked, {len(links['failed'])} failed")
+        for b in links["failed"]:
+            lines.append(f"- {b['code']} {b['url']}")
 
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=1))
