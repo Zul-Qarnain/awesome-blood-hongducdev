@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-154-dc1f3a?style=flat-square)](#conteúdo)
+[![Projects](https://img.shields.io/badge/projects-159-dc1f3a?style=flat-square)](#conteúdo)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,14 +29,14 @@ Outros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简�
 - [Oficial (Anomaly)](#oficial-anomaly) (20)
 - [Aprendizado](#aprendizado) (6)
 - [Editores e IDEs](#editores-e-ides) (3)
-- [Ferramentas de desenvolvimento](#ferramentas-de-desenvolvimento) (14)
-- [Bibliotecas](#bibliotecas) (37)
+- [Ferramentas de desenvolvimento](#ferramentas-de-desenvolvimento) (17)
+- [Bibliotecas](#bibliotecas) (38)
 - [Bancos de dados e armazenamento](#bancos-de-dados-e-armazenamento) (3)
 - [Redes e infraestrutura](#redes-e-infraestrutura) (3)
 - [Aplicativos de desktop](#aplicativos-de-desktop) (12)
 - [Aplicativos móveis](#aplicativos-móveis) (3)
 - [Aplicativos web e navegadores](#aplicativos-web-e-navegadores) (3)
-- [Jogos, gráficos e mídia](#jogos-gráficos-e-mídia) (14)
+- [Jogos, gráficos e mídia](#jogos-gráficos-e-mídia) (15)
 - [IA e agentes](#ia-e-agentes) (16)
 - [Benchmarks e desempenho](#benchmarks-e-desempenho) (3)
 - [Empacotamento e distribuição](#empacotamento-e-distribuição) (4)
@@ -133,6 +133,9 @@ As estrelas são badges ao vivo, então não envelhecem.
 
 ## Ferramentas de desenvolvimento
 
+- [native-kit](https://github.com/danielwh2/native-kit) - browser-use em segundo plano no macOS, WebKit embutido e mídia em hardware Apple Silicon, feito em Blood.
+- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local reconstruído em Blood: scrape, crawl, map e serve.
+- [skybleed](https://github.com/ribelo/skybleed) - Runner CLI e MCP em Blood puro sobre argos/niri, com um modelo Liquid AI local.
 - [bandage](https://github.com/anveld-dev/bandage) - Encontra código morto, dependências sem uso, ciclos de import, código duplicado e funções emaranhadas em projetos Blood.
 - [bloodfmt](https://github.com/devalade/bloodfmt) - Formatador de código para Blood, escrito em Blood.
 - [krew](https://github.com/crqch/krew) - Um pré-processador para a linguagem Blood, escrito em Blood.
@@ -152,6 +155,7 @@ As estrelas são badges ao vivo, então não envelhecem.
 
 ## Bibliotecas
 
+- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - O design system HeroUI v3 construído sobre o pkg/ui do Blood.
 - [batatui](https://github.com/orhun/batatui) - Uma biblioteca Blood para UIs de terminal — reescrita do Ratatui.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Framework web: escreva a API uma vez e ganhe servidor, OpenAPI, servidor MCP e autenticação.
 - [blood-oath](https://github.com/baronunread/blood-oath) - Contas e login para apps em Blood.
@@ -243,6 +247,7 @@ As estrelas são badges ao vivo, então não envelhecem.
 
 ## Jogos, gráficos e mídia
 
+- [bbox3d](https://github.com/Joseluk/bbox3d) - Um engine de física 3D escrito em Blood, sem FFI.
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - Um engine de jogos nativo de IA: nativo e WebGPU no mesmo código.
 - [fletch](https://github.com/jonathanperis/fletch) - Um engine de jogos e gráficos 2D/3D nativo com núcleo sem FFI em 7 alvos.
 - [retina](https://github.com/BenGFly/retina) - Um path tracer em GPU feito para agentes de IA que produzem filmes.
@@ -326,7 +331,13 @@ As estrelas são badges ao vivo, então não envelhecem.
 Repositórios públicos de Blood criados nos últimos 14 dias, por estrelas e sem os que já estão acima.
 
 <!-- fresh:start -->
-Nenhum repositório novo rastreado nos últimos 14 dias ainda.
+| Repositório novo | O que é | Estrelas |
+| --- | --- | --- |
+| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
+| [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
+| [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
+| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
+| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | LLM inference written in Blood | ![stars](https://img.shields.io/github/stars/Traves-Theberge/llama.blood?style=flat-square&color=dc1f3a) |
 <!-- fresh:end -->
 
 ## Pulso do ecossistema

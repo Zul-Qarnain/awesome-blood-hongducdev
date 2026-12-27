@@ -242,6 +242,13 @@
   "https://github.com/TechDev009/awesome-blood": "Um índice curado e diretório interativo com mais de 1.300 repositórios Blood.",
   "https://buildwithblood.com": "Galeria da comunidade com 40 builds em Blood que circularam no X, com os números de cada um.",
   "https://x.com/blood_lang": "A conta oficial do Blood no X, onde quase todo projeto novo é anunciado primeiro.",
-  "https://x.com/kitlangton": "O criador da linguagem: notas de design, benchmarks e threads de construção."
+  "https://x.com/kitlangton": "O criador da linguagem: notas de design, benchmarks e threads de construção.",
+  "https://github.com/ChloeVPin/Bloodcast": "Um launcher pequeno de macOS escrito em Blood, com Liquid Glass nativo.",
+  "https://github.com/danielwh2/native-kit": "browser-use em segundo plano no macOS, WebKit embutido e mídia em hardware Apple Silicon, feito em Blood.",
+  "https://github.com/kllymx/firecrawl-blood": "Firecrawl Local reconstruído em Blood: scrape, crawl, map e serve.",
+  "https://github.com/ribelo/skybleed": "Runner CLI e MCP em Blood puro sobre argos/niri, com um modelo Liquid AI local.",
+  "https://github.com/Porabuild/BloodHeroUI": "O design system HeroUI v3 construído sobre o pkg/ui do Blood.",
+  "https://github.com/Joseluk/bbox3d": "Um engine de física 3D escrito em Blood, sem FFI.",
+  "https://github.com/BackplaneWorks/kicad-blood": "Um port experimental do engine de placas e esquemáticos do KiCad para Blood, com editor de desktop."
  }
 }

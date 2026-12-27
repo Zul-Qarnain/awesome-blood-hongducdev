@@ -24,13 +24,13 @@
    "key": "tools",
    "en": "Developer tools",
    "vi": "Công cụ cho dev",
-   "count": 14
+   "count": 17
   },
   {
    "key": "libraries",
    "en": "Libraries",
    "vi": "Thư viện",
-   "count": 37
+   "count": 38
   },
   {
    "key": "db",
@@ -66,7 +66,7 @@
    "key": "games",
    "en": "Games, graphics & media",
    "vi": "Game, đồ hoạ & media",
-   "count": 14
+   "count": 15
   },
   {
    "key": "ai",
@@ -304,6 +304,27 @@
    "section": "editors"
   },
   {
+   "name": "native-kit",
+   "url": "https://github.com/danielwh2/native-kit",
+   "en": "Zero-distraction native macOS background browser-use, embedded WebKit and Apple Silicon hardware media, built in Blood.",
+   "vi": "Bộ kit macOS native cho browser-use chạy nền, WebKit nhúng và media trên Apple Silicon, viết bằng Blood.",
+   "section": "tools"
+  },
+  {
+   "name": "firecrawl-blood",
+   "url": "https://github.com/kllymx/firecrawl-blood",
+   "en": "Firecrawl Local rebuilt in Blood: scrape, crawl, map and serve.",
+   "vi": "Firecrawl Local viết lại bằng Blood: scrape, crawl, map và serve.",
+   "section": "tools"
+  },
+  {
+   "name": "skybleed",
+   "url": "https://github.com/ribelo/skybleed",
+   "en": "Pure-Blood CLI and MCP runner over argos/niri with a local Liquid AI model.",
+   "vi": "CLI và MCP runner thuần Blood trên argos/niri, kèm model Liquid AI chạy local.",
+   "section": "tools"
+  },
+  {
    "name": "bandage",
    "url": "https://github.com/anveld-dev/bandage",
    "en": "Finds dead code, unused dependencies, import cycles, duplicated code and tangled functions in Blood workspaces.",
@@ -400,6 +421,13 @@
    "en": "A low-memory reimplementation of Android's Soong build system.",
    "vi": "Bản làm lại, ngốn ít RAM, của hệ thống build Soong trong Android.",
    "section": "tools"
+  },
+  {
+   "name": "BloodHeroUI",
+   "url": "https://github.com/Porabuild/BloodHeroUI",
+   "en": "The HeroUI v3 design system built on Blood's own pkg/ui.",
+   "vi": "Design system HeroUI v3 dựng trên pkg/ui của Blood.",
+   "section": "libraries"
   },
   {
    "name": "batatui",
@@ -827,6 +855,13 @@
    "en": "A small AI agent that lives in a browser tab; refresh it mid-task and it carries on.",
    "vi": "AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp.",
    "section": "web"
+  },
+  {
+   "name": "bbox3d",
+   "url": "https://github.com/Joseluk/bbox3d",
+   "en": "A 3D physics engine written in Blood, no FFI.",
+   "vi": "Engine vật lý 3D viết bằng Blood, không FFI.",
+   "section": "games"
   },
   {
    "name": "bones-games-engine",

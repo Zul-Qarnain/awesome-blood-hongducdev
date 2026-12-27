@@ -242,6 +242,13 @@
   "https://github.com/TechDev009/awesome-blood": "1,300 以上の Blood リポジトリを収録した厳選インデックスと対話的ディレクトリ。",
   "https://buildwithblood.com": "X で話題になった Blood 製ビルド 40 件のコミュニティギャラリー。数字付き。",
   "https://x.com/blood_lang": "Blood 公式 X アカウント。新しい Blood プロジェクトはまずここで発表されます。",
-  "https://x.com/kitlangton": "言語の作者。設計メモ、ベンチマーク、開発スレッドを投稿。"
+  "https://x.com/kitlangton": "言語の作者。設計メモ、ベンチマーク、開発スレッドを投稿。",
+  "https://github.com/ChloeVPin/Bloodcast": "Blood で書かれた小さな macOS ランチャー。ネイティブ Liquid Glass 付き。",
+  "https://github.com/danielwh2/native-kit": "Blood 製の、邪魔をしないネイティブ macOS バックグラウンド browser-use、埋め込み WebKit、Apple Silicon 向けハードウェアメディア。",
+  "https://github.com/kllymx/firecrawl-blood": "Blood で作り直した Firecrawl Local：scrape、crawl、map、serve。",
+  "https://github.com/ribelo/skybleed": "argos/niri 上で動く純 Blood の CLI と MCP ランナー。ローカルの Liquid AI モデル付き。",
+  "https://github.com/Porabuild/BloodHeroUI": "Blood の pkg/ui 上に構築した HeroUI v3 デザインシステム。",
+  "https://github.com/Joseluk/bbox3d": "Blood 製の 3D 物理エンジン。FFI なし。",
+  "https://github.com/BackplaneWorks/kicad-blood": "KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。"
  }
 }

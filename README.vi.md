@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-154-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-159-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,14 +29,14 @@
 - [Chính thức (Anomaly)](#chính-thức-anomaly) (20)
 - [Học Blood](#học-blood) (6)
 - [Editor và IDE](#editor-và-ide) (3)
-- [Công cụ cho dev](#công-cụ-cho-dev) (14)
-- [Thư viện](#thư-viện) (37)
+- [Công cụ cho dev](#công-cụ-cho-dev) (17)
+- [Thư viện](#thư-viện) (38)
 - [Cơ sở dữ liệu và lưu trữ](#cơ-sở-dữ-liệu-và-lưu-trữ) (3)
 - [Mạng và hạ tầng](#mạng-và-hạ-tầng) (3)
 - [App desktop](#app-desktop) (12)
 - [App mobile](#app-mobile) (3)
 - [App web và trình duyệt](#app-web-và-trình-duyệt) (3)
-- [Game, đồ hoạ và media](#game-đồ-hoạ-và-media) (14)
+- [Game, đồ hoạ và media](#game-đồ-hoạ-và-media) (15)
 - [AI và agent](#ai-và-agent) (16)
 - [Benchmark và hiệu năng](#benchmark-và-hiệu-năng) (3)
 - [Đóng gói và phân phối](#đóng-gói-và-phân-phối) (4)
@@ -133,6 +133,9 @@ Số sao là badge động nên không bị cũ.
 
 ## Công cụ cho dev
 
+- [native-kit](https://github.com/danielwh2/native-kit) - Bộ kit macOS native cho browser-use chạy nền, WebKit nhúng và media trên Apple Silicon, viết bằng Blood.
+- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local viết lại bằng Blood: scrape, crawl, map và serve.
+- [skybleed](https://github.com/ribelo/skybleed) - CLI và MCP runner thuần Blood trên argos/niri, kèm model Liquid AI chạy local.
 - [bandage](https://github.com/anveld-dev/bandage) - Tìm code chết, dependency không dùng, vòng import, code lặp và hàm rối trong workspace Blood.
 - [bloodfmt](https://github.com/devalade/bloodfmt) - Formatter mã nguồn Blood, viết bằng Blood.
 - [krew](https://github.com/crqch/krew) - Preprocessor cho ngôn ngữ Blood, viết bằng Blood.
@@ -152,6 +155,7 @@ Số sao là badge động nên không bị cũ.
 
 ## Thư viện
 
+- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Design system HeroUI v3 dựng trên pkg/ui của Blood.
 - [batatui](https://github.com/orhun/batatui) - Thư viện làm terminal UI cho Blood — bản viết lại của Ratatui.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework: viết API một lần, có server, OpenAPI, MCP server và auth.
 - [blood-oath](https://github.com/baronunread/blood-oath) - Tài khoản và đăng nhập cho app Blood.
@@ -243,6 +247,7 @@ Số sao là badge động nên không bị cũ.
 
 ## Game, đồ hoạ và media
 
+- [bbox3d](https://github.com/Joseluk/bbox3d) - Engine vật lý 3D viết bằng Blood, không FFI.
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - Game engine theo hướng AI-native: native và WebGPU từ cùng một source.
 - [fletch](https://github.com/jonathanperis/fletch) - Engine game và đồ hoạ 2D/3D native, core không FFI, 7 target.
 - [retina](https://github.com/BenGFly/retina) - Path tracer chạy trên GPU, dành cho AI agent làm phim.
@@ -326,7 +331,13 @@ Số sao là badge động nên không bị cũ.
 Các repo Blood công khai mới trong 14 ngày qua, xếp theo số sao, bỏ những mục đã có ở trên.
 
 <!-- fresh:start -->
-Chưa có repo mới nào được theo dõi trong 14 ngày qua.
+| Repo mới | Là gì | Sao |
+| --- | --- | --- |
+| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
+| [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
+| [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
+| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
+| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | LLM inference written in Blood | ![stars](https://img.shields.io/github/stars/Traves-Theberge/llama.blood?style=flat-square&color=dc1f3a) |
 <!-- fresh:end -->
 
 ## Nhịp hệ sinh thái

@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-154-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-159-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,14 +29,14 @@
 - [官方（Anomaly）](#官方anomaly) (20)
 - [学习](#学习) (6)
 - [编辑器与 IDE](#编辑器与-ide) (3)
-- [开发者工具](#开发者工具) (14)
-- [库](#库) (37)
+- [开发者工具](#开发者工具) (17)
+- [库](#库) (38)
 - [数据库与存储](#数据库与存储) (3)
 - [网络与基础设施](#网络与基础设施) (3)
 - [桌面应用](#桌面应用) (12)
 - [移动应用](#移动应用) (3)
 - [Web 应用与浏览器](#web-应用与浏览器) (3)
-- [游戏、图形与媒体](#游戏图形与媒体) (14)
+- [游戏、图形与媒体](#游戏图形与媒体) (15)
 - [AI 与 agent](#ai-与-agent) (16)
 - [基准测试与性能](#基准测试与性能) (3)
 - [打包与分发](#打包与分发) (4)
@@ -133,6 +133,9 @@ blood run
 
 ## 开发者工具
 
+- [native-kit](https://github.com/danielwh2/native-kit) - 零干扰的原生 macOS 后台 browser-use、内嵌 WebKit 与 Apple Silicon 硬件媒体，用 Blood 编写。
+- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - 用 Blood 重建的 Firecrawl Local：scrape、crawl、map 与 serve。
+- [skybleed](https://github.com/ribelo/skybleed) - 纯 Blood 的 CLI 与 MCP runner，跑在 argos/niri 上，内置本地 Liquid AI 模型。
 - [bandage](https://github.com/anveld-dev/bandage) - 在 Blood 工作区里找出死代码、未用依赖、import 环、重复代码与纠缠函数。
 - [bloodfmt](https://github.com/devalade/bloodfmt) - Blood 源码格式化工具，用 Blood 编写。
 - [krew](https://github.com/crqch/krew) - Blood 语言的预处理器，用 Blood 编写。
@@ -152,6 +155,7 @@ blood run
 
 ## 库
 
+- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - 构建在 Blood 自带 pkg/ui 之上的 HeroUI v3 设计系统。
 - [batatui](https://github.com/orhun/batatui) - Blood 的终端 UI 库 —— Ratatui 的重写。
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web 框架：写一次 API，得到服务器、OpenAPI、MCP server 与鉴权。
 - [blood-oath](https://github.com/baronunread/blood-oath) - Blood 应用的账号与登录。
@@ -243,6 +247,7 @@ blood run
 
 ## 游戏、图形与媒体
 
+- [bbox3d](https://github.com/Joseluk/bbox3d) - 用 Blood 写的 3D 物理引擎，不用 FFI。
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI 原生的游戏引擎：同一份源码跑原生与 WebGPU。
 - [fletch](https://github.com/jonathanperis/fletch) - 原生 2D/3D 游戏与图形引擎，零 FFI 核心，覆盖 7 个目标平台。
 - [retina](https://github.com/BenGFly/retina) - 为做电影的 AI agent 打造的 GPU 路径追踪器。
@@ -326,7 +331,13 @@ blood run
 最近 14 天新建的公开 Blood 仓库，按星数排序，已排除上面列出的项目。
 
 <!-- fresh:start -->
-最近 14 天还没有被追踪到的新仓库。
+| 新仓库 | 是什么 | 星数 |
+| --- | --- | --- |
+| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
+| [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
+| [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
+| [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
+| [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) | LLM inference written in Blood | ![stars](https://img.shields.io/github/stars/Traves-Theberge/llama.blood?style=flat-square&color=dc1f3a) |
 <!-- fresh:end -->
 
 ## 生态脉搏

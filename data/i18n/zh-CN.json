@@ -243,6 +243,13 @@
   "https://github.com/TechDev009/awesome-blood": "精选索引与交互式目录，收录 1,300+ 个 Blood 仓库。",
   "https://buildwithblood.com": "社区画廊：40 个在 X 上流传的 Blood 作品，每个都附带上手数据。",
   "https://x.com/blood_lang": "Blood 官方 X 账号 —— 大多数新的 Blood 项目都在这里首发。",
-  "https://x.com/kitlangton": "语言作者：设计笔记、性能基准和构建过程。"
+  "https://x.com/kitlangton": "语言作者：设计笔记、性能基准和构建过程。",
+  "https://github.com/ChloeVPin/Bloodcast": "用 Blood 写的小型 macOS 启动器，带原生 Liquid Glass。",
+  "https://github.com/danielwh2/native-kit": "零干扰的原生 macOS 后台 browser-use、内嵌 WebKit 与 Apple Silicon 硬件媒体，用 Blood 编写。",
+  "https://github.com/kllymx/firecrawl-blood": "用 Blood 重建的 Firecrawl Local：scrape、crawl、map 与 serve。",
+  "https://github.com/ribelo/skybleed": "纯 Blood 的 CLI 与 MCP runner，跑在 argos/niri 上，内置本地 Liquid AI 模型。",
+  "https://github.com/Porabuild/BloodHeroUI": "构建在 Blood 自带 pkg/ui 之上的 HeroUI v3 设计系统。",
+  "https://github.com/Joseluk/bbox3d": "用 Blood 写的 3D 物理引擎，不用 FFI。",
+  "https://github.com/BackplaneWorks/kicad-blood": "把 KiCad 的板级与原理图引擎实验性移植到 Blood，并附带桌面编辑器。"
  }
 }
