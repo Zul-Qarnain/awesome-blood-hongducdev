@@ -249,6 +249,13 @@
   "https://github.com/ribelo/skybleed": "Runner CLI y MCP en Blood puro sobre argos/niri, con un modelo Liquid AI local.",
   "https://github.com/Porabuild/BloodHeroUI": "El sistema de diseño HeroUI v3 construido sobre el pkg/ui de Blood.",
   "https://github.com/Joseluk/bbox3d": "Un motor de física 3D escrito en Blood, sin FFI.",
-  "https://github.com/BackplaneWorks/kicad-blood": "Un port experimental del motor de placas y esquemas de KiCad a Blood, con un editor de escritorio."
+  "https://github.com/BackplaneWorks/kicad-blood": "Un port experimental del motor de placas y esquemas de KiCad a Blood, con un editor de escritorio.",
+  "https://github.com/AidenGeunGeun/Vein": "App nativa de macOS para pasar voz a texto con Metal y el Neural Engine: una clase de 55 minutos en unos 11 segundos, sin que nada salga del Mac.",
+  "https://github.com/Thimorrow/bloodwright": "Automatización de navegador experimental en Blood para agentes de IA y suites de test: drivers nativos de Chromium, Firefox y WebKit, con compatibilidad parcial con Playwright.",
+  "https://github.com/samar-58/venule": "Escribe una app en Blood y ejecútala en iPhone y Android.",
+  "https://github.com/yvescomputer/v8-blood": "V8 reescrito en Blood: un motor de JavaScript con intérprete, compilador optimizador y regexps nativas.",
+  "https://github.com/decocereus/blood-code": "Un frontend propio para T3 Code, escrito en Blood y compilado a WebAssembly.",
+  "https://github.com/MarrowMC/marrow": "Un cargador de mods de Minecraft independiente escrito en Blood: arranque rápido, live reload y tests headless incluidos.",
+  "https://github.com/consolelabs/bloodbank": "Un directorio de paquetes de Blood: cada uno se instala y se comprueban sus tipos antes de entrar."
  }
 }

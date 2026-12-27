@@ -249,6 +249,13 @@
   "https://github.com/ribelo/skybleed": "argos/niri 上で動く純 Blood の CLI と MCP ランナー。ローカルの Liquid AI モデル付き。",
   "https://github.com/Porabuild/BloodHeroUI": "Blood の pkg/ui 上に構築した HeroUI v3 デザインシステム。",
   "https://github.com/Joseluk/bbox3d": "Blood 製の 3D 物理エンジン。FFI なし。",
-  "https://github.com/BackplaneWorks/kicad-blood": "KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。"
+  "https://github.com/BackplaneWorks/kicad-blood": "KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。",
+  "https://github.com/AidenGeunGeun/Vein": "Metal と Neural Engine を使うネイティブ macOS 音声文字起こしアプリ。55 分の講義が約 11 秒、データは Mac の外に出ません。",
+  "https://github.com/Thimorrow/bloodwright": "Blood 製の実験的ブラウザ自動化。AI エージェントとテストスイート向けで、Chromium・Firefox・WebKit のネイティブドライバと Playwright 部分互換を備えます。",
+  "https://github.com/samar-58/venule": "Blood で一度書けば、iPhone でも Android でも動く。",
+  "https://github.com/yvescomputer/v8-blood": "Blood で書き直した V8：インタプリタ、最適化コンパイラ、ネイティブ正規表現を備えた JavaScript エンジン。",
+  "https://github.com/decocereus/blood-code": "Blood で書かれ WebAssembly にコンパイルされた T3 Code のカスタムフロントエンド。",
+  "https://github.com/MarrowMC/marrow": "Blood 製の単体で動く Minecraft mod ローダー：高速起動、ライブリロード、ヘッドレステスト内蔵。",
+  "https://github.com/consolelabs/bloodbank": "Blood パッケージのディレクトリ。掲載前にすべてインストールと型チェックを実施。"
  }
 }

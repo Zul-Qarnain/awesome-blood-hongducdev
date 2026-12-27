@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-161-dc1f3a?style=flat-square)](#mục-lục)
+[![Projects](https://img.shields.io/badge/projects-168-dc1f3a?style=flat-square)](#mục-lục)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,17 +29,17 @@
 - [Chính thức (Anomaly)](#chính-thức-anomaly) (20)
 - [Học Blood](#học-blood) (6)
 - [Editor và IDE](#editor-và-ide) (3)
-- [Công cụ cho dev](#công-cụ-cho-dev) (17)
-- [Thư viện](#thư-viện) (38)
+- [Công cụ cho dev](#công-cụ-cho-dev) (18)
+- [Thư viện](#thư-viện) (39)
 - [Cơ sở dữ liệu và lưu trữ](#cơ-sở-dữ-liệu-và-lưu-trữ) (3)
 - [Mạng và hạ tầng](#mạng-và-hạ-tầng) (3)
-- [App desktop](#app-desktop) (14)
-- [App mobile](#app-mobile) (3)
-- [App web và trình duyệt](#app-web-và-trình-duyệt) (3)
-- [Game, đồ hoạ và media](#game-đồ-hoạ-và-media) (15)
+- [App desktop](#app-desktop) (15)
+- [App mobile](#app-mobile) (4)
+- [App web và trình duyệt](#app-web-và-trình-duyệt) (4)
+- [Game, đồ hoạ và media](#game-đồ-hoạ-và-media) (16)
 - [AI và agent](#ai-và-agent) (16)
 - [Benchmark và hiệu năng](#benchmark-và-hiệu-năng) (3)
-- [Đóng gói và phân phối](#đóng-gói-và-phân-phối) (4)
+- [Đóng gói và phân phối](#đóng-gói-và-phân-phối) (5)
 - [Cộng đồng và tracker](#cộng-đồng-và-tracker) (7)
 - [Các list awesome khác](#các-list-awesome-khác) (6)
 - [Mới trong tuần](#mới-trong-tuần)
@@ -133,6 +133,7 @@ Số sao là badge động nên không bị cũ.
 
 ## Công cụ cho dev
 
+- [bloodwright](https://github.com/Thimorrow/bloodwright) - Tự động hoá trình duyệt bằng Blood cho AI agent và test suite: driver Chromium, Firefox, WebKit gốc, tương thích một phần Playwright.
 - [native-kit](https://github.com/danielwh2/native-kit) - Bộ kit macOS native cho browser-use chạy nền, WebKit nhúng và media trên Apple Silicon, viết bằng Blood.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local viết lại bằng Blood: scrape, crawl, map và serve.
 - [skybleed](https://github.com/ribelo/skybleed) - CLI và MCP runner thuần Blood trên argos/niri, kèm model Liquid AI chạy local.
@@ -155,6 +156,7 @@ Số sao là badge động nên không bị cũ.
 
 ## Thư viện
 
+- [v8-blood](https://github.com/yvescomputer/v8-blood) - V8 viết lại bằng Blood: engine JavaScript với interpreter, compiler tối ưu và regexp native.
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Design system HeroUI v3 dựng trên pkg/ui của Blood.
 - [batatui](https://github.com/orhun/batatui) - Thư viện làm terminal UI cho Blood — bản viết lại của Ratatui.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web framework: viết API một lần, có server, OpenAPI, MCP server và auth.
@@ -214,6 +216,7 @@ Số sao là badge động nên không bị cũ.
 
 ## App desktop
 
+- [Vein](https://github.com/AidenGeunGeun/Vein) - App chuyển giọng nói thành chữ trên macOS, chạy Metal và Neural Engine: lớp học 55 phút ra chữ trong ~11 giây, dữ liệu không rời khỏi máy.
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Trình khởi chạy macOS nhỏ viết bằng Blood, có Liquid Glass native.
 - [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - Bản port thử nghiệm engine board/schematic của KiCad sang Blood, kèm editor desktop.
 - [leech](https://github.com/cyriltovena/leech) - Trình duyệt ổ đĩa macOS native, dựng bằng Blood và Metal: tìm file lớn, xem worktree.
@@ -233,6 +236,7 @@ Số sao là badge động nên không bị cũ.
 
 ## App mobile
 
+- [venule](https://github.com/samar-58/venule) - Viết một app bằng Blood, chạy được trên cả iPhone và Android.
 - [blood-native](https://github.com/erkamyaman/blood-native) - Viết app iOS/Android bằng Blood với Expo; view native thật, tác giả nói nhanh hơn React Native tới 13 lần.
 - [vein](https://github.com/atresnjo/vein) - Kiểu React Native nhưng cho Blood: view UIKit và AppKit thật trên iPhone và Mac.
 - [bone-native](https://github.com/tuancookiez-hub/bone-native) - App iPhone và Android bằng Blood thuần: không có file Swift, Java, Kotlin hay JavaScript.
@@ -241,6 +245,7 @@ Số sao là badge động nên không bị cũ.
 
 ## App web và trình duyệt
 
+- [blood-code](https://github.com/decocereus/blood-code) - Giao diện tuỳ biến cho T3 Code, viết bằng Blood và biên dịch ra WebAssembly.
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Trình duyệt headless viết từ đầu bằng Blood: HTML, Markdown, screenshot và Playwright/Puppeteer/Selenium/MCP trong một file.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Trình duyệt web viết từ đầu bằng Blood, dành cho cả người dùng và AI agent.
 - [consolelabs/leech](https://github.com/consolelabs/leech) - AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp.
@@ -249,6 +254,7 @@ Số sao là badge động nên không bị cũ.
 
 ## Game, đồ hoạ và media
 
+- [marrow](https://github.com/MarrowMC/marrow) - Trình nạp mod Minecraft độc lập viết bằng Blood: khởi động nhanh, live reload và test headless có sẵn.
 - [bbox3d](https://github.com/Joseluk/bbox3d) - Engine vật lý 3D viết bằng Blood, không FFI.
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - Game engine theo hướng AI-native: native và WebGPU từ cùng một source.
 - [fletch](https://github.com/jonathanperis/fletch) - Engine game và đồ hoạ 2D/3D native, core không FFI, 7 target.
@@ -298,6 +304,7 @@ Số sao là badge động nên không bị cũ.
 
 ## Đóng gói và phân phối
 
+- [bloodbank](https://github.com/consolelabs/bloodbank) - Thư mục package Blood: từng package đều được cài và type-check trước khi vào danh sách.
 - [blood-nix](https://github.com/grisetio/blood-nix) - Package Nix, module, template và builder hermetic cho Blood.
 - [blood.nix](https://github.com/sakompella/blood.nix) - Đóng gói Blood bằng Nix flake, kèm `buildBloodPackage`.
 - [packages.blood](https://github.com/infinitytmbots/packages.blood) - Tên miền phụ bloodpkgs.org miễn phí cho project Blood.
@@ -335,7 +342,6 @@ Các repo Blood công khai mới trong 14 ngày qua, xếp theo số sao, bỏ n
 <!-- fresh:start -->
 | Repo mới | Là gì | Sao |
 | --- | --- | --- |
-| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
 | [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
 | [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
 | [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |

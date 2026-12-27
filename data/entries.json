@@ -24,13 +24,13 @@
    "key": "tools",
    "en": "Developer tools",
    "vi": "Công cụ cho dev",
-   "count": 17
+   "count": 18
   },
   {
    "key": "libraries",
    "en": "Libraries",
    "vi": "Thư viện",
-   "count": 38
+   "count": 39
   },
   {
    "key": "db",
@@ -48,25 +48,25 @@
    "key": "desktop",
    "en": "Apps — desktop",
    "vi": "App — desktop",
-   "count": 14
+   "count": 15
   },
   {
    "key": "mobile",
    "en": "Apps — mobile",
    "vi": "App — mobile",
-   "count": 3
+   "count": 4
   },
   {
    "key": "web",
    "en": "Apps — web & browser",
    "vi": "App — web & trình duyệt",
-   "count": 3
+   "count": 4
   },
   {
    "key": "games",
    "en": "Games, graphics & media",
    "vi": "Game, đồ hoạ & media",
-   "count": 15
+   "count": 16
   },
   {
    "key": "ai",
@@ -84,7 +84,7 @@
    "key": "packaging",
    "en": "Packaging & distributions",
    "vi": "Đóng gói & phân phối",
-   "count": 4
+   "count": 5
   },
   {
    "key": "community",
@@ -304,6 +304,13 @@
    "section": "editors"
   },
   {
+   "name": "bloodwright",
+   "url": "https://github.com/Thimorrow/bloodwright",
+   "en": "Experimental browser automation in Blood for AI agents and test suites, with native Chromium, Firefox and WebKit drivers and partial Playwright compatibility.",
+   "vi": "Tự động hoá trình duyệt bằng Blood cho AI agent và test suite: driver Chromium, Firefox, WebKit gốc, tương thích một phần Playwright.",
+   "section": "tools"
+  },
+  {
    "name": "native-kit",
    "url": "https://github.com/danielwh2/native-kit",
    "en": "Zero-distraction native macOS background browser-use, embedded WebKit and Apple Silicon hardware media, built in Blood.",
@@ -421,6 +428,13 @@
    "en": "A low-memory reimplementation of Android's Soong build system.",
    "vi": "Bản làm lại, ngốn ít RAM, của hệ thống build Soong trong Android.",
    "section": "tools"
+  },
+  {
+   "name": "v8-blood",
+   "url": "https://github.com/yvescomputer/v8-blood",
+   "en": "V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps.",
+   "vi": "V8 viết lại bằng Blood: engine JavaScript với interpreter, compiler tối ưu và regexp native.",
+   "section": "libraries"
   },
   {
    "name": "BloodHeroUI",
@@ -731,6 +745,13 @@
    "section": "net"
   },
   {
+   "name": "Vein",
+   "url": "https://github.com/AidenGeunGeun/Vein",
+   "en": "A native macOS speech-to-text app on Metal and the Neural Engine: a 55-minute class in about 11 seconds, nothing leaves the Mac.",
+   "vi": "App chuyển giọng nói thành chữ trên macOS, chạy Metal và Neural Engine: lớp học 55 phút ra chữ trong ~11 giây, dữ liệu không rời khỏi máy.",
+   "section": "desktop"
+  },
+  {
    "name": "Bloodcast",
    "url": "https://github.com/ChloeVPin/Bloodcast",
    "en": "A small macOS launcher written in Blood, with native Liquid Glass.",
@@ -829,6 +850,13 @@
    "section": "desktop"
   },
   {
+   "name": "venule",
+   "url": "https://github.com/samar-58/venule",
+   "en": "Write one app in Blood and run it on iPhone and Android.",
+   "vi": "Viết một app bằng Blood, chạy được trên cả iPhone và Android.",
+   "section": "mobile"
+  },
+  {
    "name": "blood-native",
    "url": "https://github.com/erkamyaman/blood-native",
    "en": "Write iOS and Android apps in Blood with Expo; real native views, author claims up to 13x faster than React Native.",
@@ -850,6 +878,13 @@
    "section": "mobile"
   },
   {
+   "name": "blood-code",
+   "url": "https://github.com/decocereus/blood-code",
+   "en": "A custom frontend for T3 Code, written in Blood and compiled to WebAssembly.",
+   "vi": "Giao diện tuỳ biến cho T3 Code, viết bằng Blood và biên dịch ra WebAssembly.",
+   "section": "web"
+  },
+  {
    "name": "blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
    "en": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, and Playwright/Puppeteer/Selenium/MCP in one file.",
@@ -869,6 +904,13 @@
    "en": "A small AI agent that lives in a browser tab; refresh it mid-task and it carries on.",
    "vi": "AI agent nhỏ sống trong một tab trình duyệt; refresh giữa lúc làm việc nó vẫn chạy tiếp.",
    "section": "web"
+  },
+  {
+   "name": "marrow",
+   "url": "https://github.com/MarrowMC/marrow",
+   "en": "A standalone Minecraft mod loader written in Blood: fast startup, live reload and built-in headless testing.",
+   "vi": "Trình nạp mod Minecraft độc lập viết bằng Blood: khởi động nhanh, live reload và test headless có sẵn.",
+   "section": "games"
   },
   {
    "name": "bbox3d",
@@ -1107,6 +1149,13 @@
    "en": "Obstacle courses for comparing how languages and frameworks handle structured concurrency.",
    "vi": "Chuỗi bài test để so cách các ngôn ngữ và framework xử lý structured concurrency.",
    "section": "bench"
+  },
+  {
+   "name": "bloodbank",
+   "url": "https://github.com/consolelabs/bloodbank",
+   "en": "A directory of Blood packages, each one installed and type-checked before it is listed.",
+   "vi": "Thư mục package Blood: từng package đều được cài và type-check trước khi vào danh sách.",
+   "section": "packaging"
   },
   {
    "name": "blood-nix",

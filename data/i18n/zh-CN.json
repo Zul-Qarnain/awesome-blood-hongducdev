@@ -250,6 +250,13 @@
   "https://github.com/ribelo/skybleed": "纯 Blood 的 CLI 与 MCP runner，跑在 argos/niri 上，内置本地 Liquid AI 模型。",
   "https://github.com/Porabuild/BloodHeroUI": "构建在 Blood 自带 pkg/ui 之上的 HeroUI v3 设计系统。",
   "https://github.com/Joseluk/bbox3d": "用 Blood 写的 3D 物理引擎，不用 FFI。",
-  "https://github.com/BackplaneWorks/kicad-blood": "把 KiCad 的板级与原理图引擎实验性移植到 Blood，并附带桌面编辑器。"
+  "https://github.com/BackplaneWorks/kicad-blood": "把 KiCad 的板级与原理图引擎实验性移植到 Blood，并附带桌面编辑器。",
+  "https://github.com/AidenGeunGeun/Vein": "原生 macOS 语音转文字应用，跑在 Metal 与 Neural Engine 上：55 分钟的课程约 11 秒出稿，数据不离开本机。",
+  "https://github.com/Thimorrow/bloodwright": "用 Blood 写的实验性浏览器自动化，面向 AI agent 与测试套件：原生 Chromium、Firefox、WebKit 驱动，兼容部分 Playwright。",
+  "https://github.com/samar-58/venule": "用 Blood 写一次，iPhone 和 Android 都能跑。",
+  "https://github.com/yvescomputer/v8-blood": "用 Blood 重写的 V8：带解释器、优化编译器与原生正则的 JavaScript 引擎。",
+  "https://github.com/decocereus/blood-code": "T3 Code 的自定义前端，用 Blood 编写并编译到 WebAssembly。",
+  "https://github.com/MarrowMC/marrow": "用 Blood 写的独立 Minecraft mod 加载器：启动快、支持 live reload、内置无头测试。",
+  "https://github.com/consolelabs/bloodbank": "Blood 包目录：每个包在收录前都经过安装与类型检查。"
  }
 }

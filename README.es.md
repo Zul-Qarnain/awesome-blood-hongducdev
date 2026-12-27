@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-161-dc1f3a?style=flat-square)](#contenido)
+[![Projects](https://img.shields.io/badge/projects-168-dc1f3a?style=flat-square)](#contenido)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,17 +29,17 @@ Otros idiomas: [English](README.md) · [Tiếng Việt](README.vi.md) · [简体
 - [Oficial (Anomaly)](#oficial-anomaly) (20)
 - [Aprendizaje](#aprendizaje) (6)
 - [Editores e IDE](#editores-e-ide) (3)
-- [Herramientas de desarrollo](#herramientas-de-desarrollo) (17)
-- [Bibliotecas](#bibliotecas) (38)
+- [Herramientas de desarrollo](#herramientas-de-desarrollo) (18)
+- [Bibliotecas](#bibliotecas) (39)
 - [Bases de datos y almacenamiento](#bases-de-datos-y-almacenamiento) (3)
 - [Redes e infraestructura](#redes-e-infraestructura) (3)
-- [Aplicaciones de escritorio](#aplicaciones-de-escritorio) (14)
-- [Aplicaciones móviles](#aplicaciones-móviles) (3)
-- [Aplicaciones web y navegadores](#aplicaciones-web-y-navegadores) (3)
-- [Juegos, gráficos y medios](#juegos-gráficos-y-medios) (15)
+- [Aplicaciones de escritorio](#aplicaciones-de-escritorio) (15)
+- [Aplicaciones móviles](#aplicaciones-móviles) (4)
+- [Aplicaciones web y navegadores](#aplicaciones-web-y-navegadores) (4)
+- [Juegos, gráficos y medios](#juegos-gráficos-y-medios) (16)
 - [IA y agentes](#ia-y-agentes) (16)
 - [Benchmarks y rendimiento](#benchmarks-y-rendimiento) (3)
-- [Empaquetado y distribuciones](#empaquetado-y-distribuciones) (4)
+- [Empaquetado y distribuciones](#empaquetado-y-distribuciones) (5)
 - [Comunidad y rastreadores](#comunidad-y-rastreadores) (7)
 - [Otras listas awesome](#otras-listas-awesome) (6)
 - [Novedades de la semana](#novedades-de-la-semana)
@@ -133,6 +133,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 
 ## Herramientas de desarrollo
 
+- [bloodwright](https://github.com/Thimorrow/bloodwright) - Automatización de navegador experimental en Blood para agentes de IA y suites de test: drivers nativos de Chromium, Firefox y WebKit, con compatibilidad parcial con Playwright.
 - [native-kit](https://github.com/danielwh2/native-kit) - browser-use en segundo plano para macOS, WebKit incrustado y medios en hardware Apple Silicon, hecho en Blood.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local reconstruido en Blood: scrape, crawl, map y serve.
 - [skybleed](https://github.com/ribelo/skybleed) - Runner CLI y MCP en Blood puro sobre argos/niri, con un modelo Liquid AI local.
@@ -155,6 +156,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 
 ## Bibliotecas
 
+- [v8-blood](https://github.com/yvescomputer/v8-blood) - V8 reescrito en Blood: un motor de JavaScript con intérprete, compilador optimizador y regexps nativas.
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - El sistema de diseño HeroUI v3 construido sobre el pkg/ui de Blood.
 - [batatui](https://github.com/orhun/batatui) - Una biblioteca Blood para interfaces de terminal: reescritura de Ratatui.
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Framework web: escribe una API una vez y obtén servidor, OpenAPI, servidor MCP y autenticación.
@@ -214,6 +216,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 
 ## Aplicaciones de escritorio
 
+- [Vein](https://github.com/AidenGeunGeun/Vein) - App nativa de macOS para pasar voz a texto con Metal y el Neural Engine: una clase de 55 minutos en unos 11 segundos, sin que nada salga del Mac.
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Un pequeño lanzador de macOS escrito en Blood, con Liquid Glass nativo.
 - [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - Un port experimental del motor de placas y esquemas de KiCad a Blood, con un editor de escritorio.
 - [leech](https://github.com/cyriltovena/leech) - Un explorador de disco nativo de macOS hecho con Blood y Metal: encuentra archivos grandes y revisa worktrees.
@@ -233,6 +236,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 
 ## Aplicaciones móviles
 
+- [venule](https://github.com/samar-58/venule) - Escribe una app en Blood y ejecútala en iPhone y Android.
 - [blood-native](https://github.com/erkamyaman/blood-native) - Escribe apps iOS y Android en Blood con Expo; vistas nativas reales; el autor afirma hasta 13 veces más rápido que React Native.
 - [vein](https://github.com/atresnjo/vein) - Como React Native, pero para Blood: vistas reales de UIKit y AppKit en iPhone y Mac.
 - [bone-native](https://github.com/tuancookiez-hub/bone-native) - Apps para iPhone y Android en Blood puro: sin archivos Swift, Java, Kotlin ni JavaScript.
@@ -241,6 +245,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 
 ## Aplicaciones web y navegadores
 
+- [blood-code](https://github.com/decocereus/blood-code) - Un frontend propio para T3 Code, escrito en Blood y compilado a WebAssembly.
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Un navegador headless escrito desde cero en Blood: HTML, Markdown, capturas y soporte de Playwright/Puppeteer/Selenium/MCP en un archivo.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Un navegador web construido desde cero en Blood, para humanos y agentes de IA.
 - [consolelabs/leech](https://github.com/consolelabs/leech) - Un pequeño agente de IA que vive en una pestaña del navegador; si recargas a mitad de tarea, continúa.
@@ -249,6 +254,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 
 ## Juegos, gráficos y medios
 
+- [marrow](https://github.com/MarrowMC/marrow) - Un cargador de mods de Minecraft independiente escrito en Blood: arranque rápido, live reload y tests headless incluidos.
 - [bbox3d](https://github.com/Joseluk/bbox3d) - Un motor de física 3D escrito en Blood, sin FFI.
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - Un motor de juegos nativo de IA: nativo y WebGPU desde el mismo código.
 - [fletch](https://github.com/jonathanperis/fletch) - Un motor de juegos y gráficos 2D/3D nativo con núcleo sin FFI en 7 objetivos.
@@ -298,6 +304,7 @@ Las estrellas son insignias en vivo, así que no envejecen.
 
 ## Empaquetado y distribuciones
 
+- [bloodbank](https://github.com/consolelabs/bloodbank) - Un directorio de paquetes de Blood: cada uno se instala y se comprueban sus tipos antes de entrar.
 - [blood-nix](https://github.com/grisetio/blood-nix) - Paquetes Nix, módulos, plantillas y un builder hermético para Blood.
 - [blood.nix](https://github.com/sakompella/blood.nix) - Empaquetado con Nix flakes para Blood con `buildBloodPackage`.
 - [packages.blood](https://github.com/infinitytmbots/packages.blood) - Subdominios gratuitos de bloodpkgs.org para proyectos Blood.
@@ -335,7 +342,6 @@ Repositorios públicos de Blood creados en los últimos 14 días, ordenados por 
 <!-- fresh:start -->
 | Repositorio nuevo | Qué es | Estrellas |
 | --- | --- | --- |
-| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
 | [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
 | [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
 | [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |

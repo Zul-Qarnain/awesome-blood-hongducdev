@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-161-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-168-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,17 +29,17 @@
 - [公式（Anomaly）](#公式anomaly) (20)
 - [学習](#学習) (6)
 - [エディタと IDE](#エディタと-ide) (3)
-- [開発ツール](#開発ツール) (17)
-- [ライブラリ](#ライブラリ) (38)
+- [開発ツール](#開発ツール) (18)
+- [ライブラリ](#ライブラリ) (39)
 - [データベースとストレージ](#データベースとストレージ) (3)
 - [ネットワークと基盤](#ネットワークと基盤) (3)
-- [デスクトップアプリ](#デスクトップアプリ) (14)
-- [モバイルアプリ](#モバイルアプリ) (3)
-- [Web アプリとブラウザ](#web-アプリとブラウザ) (3)
-- [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (15)
+- [デスクトップアプリ](#デスクトップアプリ) (15)
+- [モバイルアプリ](#モバイルアプリ) (4)
+- [Web アプリとブラウザ](#web-アプリとブラウザ) (4)
+- [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (16)
 - [AI とエージェント](#ai-とエージェント) (16)
 - [ベンチマークと性能](#ベンチマークと性能) (3)
-- [パッケージングと配布](#パッケージングと配布) (4)
+- [パッケージングと配布](#パッケージングと配布) (5)
 - [コミュニティとトラッカー](#コミュニティとトラッカー) (7)
 - [他の awesome リスト](#他の-awesome-リスト) (6)
 - [今週の新着](#今週の新着)
@@ -133,6 +133,7 @@ blood run
 
 ## 開発ツール
 
+- [bloodwright](https://github.com/Thimorrow/bloodwright) - Blood 製の実験的ブラウザ自動化。AI エージェントとテストスイート向けで、Chromium・Firefox・WebKit のネイティブドライバと Playwright 部分互換を備えます。
 - [native-kit](https://github.com/danielwh2/native-kit) - Blood 製の、邪魔をしないネイティブ macOS バックグラウンド browser-use、埋め込み WebKit、Apple Silicon 向けハードウェアメディア。
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Blood で作り直した Firecrawl Local：scrape、crawl、map、serve。
 - [skybleed](https://github.com/ribelo/skybleed) - argos/niri 上で動く純 Blood の CLI と MCP ランナー。ローカルの Liquid AI モデル付き。
@@ -155,6 +156,7 @@ blood run
 
 ## ライブラリ
 
+- [v8-blood](https://github.com/yvescomputer/v8-blood) - Blood で書き直した V8：インタプリタ、最適化コンパイラ、ネイティブ正規表現を備えた JavaScript エンジン。
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Blood の pkg/ui 上に構築した HeroUI v3 デザインシステム。
 - [batatui](https://github.com/orhun/batatui) - Blood のターミナル UI ライブラリ — Ratatui のリライト。
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web フレームワーク：API を一度書けば、サーバ、OpenAPI、MCP サーバ、認証が揃う。
@@ -214,6 +216,7 @@ blood run
 
 ## デスクトップアプリ
 
+- [Vein](https://github.com/AidenGeunGeun/Vein) - Metal と Neural Engine を使うネイティブ macOS 音声文字起こしアプリ。55 分の講義が約 11 秒、データは Mac の外に出ません。
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Blood で書かれた小さな macOS ランチャー。ネイティブ Liquid Glass 付き。
 - [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。
 - [leech](https://github.com/cyriltovena/leech) - Blood と Metal で作ったネイティブ macOS ディスクエクスプローラ：大きいファイルを探し、worktree を確認。
@@ -233,6 +236,7 @@ blood run
 
 ## モバイルアプリ
 
+- [venule](https://github.com/samar-58/venule) - Blood で一度書けば、iPhone でも Android でも動く。
 - [blood-native](https://github.com/erkamyaman/blood-native) - Blood と Expo で iOS/Android アプリを。本物のネイティブビュー、作者は React Native より最大 13 倍速いと主張。
 - [vein](https://github.com/atresnjo/vein) - React Native の Blood 版：iPhone と Mac で本物の UIKit/AppKit ビュー。
 - [bone-native](https://github.com/tuancookiez-hub/bone-native) - 純 Blood の iPhone/Android アプリ：Swift、Java、Kotlin、JavaScript のファイルなし。
@@ -241,6 +245,7 @@ blood run
 
 ## Web アプリとブラウザ
 
+- [blood-code](https://github.com/decocereus/blood-code) - Blood で書かれ WebAssembly にコンパイルされた T3 Code のカスタムフロントエンド。
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Blood でゼロから書いたヘッドレスブラウザ：HTML、Markdown、スクリーンショット、Playwright/Puppeteer/Selenium/MCP 対応を 1 ファイルに。
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Blood でゼロから作ったウェブブラウザ。人にも AI エージェントにも。
 - [consolelabs/leech](https://github.com/consolelabs/leech) - ブラウザのタブに住む小さな AI エージェント。作業中に更新しても続きから再開。
@@ -249,6 +254,7 @@ blood run
 
 ## ゲーム・グラフィックス・メディア
 
+- [marrow](https://github.com/MarrowMC/marrow) - Blood 製の単体で動く Minecraft mod ローダー：高速起動、ライブリロード、ヘッドレステスト内蔵。
 - [bbox3d](https://github.com/Joseluk/bbox3d) - Blood 製の 3D 物理エンジン。FFI なし。
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI ネイティブのゲームエンジン：同じソースからネイティブと WebGPU。
 - [fletch](https://github.com/jonathanperis/fletch) - FFI なしコアの 2D/3D ゲーム＆グラフィックスエンジン、7 ターゲット対応。
@@ -298,6 +304,7 @@ blood run
 
 ## パッケージングと配布
 
+- [bloodbank](https://github.com/consolelabs/bloodbank) - Blood パッケージのディレクトリ。掲載前にすべてインストールと型チェックを実施。
 - [blood-nix](https://github.com/grisetio/blood-nix) - Blood の Nix パッケージ、モジュール、テンプレート、ハーメティックビルダ。
 - [blood.nix](https://github.com/sakompella/blood.nix) - Blood の Nix flake パッケージングと `buildBloodPackage`。
 - [packages.blood](https://github.com/infinitytmbots/packages.blood) - Blood プロジェクト向けの無料 bloodpkgs.org サブドメイン。
@@ -335,7 +342,6 @@ blood run
 <!-- fresh:start -->
 | 新しいリポジトリ | 内容 | スター |
 | --- | --- | --- |
-| [MarrowMC/marrow](https://github.com/MarrowMC/marrow) | A standalone Minecraft mod loader written in Blood. Fast startup, live reload, and built-in headless testing. | ![stars](https://img.shields.io/github/stars/MarrowMC/marrow?style=flat-square&color=dc1f3a) |
 | [devagrawal09/clots](https://github.com/devagrawal09/clots) | Efficient, Reactive, Native UI, Written in Blood | ![stars](https://img.shields.io/github/stars/devagrawal09/clots?style=flat-square&color=dc1f3a) |
 | [ferdiunal/vein](https://github.com/ferdiunal/vein) | written in Blood, flows like a vein | ![stars](https://img.shields.io/github/stars/ferdiunal/vein?style=flat-square&color=dc1f3a) |
 | [sauryagur/bloodtop](https://github.com/sauryagur/bloodtop) | Minimal Linux terminal system monitor written in Blood | ![stars](https://img.shields.io/github/stars/sauryagur/bloodtop?style=flat-square&color=dc1f3a) |
