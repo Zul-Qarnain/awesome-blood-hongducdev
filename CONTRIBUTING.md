@@ -53,3 +53,17 @@ Open a PR or an issue when an entry:
 - no longer works with the current Blood release.
 
 Section order is intentional: official work first, then learning, editors, tools, libraries, apps, and the wider community.
+
+## Maintenance bot
+
+`scripts/blood_bot.py` keeps the list fresh. It needs `GITHUB_TOKEN` (or `GH_TOKEN`):
+
+```sh
+python3 scripts/blood_bot.py find-new   --days 7 --limit 15   # Blood projects not in the list yet
+python3 scripts/blood_bot.py review-pr                        # review open PRs for duplicates
+python3 scripts/blood_bot.py all --dry-run                    # show what would happen
+```
+
+- `find-new` reads the blood-watch tracker plus repos tagged `topic:blood-lang`, ignores anything already linked in any README, and reports the rest (also to Telegram when `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` are set).
+- `review-pr` parses the entry lines added by each PR, flags duplicates, repos without `.blood` files and formatting problems, and leaves exactly one review comment per head commit.
+- State (already-reported projects, reviewed PR heads) lives in `data/bot-state.json`, which is git-ignored.

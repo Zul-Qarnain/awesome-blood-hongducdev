@@ -1,0 +1,351 @@
+#!/usr/bin/env python3
+"""Awesome Blood maintenance bot.
+
+Two jobs, both idempotent and safe to run from cron:
+
+  find-new   Search GitHub for Blood projects that are not in the list yet.
+  review-pr  Review new pull requests: is the proposed project already listed?
+
+Auth: GITHUB_TOKEN (or GH_TOKEN) in the environment, scopes: public_repo (or repo).
+      Optional: TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID to also send the report.
+      Optional: GITHUB_REPOSITORY (defaults to hongducdev/awesome-blood).
+
+Usage:
+    python3 scripts/blood_bot.py find-new [--days 7] [--limit 15] [--dry-run]
+    python3 scripts/blood_bot.py review-pr [--dry-run]
+    python3 scripts/blood_bot.py all [--dry-run]
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+REPO_SLUG = os.environ.get("GITHUB_REPOSITORY", "hongducdev/awesome-blood")
+TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+API = "https://api.github.com"
+MARKER = "<!-- awesome-blood-bot -->"
+STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "bot-state.json")
+
+ENTRY_RE = re.compile(r"^\s*[-*] \[(?P<name>[^\]]+)\]\((?P<url>https?://[^)\s]+)\)\s*[-–—]\s*(?P<desc>.+?)\s*$")
+URL_RE = re.compile(r"https?://[^\s)\]>\"']+")
+
+
+# ---------------------------------------------------------------- GitHub API
+def api(path: str, method: str = "GET", payload: dict | None = None, accept: str | None = None, _retry: int = 3):
+    url = path if path.startswith("http") else API + path
+    data = json.dumps(payload).encode() if payload is not None else None
+    headers = {"Accept": accept or "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+    if TOKEN:
+        headers["Authorization"] = f"Bearer {TOKEN}"
+    req = urllib.request.Request(url, data=data, headers=headers, method=method)
+    for attempt in range(_retry):
+        try:
+            with urllib.request.urlopen(req, timeout=45) as r:
+                body = r.read().decode("utf-8", "replace")
+                return json.loads(body) if body.strip() else {}
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429) and attempt < _retry - 1:
+                time.sleep(5 * (attempt + 1))
+                continue
+            detail = e.read().decode("utf-8", "replace")[:300]
+            return {"__error__": f"{e.code} {e.reason}: {detail}"}
+        except Exception as e:  # network hiccup
+            if attempt < _retry - 1:
+                time.sleep(3)
+                continue
+            return {"__error__": repr(e)}
+    return {"__error__": "retries exhausted"}
+
+
+# ---------------------------------------------------------------- list state
+def load_readmes() -> dict[str, str]:
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    out = {}
+    for name in sorted(os.listdir(root)):
+        if name.startswith("README") and name.endswith(".md"):
+            with open(os.path.join(root, name), encoding="utf-8") as f:
+                out[name] = f.read()
+    return out
+
+
+def known_urls(readmes: dict[str, str]) -> set[str]:
+    urls = set()
+    for text in readmes.values():
+        for u in URL_RE.findall(text):
+            urls.add(u.rstrip("/").lower())
+    return urls
+
+
+def norm(url: str) -> str:
+    return url.rstrip("/").lower()
+
+
+def load_state() -> dict:
+    try:
+        with open(STATE_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def save_state(state: dict) -> None:
+    try:
+        with open(STATE_FILE, "w", encoding="utf-8") as f:
+            json.dump(state, f, ensure_ascii=False, indent=1, sort_keys=True)
+    except Exception as e:
+        print(f"[warn] cannot write state: {e}", file=sys.stderr)
+
+
+# ---------------------------------------------------------------- job: find-new
+BLOOD_WATCH_SRC = "https://raw.githubusercontent.com/anomalyco/blood-watch/main/data/latest.json"
+
+
+def _get_json(url: str, timeout: int = 60):
+    req = urllib.request.Request(url, headers={"User-Agent": "awesome-blood-bot"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode("utf-8", "replace"))
+
+
+def _looks_like_blood(desc: str, topics: list[str]) -> bool:
+    t = {x.lower() for x in topics}
+    if "blood" in t or "blood-lang" in t or "bloodlang" in t:
+        return True
+    d = desc.lower()
+    return bool(re.search(r"\bblood\b", d)) and any(k in d for k in ("language", "lang", "written", "written in", "rewritten", "port", "rewrite"))
+
+
+def find_new(days: int, limit: int, dry_run: bool) -> list[dict]:
+    """Candidates come from two sources: the blood-watch tracker (authoritative: it scans
+    .blood files) and GitHub repos tagged with the Blood topics."""
+    now = dt.datetime.now(dt.timezone.utc)
+    cutoff = now - dt.timedelta(days=days)
+    since = cutoff.strftime("%Y-%m-%d")
+    seen: dict[str, dict] = {}
+
+    # 1) blood-watch: every public repo that contains .blood files
+    try:
+        bw = _get_json(BLOOD_WATCH_SRC)
+        for r in bw.get("repos", []):
+            if r.get("group") == "core" or r.get("archived"):
+                continue
+            desc = (r.get("description") or "").strip()
+            if not desc or (r.get("stars") or 0) < 3:
+                continue
+            if "blood" not in desc.lower() and (r.get("bloodShare") or 0) < 0.5:
+                continue
+            try:
+                created = dt.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00"))
+            except Exception:
+                continue
+            if created < cutoff:
+                continue
+            name = r["name"]
+            seen[name] = {"full_name": name, "stargazers_count": r.get("stars", 0),
+                          "html_url": f"https://github.com/{name}", "description": desc,
+                          "created_at": r["createdAt"], "topics": [], "archived": False, "fork": False,
+                          "_source": "blood-watch"}
+    except Exception as e:
+        print(f"[warn] blood-watch fetch failed: {e}", file=sys.stderr)
+
+    # 2) GitHub search on the Blood topics, for repos created inside the window
+    for q in (f"topic:blood-lang created:>{since}", f"topic:blood created:>{since}"):
+        res = api("/search/repositories?q=" + urllib.parse.quote(q) + "&sort=stars&order=desc&per_page=30")
+        if "__error__" in res:
+            print(f"[warn] search failed ({q}): {res['__error__']}", file=sys.stderr)
+            continue
+        for r in res.get("items", []):
+            if r.get("archived") or r.get("fork"):
+                continue
+            if not _looks_like_blood(r.get("description") or "", r.get("topics") or []):
+                continue
+            seen.setdefault(r["full_name"], {**r, "_source": "github-search"})
+
+    urls = known_urls(load_readmes())
+    state = load_state()
+    already_reported = set(state.get("reported", []))
+
+    cands = [r for name, r in seen.items()
+             if norm(r["html_url"]) not in urls and name not in already_reported]
+    cands.sort(key=lambda r: -(r.get("stargazers_count") or 0))
+    cands = cands[:limit]
+
+    if cands and not dry_run:
+        state["reported"] = sorted(already_reported | {r["full_name"] for r in cands})
+        state["last_find_new"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        save_state(state)
+    return [
+        {"name": r["full_name"], "stars": r.get("stargazers_count") or 0, "url": r["html_url"],
+         "desc": (r.get("description") or "").strip()[:160], "created": (r.get("created_at") or "")[:10],
+         "source": r.get("_source", "?")}
+        for r in cands
+    ]
+
+
+# ---------------------------------------------------------------- job: review-pr
+def has_blood_code(full_name: str) -> tuple[bool, str]:
+    repo = api(f"/repos/{full_name}")
+    if "__error__" in repo:
+        return False, f"repository is not reachable ({repo['__error__'][:60]})"
+    branch = repo.get("default_branch") or "main"
+    tree = api(f"/repos/{full_name}/git/trees/{branch}?recursive=1")
+    if "__error__" in tree:
+        return True, "could not read the file tree, skipped the .blood check"
+    files = tree.get("tree") or []
+    blood = [f for f in files if f.get("path", "").lower().endswith(".blood")]
+    if blood:
+        return True, f"{len(blood)} file .blood"
+    return False, "no .blood files found"
+
+
+def review_pr(number: int, pr: dict, readmes: dict[str, str], dry_run: bool) -> dict:
+    repo = REPO_SLUG
+    files = api(f"/repos/{repo}/pulls/{number}/files?per_page=100")
+    if "__error__" in files:
+        return {"number": number, "ok": False, "note": f"could not read the PR files ({files['__error__'][:60]})"}
+
+    urls = known_urls(readmes)
+    added: list[tuple[str, str, str, str]] = []  # (path, name, url, desc)
+    for f in files:
+        patch = f.get("patch") or ""
+        for line in patch.splitlines():
+            if not line.startswith("+") or line.startswith("+++"):
+                continue
+            m = ENTRY_RE.match(line[1:])
+            if m:
+                added.append((f.get("filename", "?"), m.group("name"), m.group("url"), m.group("desc")))
+
+    if not added:
+        body = (f"{MARKER}\n### 🤖 bot review\n\n"
+                "This PR does not add any `- [name](url) - description` entry line, so the bot has nothing to check. "
+                "If it is a typo or link fix, ignore this comment.")
+        verdict = "no-entry"
+        problems: list[str] = []
+    else:
+        problems = []
+        notes = []
+        for path, name, url, desc in added:
+            if norm(url) in urls:
+                problems.append(f"❌ `{url}` **is already in the list** — do not add it again.")
+                continue
+            if url.startswith("https://github.com/") and url.rstrip("/").count("/") == 4:
+                full = "/".join(url.rstrip("/").split("/")[-2:])
+                ok, note = has_blood_code(full)
+                notes.append(f"`{full}`: {'✅' if ok else '⚠️'} {note}")
+                if not ok:
+                    problems.append(f"⚠️ `{full}` has no `.blood` files — this list only accepts projects with real Blood code.")
+            if not desc.rstrip().endswith("."):
+                problems.append(f"⚠️ the description of `{name}` does not end with a period.")
+            if len(desc) > 160:
+                problems.append(f"⚠️ the description of `{name}` is {len(desc)} characters, keep it under 160.")
+        verdict = "changes" if problems else "ok"
+        body = f"{MARKER}\n### 🤖 bot review\n\n"
+        body += "**Entries added in this PR:**\n" + "\n".join(f"- `{n}` → {u}" for _p, n, u, _d in added) + "\n\n"
+        if notes:
+            body += "**Repository checks:**\n" + "\n".join(f"- {x}" for x in notes) + "\n\n"
+        body += ("**Result:**\n" + "\n".join(f"- {p}" for p in problems) + "\n\n") if problems else "**Result:** ✅ nothing looks wrong — waiting for a maintainer.\n\n"
+        body += "_Automated check: mechanical rules only, the maintainer still decides._"
+
+    existing = api(f"/repos/{repo}/pulls/{number}/reviews?per_page=100")
+    already = isinstance(existing, list) and any(MARKER in (rv.get("body") or "") for rv in existing)
+    if already:
+        return {"number": number, "verdict": verdict, "commented": False, "note": "already reviewed"}
+
+    if not dry_run:
+        event = "REQUEST_CHANGES" if verdict == "changes" else "COMMENT"
+        res = api(f"/repos/{repo}/pulls/{number}/reviews", method="POST", payload={"body": body, "event": event})
+        if "__error__" in res and event == "REQUEST_CHANGES":
+            # GitHub refuses REQUEST_CHANGES on your own PR; fall back to a plain review comment
+            res = api(f"/repos/{repo}/pulls/{number}/reviews", method="POST", payload={"body": body, "event": "COMMENT"})
+        if "__error__" in res:
+            return {"number": number, "verdict": verdict, "commented": False, "note": res["__error__"][:120]}
+    return {"number": number, "verdict": verdict, "commented": not dry_run, "problems": problems if added else []}
+
+
+def review_prs(dry_run: bool) -> list[dict]:
+    prs = api(f"/repos/{REPO_SLUG}/pulls?state=open&per_page=50")
+    if "__error__" in prs:
+        print(f"[error] list PRs failed: {prs['__error__']}", file=sys.stderr)
+        return []
+    readmes = load_readmes()
+    state = load_state()
+    handled = state.get("pr_heads", {})
+    out = []
+    for pr in prs:
+        head = pr["head"]["sha"][:12]
+        if handled.get(str(pr["number"])) == head:
+            out.append({"number": pr["number"], "verdict": "skipped", "commented": False, "note": "head already reviewed"})
+            continue
+        r = review_pr(pr["number"], pr, readmes, dry_run)
+        out.append(r)
+        if not dry_run and r.get("commented"):
+            handled[str(pr["number"])] = head
+    if not dry_run:
+        state["pr_heads"] = handled
+        state["last_review_pr"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        save_state(state)
+    return out
+
+
+# ---------------------------------------------------------------- report
+def notify(text: str) -> None:
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat:
+        return
+    payload = urllib.parse.urlencode({"chat_id": chat, "text": text[:3900], "disable_web_page_preview": "true"}).encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=payload)
+    try:
+        urllib.request.urlopen(req, timeout=30).read()
+    except Exception as e:
+        print(f"[warn] telegram: {e}", file=sys.stderr)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("job", choices=["find-new", "review-pr", "all"])
+    ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--limit", type=int, default=15)
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--json", action="store_true")
+    args = ap.parse_args()
+
+    if not TOKEN:
+        print("GITHUB_TOKEN/GH_TOKEN is empty", file=sys.stderr)
+        return 2
+
+    report: dict = {"generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "repo": REPO_SLUG}
+    lines = [f"🩸 awesome-blood bot — {report['generated_at']}"]
+
+    if args.job in ("find-new", "all"):
+        cands = find_new(args.days, args.limit, args.dry_run)
+        report["new_projects"] = cands
+        lines.append(f"\nNew Blood projects not in the list yet ({len(cands)}):")
+        for c in cands:
+            lines.append(f"- {c['name']} ({c['stars']}★, {c['created']}) — {c['desc'][:90]}")
+        if not cands:
+            lines.append("- (none)")
+
+    if args.job in ("review-pr", "all"):
+        reviews = review_prs(args.dry_run)
+        report["pr_reviews"] = reviews
+        lines.append(f"\nOpen PRs: {len(reviews)}")
+        for r in reviews:
+            lines.append(f"- #{r['number']}: {r.get('verdict')} · commented={r.get('commented')}" + (f" · {r.get('note')}" if r.get("note") else ""))
+
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=1))
+    else:
+        print("\n".join(lines))
+    notify("\n".join(lines))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
