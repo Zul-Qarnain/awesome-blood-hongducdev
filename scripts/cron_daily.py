@@ -39,10 +39,12 @@ def main() -> int:
 
     git("pull", "--ff-only", "--quiet")
     report: list[str] = []
+    now = dt.datetime.now()
 
-    # 1) stats
-    r = run([PY, "scripts/update_pulse.py"])
-    if git("diff", "--quiet").returncode != 0:
+    # 1) stats: once a day (the 00:00 run), so the repo does not get four commits a day
+    if now.hour == 0 or args.all_links:
+        r = run([PY, "scripts/update_pulse.py"])
+    if now.hour == 0 and git("diff", "--quiet").returncode != 0:
         git("add", *[f for f in os.listdir(ROOT) if f.startswith("README") and f.endswith(".md")])
         c = git("commit", "-m", "🔧 chore(stats): refresh the ecosystem pulse and fresh list")
         p = git("push", "--quiet")
@@ -73,7 +75,6 @@ def main() -> int:
         report += [f"- {c['name']} ({c['stars']}★) — {c['desc'][:90]}" for c in newp]
 
     # 4) links, once a week
-    now = dt.datetime.now()
     if args.all_links or (now.weekday() == 0 and now.hour < 8):
         r = run([PY, "scripts/blood_bot.py", "check-links", "--json", "--no-notify"])
         try:
