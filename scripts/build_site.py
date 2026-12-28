@@ -23,246 +23,458 @@ blood new hello &amp;&amp; cd hello
 blood test
 blood run"""
 
-HTML = """<!doctype html>
+# Raw string: the inline JavaScript contains regular expressions with backslashes.
+HTML = r"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awesome Blood — __COUNT__ hand-picked Blood projects</title>
 <meta name="description" content="A hand-picked, multilingual list of Blood programming language projects: official tools, learning material, editors, libraries, apps, games and AI agents.">
+<meta name="theme-color" content="#0b0b0c">
 <link rel="icon" href="assets/banner.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/geist-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="Awesome Blood">
 <meta property="og:description" content="__COUNT__ hand-picked Blood projects, in six languages.">
 <meta property="og:url" content="https://hongducdev.github.io/awesome-blood/">
 <meta property="og:type" content="website">
 <style>
+@font-face{font-family:"Geist";font-style:normal;font-display:swap;font-weight:100 900;src:url("assets/fonts/geist-sans-latin.woff2") format("woff2");unicode-range:U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212}
+@font-face{font-family:"Geist";font-style:normal;font-display:swap;font-weight:100 900;src:url("assets/fonts/geist-sans-extra.woff2") format("woff2");unicode-range:U+100-113, U+116-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1CE, U+1E4-1E9, U+218-21B, U+237, U+259, U+2B9, U+2C7-2C8, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+31B, U+326-328, U+335-338, U+39B, U+3A9, U+3BB-3BC, U+3C0, U+3C9, U+462-463, U+46A-46B, U+472-475, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+E3F, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2020-2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+20AA, U+20B1, U+20B4, U+20B9, U+20BD, U+2117, U+2153-2155, U+215B-215E, U+2190, U+2192, U+2194-2199, U+219D, U+21A9-21AA, U+21B0-21B1, U+21B3-21B5, U+21E4-21E5, U+21E7, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+2460-2468, U+24EA, U+24FF, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25CA-25CC, U+25CF, U+2639-263A, U+2776-277E, U+3003, U+301C, U+A78B-A78C, U+F8FF, U+FB01-FB02}
+@font-face{font-family:"Geist Mono";font-style:normal;font-display:swap;font-weight:100 900;src:url("assets/fonts/geist-mono-vietnamese.woff2") format("woff2");unicode-range:U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9}
+@font-face{font-family:"Geist Mono";font-style:normal;font-display:swap;font-weight:100 900;src:url("assets/fonts/geist-mono-latin.woff2") format("woff2");unicode-range:U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212}
+@font-face{font-family:"Geist Mono";font-style:normal;font-display:swap;font-weight:100 900;src:url("assets/fonts/geist-mono-extra.woff2") format("woff2");unicode-range:U+2D8-2D9, U+2DB, U+307, U+30A-30C, U+312, U+326-328, U+335-338, U+39B, U+3A9, U+3BB-3BC, U+3C0, U+E3F, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2107, U+2117, U+2153-2155, U+215B-215E, U+2190, U+2192, U+2194-2199, U+219D, U+21A9-21AA, U+21B0-21B1, U+21B3-21B5, U+21E4-21E5, U+21E7, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+2326-2327, U+232B, U+23CE, U+240B-240C, U+2423, U+2460-2468, U+24EA, U+24FF, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25CA-25CC, U+25CF, U+2776-277E, U+3003, U+301C, U+F8FF}
+
 :root{
-  --bg:#0b0b0c; --bg2:#111114; --card:#131317; --line:#232329; --line2:#33333d;
-  --fg:#e9e9ee; --muted:#aaaab6; --accent:#ff4054; --accent-btn:#d81f36; --accent2:#ff6b7a;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
-  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color-scheme:dark;
+  --bg:#0b0b0c; --line:#26262a; --line-strong:#6e6e76;
+  --fg:#efeff1; --text:#c9c9ce; --muted:#9a9aa2;
+  --accent:#ff4054;
+  --radius:2px;
+  --bar:4.25rem;
+  --sans:"Geist",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
 }
+
+/* Base */
 *{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.hero{border-bottom:1px solid var(--line);background:
-  radial-gradient(700px 300px at 8% 0%, rgba(255,64,84,.18), transparent 70%), var(--bg)}
-.hero-inner{padding:16px 0 14px}
-.crumbs{display:flex;align-items:center;gap:12px;margin:0 0 12px}
-.crumbs span{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:#c0c0cc}
-.banner{display:block;max-height:236px;width:auto;max-width:100%;height:auto;margin:0 auto;border-radius:14px;border:1px solid var(--line)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;border:1px solid var(--line2);
-  background:var(--bg2);color:var(--fg);font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer;transition:.15s}
-.btn:hover{border-color:var(--accent);color:#fff}
-.btn.primary{background:var(--accent-btn);border-color:var(--accent-btn);color:#fff;font-weight:700}
-.btn.primary:hover{background:#e63049;border-color:#e63049}
-.btn.ghost{background:transparent}
-.grow{flex:1}
-select.lang{font-family:var(--mono);font-size:.8rem;padding:8px 10px;border-radius:999px;border:1px solid var(--line2);
-  background:var(--bg2);color:var(--fg);cursor:pointer;outline:none}
-select.lang:focus{border-color:var(--accent)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.stat b{display:block;font-size:1.45rem;font-weight:800;letter-spacing:-.02em}
-.stat span{font-size:.76rem;color:var(--muted);font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em}
-main{padding:20px 0 40px}
-.grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:16px;align-items:start}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-h2{font-size:1rem;margin:0 0 10px;letter-spacing:-.01em}
-.prose p{margin:0 0 10px;color:#cfcfd8;font-size:.92rem}
-.prose ul{margin:0 0 10px;padding-left:18px;color:#cfcfd8;font-size:.92rem}
-.prose li{margin:0 0 4px}
-kbd,code{font-family:var(--mono)}
-.prose code,pre code{font-size:.85rem}
-.prose code{background:#1a1a20;border:1px solid var(--line);border-radius:6px;padding:1px 5px;color:#ffd9de}
-.codehead{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;background:#0e0e11}
-.codehead span{font-family:var(--mono);font-size:.74rem;color:#c6c6d2;letter-spacing:.08em;text-transform:uppercase}
-.codehead .copy{margin-left:auto;font-family:var(--mono);font-size:.72rem;padding:4px 9px;border-radius:8px;border:1px solid var(--line2);background:#17171b;color:#c6c6d2;cursor:pointer}
-.codehead .copy:hover{color:#fff;border-color:var(--accent)}
-pre{margin:0;background:#0e0e11;border:1px solid var(--line);border-radius:0 0 12px 12px;padding:12px 14px;overflow:auto}
-.searchbar{display:flex;gap:10px;align-items:center;margin:24px 0 12px;flex-wrap:wrap}
-.input{flex:1;min-width:220px;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
-  border-radius:12px;padding:10px 14px}
-.input:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,64,84,.14)}
-.input input{flex:1;background:transparent;border:0;outline:0;color:var(--fg);font-size:.95rem;font-family:var(--sans)}
-.input kbd{font-size:.7rem;color:var(--muted);border:1px solid var(--line2);border-radius:6px;padding:2px 6px}
-#count{font-family:var(--mono);font-size:.8rem;color:var(--muted);white-space:nowrap}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.chip{font-family:var(--mono);font-size:.76rem;padding:5px 10px;border-radius:999px;border:1px solid var(--line2);
-  background:transparent;color:var(--muted);cursor:pointer;transition:.15s}
-.chip:hover{color:#fff;border-color:var(--accent)}
-.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
-section.group{margin:0 0 26px}
-section.group h3{display:flex;align-items:center;gap:10px;font-size:.8rem;font-family:var(--mono);text-transform:uppercase;
-  letter-spacing:.1em;color:var(--muted);margin:0 0 10px;font-weight:700}
-section.group h3 .n{color:var(--accent2);letter-spacing:0}
-.items{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.item{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:.15s}
-.item:hover{border-color:var(--accent);transform:translateY(-1px)}
-.item .t{display:flex;align-items:baseline;gap:8px}
-.item .name{font-weight:700;font-size:.95rem;color:#fff}
-.item .arrow{margin-left:auto;color:var(--muted);font-size:.85rem}
-.item:hover .arrow{color:var(--accent)}
-.item .d{font-size:.85rem;color:#b9b9c4;margin-top:3px}
-.host{font-family:var(--mono);font-size:.7rem;color:var(--muted)}
-.empty{display:none;color:var(--muted);padding:26px 0;font-family:var(--mono);font-size:.85rem}
-footer{border-top:1px solid var(--line);padding:22px 0 36px;color:var(--muted);font-size:.85rem}
-footer .links{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
-footer a{text-decoration:none;border-bottom:1px dotted var(--line2)}
-footer a:hover{color:#fff;border-color:var(--accent)}
-.warn{border:1px solid #4a1a20;background:#1b0d10;border-radius:12px;padding:12px 14px;font-size:.85rem;color:#ffb3bd;margin:14px 0 0}
-@media (max-width:860px){
-  .grid2{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .items{grid-template-columns:1fr}
-  .banner{max-height:170px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--bar) + 1rem)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.5 var(--sans)}
+h1,h2,h3,p,ul,dl,dd,pre{margin:0;padding:0}
+ul{list-style:none}
+h1,h2,h3{color:var(--fg);font-weight:700;overflow-wrap:break-word}
+a{color:var(--fg);text-decoration-color:var(--line-strong);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--accent)}
+b{color:var(--fg);font-weight:700}
+code,kbd{font-family:var(--mono);font-size:.9em}
+button,input,select{font:inherit;color:inherit;border-radius:var(--radius)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none !important}
+.wrap{max-width:79rem;margin:0 auto;padding:0 1rem}
+.skip{position:absolute;left:1rem;top:-6rem;z-index:3;padding:.6rem 1rem;background:var(--fg);color:var(--bg)}
+.skip:focus{top:.5rem}
+
+/* Masthead */
+.top{display:flex;flex-wrap:wrap;align-items:center;column-gap:1rem;padding:.375rem 0;font:.8125rem/1.4 var(--mono)}
+.brand{margin-right:auto;color:var(--muted)}
+.top nav{order:3;width:100%;display:flex;flex-wrap:wrap;column-gap:1.25rem}
+.top nav a{display:inline-flex;align-items:center;min-height:2.5rem;color:var(--text);text-decoration-color:transparent}
+.top nav a:hover{color:var(--fg);text-decoration-color:var(--accent)}
+#lang{height:2.5rem;max-width:6.5rem;padding:0 .5rem;border:1px solid var(--line-strong);background:var(--bg);cursor:pointer}
+#lang:hover{border-color:var(--fg)}
+
+/* The banner is cropped to its mark, wordmark and subtitle; narrow screens crop closer. */
+.plate{position:relative;aspect-ratio:952/188;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius)}
+.plate img{position:absolute;width:126.05%;height:auto;left:-6.72%;top:-26.6%}
+
+/* Statement and figures */
+.intro{display:grid;gap:1.5rem;padding:1.5rem 0 2rem}
+h1{max-width:21em;font-size:1.75rem;line-height:1.14;letter-spacing:-.022em;text-wrap:balance}
+h1 a{text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.12em}
+h1 a:hover{color:var(--accent)}
+.scope{max-width:42em;margin-top:.875rem}
+.figures{display:grid;grid-template-columns:1fr 1fr;column-gap:1.5rem;border-bottom:1px solid var(--line)}
+.figures div{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem;padding:.5rem 0;border-top:1px solid var(--line)}
+.figures dt{color:var(--muted);font:.8125rem/1.3 var(--mono)}
+.figures dd{color:var(--fg);font-size:1.25rem;font-weight:700;line-height:1.3;font-variant-numeric:tabular-nums}
+
+/* Search */
+.finder-title{font-size:1rem;line-height:1.4}
+.bar{position:sticky;top:0;z-index:2;padding:.5rem 0;background:var(--bg)}
+.field{display:flex;align-items:center;gap:.75rem;height:3.25rem;padding-right:1rem;border:1px solid var(--line-strong);border-radius:var(--radius)}
+.field:focus-within{border-color:var(--accent);outline:1px solid var(--accent)}
+#q{flex:1;min-width:0;height:100%;padding:0 0 0 1rem;border:0;outline:0;background:transparent;color:var(--fg);font-size:1.0625rem;appearance:none}
+#q::placeholder{color:var(--muted);opacity:1}
+.field kbd{display:none;padding:0 .45rem;border:1px solid var(--line-strong);border-radius:var(--radius);color:var(--muted);font-size:.8125rem}
+#count{color:var(--muted);font:.8125rem/1 var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Categories: wrapped chips on small screens, a table of contents on wide ones */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:.5rem 0 1.5rem}
+.chip{display:inline-flex;align-items:center;gap:.6rem;min-height:2.5rem;padding:.25rem .75rem;border:1px solid var(--line);background:transparent;font-size:.875rem;line-height:1.3;text-align:left;cursor:pointer}
+.chip .n{color:var(--muted);font:.75rem/1 var(--mono);font-variant-numeric:tabular-nums}
+.chip:hover{border-color:var(--line-strong);color:var(--fg)}
+.chip[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:700}
+.chip[aria-pressed="true"] .n{color:inherit}
+
+/* Entries */
+.note{max-width:52em;padding-bottom:2rem;font-size:.875rem}
+.group{margin-bottom:3rem}
+.group h3{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.625rem 0 .75rem;border-top:1px solid var(--line-strong);font-size:1.25rem;line-height:1.3;letter-spacing:-.01em}
+.group h3 .n{color:var(--muted);font:400 .8125rem/1 var(--mono);letter-spacing:0;white-space:nowrap}
+.item{position:relative;display:grid;gap:.375rem;padding:.75rem 1.75rem .8125rem 0;border-top:1px solid var(--line);color:var(--text);text-decoration:none}
+.name{display:block;color:var(--fg);font-weight:700;line-height:1.375;overflow-wrap:anywhere;text-decoration:underline transparent 1px;text-underline-offset:.2em}
+.host{display:block;overflow:hidden;color:var(--muted);font:.75rem/1.5 var(--mono);text-overflow:ellipsis;white-space:nowrap}
+.desc{font-size:.9375rem;line-height:1.47;overflow-wrap:break-word}
+.arrow{position:absolute;right:.125rem;top:.75rem;color:var(--muted);line-height:1.375}
+.item:hover,.item:focus-visible{border-top-color:var(--accent)}
+.item:hover .name,.item:focus-visible .name{text-decoration-color:var(--accent)}
+.item:hover .desc{color:var(--fg)}
+.item:hover .arrow,.item:focus-visible .arrow{color:var(--accent)}
+#empty{padding:1.25rem 0 4rem;border-top:1px solid var(--line-strong);color:var(--fg)}
+
+/* Reference: what Blood is, how to install it */
+.reference{display:grid;gap:3rem;padding:2rem 0 3.5rem;border-top:1px solid var(--line-strong)}
+.reference > section{min-width:0}
+.reference h2{margin-bottom:1rem;font-size:1.5rem;line-height:1.25;letter-spacing:-.015em}
+.facts li{padding:.75rem 0;border-top:1px solid var(--line)}
+.sources{display:flex;flex-wrap:wrap;column-gap:1.5rem;padding-top:.25rem;border-top:1px solid var(--line);font:.8125rem/1.4 var(--mono)}
+.sources a{display:inline-flex;align-items:center;min-height:2.5rem}
+.snippet{border:1px solid var(--line);border-radius:var(--radius)}
+.snippet-head{display:flex;align-items:center;justify-content:space-between;padding-left:1rem;border-bottom:1px solid var(--line);color:var(--muted);font:.8125rem/1.4 var(--mono)}
+#copybtn{min-height:2.5rem;padding:0 1rem;border:0;border-left:1px solid var(--line);background:transparent;color:var(--fg);cursor:pointer}
+#copybtn:hover{color:var(--accent)}
+pre{overflow-x:auto;padding:1rem;color:var(--fg);font-size:.875rem;line-height:1.65;tab-size:2}
+.after{max-width:46em;margin-top:1rem;font-size:.9375rem;overflow-wrap:break-word}
+
+/* Colophon */
+.colophon{padding:1rem 0 2.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.875rem}
+.colophon nav{display:flex;flex-wrap:wrap;column-gap:1.5rem;margin-bottom:.5rem}
+.colophon nav a{display:inline-flex;align-items:center;min-height:2.5rem;color:var(--text)}
+.colophon nav a:hover{color:var(--fg)}
+
+:lang(ja) h1,:lang(zh-CN) h1{line-height:1.3;letter-spacing:0}
+
+@media (min-width:40rem){
+  .item{grid-template-columns:minmax(0,15rem) minmax(0,1fr);column-gap:2rem;padding-right:2.5rem}
+  .figures{grid-template-columns:repeat(4,1fr)}
+  h1{font-size:2.25rem}
+  .field kbd{display:block}
+  .top{column-gap:1.5rem}
+  #lang{max-width:none}
+}
+@media (min-width:62rem){
+  .wrap{padding:0 2rem}
+  .top nav{order:0;width:auto}
+  .plate{aspect-ratio:1200/182}
+  .plate img{width:100%;left:0;top:-30.77%}
+  .intro{grid-template-columns:minmax(0,1fr) 17rem;gap:4rem;padding:2rem 0 2.25rem}
+  .figures{grid-template-columns:1fr;align-self:start}
+  h1{font-size:2.625rem}
+  .index{display:grid;grid-template-columns:15rem minmax(0,1fr);column-gap:3rem;padding-top:1rem}
+  .chips{position:sticky;top:calc(var(--bar) + 1rem);align-self:start;flex-direction:column;flex-wrap:nowrap;gap:0;max-height:calc(100vh - var(--bar) - 2rem);overflow-y:auto;padding:0;border-bottom:1px solid var(--line)}
+  .chip{justify-content:space-between;flex:none;min-height:2rem;padding:.25rem .5rem .25rem 0;border:0;border-top:1px solid var(--line);border-radius:0}
+  .chip:hover{border-color:var(--line)}
+  .chip[aria-pressed="true"]{border-color:var(--line)}
+  .chip:focus-visible{outline-offset:-2px}
+  .reference{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4rem}
+}
+@media (min-width:62rem) and (pointer:coarse){
+  .chip{min-height:2.5rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .item,.arrow,.name,.desc,.chip{transition:color .12s,border-color .12s,text-decoration-color .12s}
 }
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="wrap hero-inner">
-    <div class="crumbs"><span>hongducdev / awesome-blood</span></div>
-    <img class="banner" src="assets/banner.svg" alt="Awesome Blood — a hand-picked list for the Blood programming language">
-    <div class="hero-actions">
-      <a class="btn primary" href="#list">__BROWSE__</a>
-      <a class="btn" href="https://github.com/hongducdev/awesome-blood" target="_blank" rel="noopener">GitHub repo ↗</a>
-      <a class="btn ghost" href="https://blood-lang.org" target="_blank" rel="noopener">blood-lang.org ↗</a>
-      <span class="grow"></span>
-      <select class="lang" id="lang" aria-label="Language">__LANG_OPTIONS__</select>
+<a class="skip" id="skip" href="#list">__BROWSE__</a>
+
+<header class="wrap">
+  <div class="top">
+    <span class="brand">hongducdev / awesome-blood</span>
+    <nav id="nav-top" aria-label="Contents">
+      <a id="n-what" href="#what">What is Blood</a>
+      <a id="n-start" href="#start">Start here</a>
+      <a href="https://blood-lang.org" target="_blank" rel="noopener">blood-lang.org</a>
+      <a href="https://github.com/hongducdev/awesome-blood" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <select id="lang" aria-label="Language">__LANG_OPTIONS__</select>
+  </div>
+
+  <div class="plate"><img src="assets/banner.svg" width="1200" height="360" alt="Awesome Blood"></div>
+
+  <div class="intro">
+    <div>
+      <h1 id="statement">A hand-picked list of everything worth knowing in the Blood ecosystem</h1>
+      <p class="scope" id="scope"></p>
     </div>
+    <dl class="figures">
+      <div><dt id="s-projects">projects</dt><dd>__COUNT__</dd></div>
+      <div><dt id="s-cats">categories</dt><dd>__SECTIONS__</dd></div>
+      <div><dt id="s-official">official repos</dt><dd>__OFFICIAL__</dd></div>
+      <div><dt id="s-langs">languages</dt><dd>__LANGS__</dd></div>
+    </dl>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="stats">
-    <div class="stat"><b>__COUNT__</b><span id="s-projects">projects</span></div>
-    <div class="stat"><b>__SECTIONS__</b><span id="s-cats">categories</span></div>
-    <div class="stat"><b>__OFFICIAL__</b><span id="s-official">official repos</span></div>
-    <div class="stat"><b>__LANGS__</b><span id="s-langs">languages</span></div>
+  <div class="finder">
+    <h2 class="finder-title"><label for="q" id="t-browse">__BROWSE__</label></h2>
+    <div class="bar" id="bar">
+      <div class="field">
+        <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-keyshortcuts="/" aria-controls="list">
+        <kbd aria-hidden="true">/</kbd>
+        <span id="count" role="status" aria-live="polite">__COUNT__ / __COUNT__</span>
+      </div>
+    </div>
+    <div class="index">
+      <div class="chips" id="chips" role="group" aria-label="categories"></div>
+      <div id="list" tabindex="-1">
+        <p class="note" id="p-warn"></p>
+        <div id="groups"></div>
+        <p id="empty" hidden></p>
+      </div>
+    </div>
   </div>
 
-  <div class="grid2" style="margin-top:16px">
-    <div class="panel prose">
+  <div class="reference">
+    <section id="what" aria-labelledby="t-what">
       <h2 id="t-what">What is Blood</h2>
-      <div id="p-what"></div>
-      <p><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">anomalyco/blood ↗</a> · <a href="https://blood-watch.kit-langton.workers.dev" target="_blank" rel="noopener">ecosystem tracker ↗</a></p>
-      <div class="warn" id="p-warn"></div>
-    </div>
-    <div class="panel">
+      <ul class="facts" id="p-what" role="list"></ul>
+      <p class="sources">
+        <a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">anomalyco/blood</a>
+        <a id="l-tracker" href="https://blood-watch.kit-langton.workers.dev" target="_blank" rel="noopener">ecosystem tracker</a>
+      </p>
+    </section>
+    <section id="start" aria-labelledby="t-start">
       <h2 id="t-start">Start here</h2>
-      <div class="codehead"><span>terminal</span><button class="copy" id="copybtn" type="button">copy</button></div>
-      <pre><code>__INSTALL__</code></pre>
-      <p style="font-size:.83rem;color:var(--muted);margin:12px 0 0" id="p-agent"></p>
-    </div>
+      <div class="snippet">
+        <div class="snippet-head"><span>terminal</span><button id="copybtn" type="button" aria-live="polite">Copy</button></div>
+        <pre tabindex="0" role="region" aria-labelledby="t-start"><code id="install">__INSTALL__</code></pre>
+      </div>
+      <p class="after" id="p-agent"></p>
+    </section>
   </div>
-
-  <div id="list"></div>
-  <div class="empty" id="empty">No projects match that search.</div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="links">
-      <a href="https://github.com/hongducdev/awesome-blood" target="_blank" rel="noopener">GitHub repo</a>
-      <a href="https://github.com/hongducdev/awesome-blood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributing</a>
-      <a href="https://github.com/hongducdev/awesome-blood/issues/new/choose" target="_blank" rel="noopener">Suggest a project</a>
+<footer class="wrap">
+  <div class="colophon">
+    <nav aria-label="Awesome Blood">
+      <a id="l-repo" href="https://github.com/hongducdev/awesome-blood" target="_blank" rel="noopener">GitHub repo</a>
+      <a id="l-contrib" href="https://github.com/hongducdev/awesome-blood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributing</a>
+      <a id="l-suggest" href="https://github.com/hongducdev/awesome-blood/issues/new/choose" target="_blank" rel="noopener">Suggest a project</a>
       <a href="https://awesome.re" target="_blank" rel="noopener">awesome.re</a>
-    </div>
-    <div id="footnote"></div>
+    </nav>
+    <p id="footnote"></p>
+    <p class="typeface">Set in <a href="https://vercel.com/font" target="_blank" rel="noopener">Geist</a> by Vercel, SIL Open Font License.</p>
   </div>
 </footer>
 
 <script id="data" type="application/json">__DATA__</script>
 <script>
 const DATA = JSON.parse(document.getElementById('data').textContent);
-const LANGS = DATA.langs;
-const BY_CODE = Object.fromEntries(LANGS.map(l => [l.code, l]));
-let lang = localStorage.getItem('ab-lang') || 'en';
-if (!BY_CODE[lang]) lang = 'en';
-let query = '';
-let sectionFilter = 'all';
+const BY_CODE = Object.fromEntries(DATA.langs.map(l => [l.code, l]));
+const TOTAL = DATA.entries.length;
 
-function host(url){ try { return new URL(url).host.replace('www.',''); } catch(e){ return url; } }
-function escapeHtml(s){ return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-function T(){ return BY_CODE[lang].site; }
+// Neutral interface labels that the i18n files do not carry.
+const LABELS = {
+  'en':    { copy: 'Copy', copied: 'Copied', failed: 'Failed', repo: 'GitHub repo', suggest: 'Suggest a project', tracker: 'ecosystem tracker' },
+  'vi':    { copy: 'Sao chép', copied: 'Đã chép', failed: 'Lỗi', repo: 'Repo GitHub', suggest: 'Đề xuất project', tracker: 'tracker hệ sinh thái' },
+  'zh-CN': { copy: '复制', copied: '已复制', failed: '失败', repo: 'GitHub 仓库', suggest: '推荐项目', tracker: '生态追踪' },
+  'ja':    { copy: 'コピー', copied: 'コピー済み', failed: '失敗', repo: 'GitHub リポジトリ', suggest: 'プロジェクトを提案', tracker: 'エコシステムトラッカー' },
+  'es':    { copy: 'Copiar', copied: 'Copiado', failed: 'Error', repo: 'Repo en GitHub', suggest: 'Sugerir un proyecto', tracker: 'tracker del ecosistema' },
+  'pt-BR': { copy: 'Copiar', copied: 'Copiado', failed: 'Erro', repo: 'Repositório no GitHub', suggest: 'Sugerir um projeto', tracker: 'tracker do ecossistema' }
+};
 
-function render(){
-  const t = T(), ch = BY_CODE[lang].chrome;
-  document.documentElement.lang = lang;
-  document.title = t.title.replace('{n}', DATA.entries.length);
-  document.getElementById('lang').value = lang;
-  document.querySelector('.btn.primary').textContent = t.browse.replace('{n}', DATA.entries.length);
-  document.getElementById('s-projects').textContent = t.projects;
-  document.getElementById('s-cats').textContent = t.cats;
-  document.getElementById('s-official').textContent = t.official;
-  document.getElementById('s-langs').textContent = t.langs;
-  document.getElementById('t-what').textContent = ch.what_title;
-  document.getElementById('t-start').textContent = ch.start_title;
-  document.getElementById('p-what').innerHTML = '<ul>' + ch.what_bullets.map(b => '<li>' + b + '</li>').join('') + '</ul>';
-  document.getElementById('p-warn').textContent = ch.warning;
-  document.getElementById('p-agent').innerHTML = ch.start_after;
-  document.getElementById('empty').textContent = t.empty;
-  document.getElementById('footnote').textContent = t.footnote;
-  document.querySelector('.codehead span').textContent = 'terminal';
+const $ = id => document.getElementById(id);
 
-  const listEl = document.getElementById('list');
-  const q = query.trim().toLowerCase();
-  const matches = e => {
-    if (sectionFilter !== 'all' && e.section !== sectionFilter) return false;
-    if (!q) return true;
-    const hay = [e.name, e.url, e.d[lang] || '', e.d.en || ''].join(' ').toLowerCase();
-    return hay.includes(q);
-  };
-  const visible = DATA.entries.filter(matches);
-
-  let html = '<div class="searchbar">' +
-    '<label class="input"><span aria-hidden="true">⌕</span>' +
-    '<input id="q" type="search" value="' + escapeHtml(query) + '" placeholder="' + escapeHtml(t.search) + '" autocomplete="off" spellcheck="false">' +
-    '<kbd>/</kbd></label>' +
-    '<span id="count" aria-live="polite">' + visible.length + ' / ' + DATA.entries.length + '</span></div>' +
-    '<div class="chips">' + ['all'].concat(DATA.sections.map(s => s.key)).map(k => {
-      const sec = DATA.sections.find(s => s.key === k);
-      const label = k === 'all' ? t.all : (sec.names[lang] || sec.names.en);
-      return '<button class="chip" type="button" data-key="' + k + '" aria-pressed="' + (sectionFilter === k) + '">' +
-        escapeHtml(label) + (sec ? ' ' + sec.count : '') + '</button>';
-    }).join('') + '</div>';
-
-  for (const s of DATA.sections){
-    const items = visible.filter(e => e.section === s.key);
-    if (!items.length) continue;
-    html += '<section class="group" id="sec-' + s.key + '"><h3>' + escapeHtml(s.names[lang] || s.names.en) +
-      ' <span class="n">' + items.length + '</span></h3><div class="items">';
-    for (const e of items){
-      html += '<a class="item" href="' + e.url + '" target="_blank" rel="noopener">' +
-        '<div class="t"><span class="name">' + escapeHtml(e.name) + '</span><span class="host">' + escapeHtml(host(e.url)) + '</span><span class="arrow">↗</span></div>' +
-        '<div class="d">' + escapeHtml(e.d[lang] || e.d.en || '') + '</div></a>';
-    }
-    html += '</div></section>';
-  }
-  listEl.innerHTML = html;
-  document.getElementById('empty').style.display = visible.length ? 'none' : 'block';
-
-  const qEl = document.getElementById('q');
-  qEl.addEventListener('input', () => {
-    query = qEl.value; const pos = qEl.selectionStart; render();
-    const n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos);
-  });
-  listEl.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => { sectionFilter = c.dataset.key; render(); }));
+// Storage can be blocked (private mode, some file:// setups); the page still works without it.
+function loadLang(){
+  let saved = null;
+  try { saved = localStorage.getItem('ab-lang'); } catch (e) {}
+  return BY_CODE[saved] ? saved : 'en';
+}
+function saveLang(){
+  try { localStorage.setItem('ab-lang', lang); } catch (e) {}
 }
 
-document.getElementById('lang').addEventListener('change', (ev) => { lang = ev.target.value; localStorage.setItem('ab-lang', lang); render(); });
-document.getElementById('copybtn').addEventListener('click', async (ev) => {
-  const text = document.querySelector('.codehead').nextElementSibling.innerText;
-  try { await navigator.clipboard.writeText(text); ev.target.textContent = 'copied'; } catch(e){ ev.target.textContent = 'failed'; }
-  setTimeout(() => { ev.target.textContent = 'copy'; }, 1400);
+let lang = loadLang();
+let section = 'all';
+let groups = [];   // [{ key, el, countEl, rows: [{ el, text }] }], rebuilt when the language changes
+
+function labels(){ return LABELS[lang] || LABELS.en; }
+
+function escapeHtml(s){
+  return s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+}
+function inlineCode(s){
+  return escapeHtml(s).replace(/`([^`]+)`/g, '<code>$1</code>');
+}
+// The i18n strings use a small Markdown subset: `code`, **bold** and [links](url).
+function inlineMarkdown(s){
+  return inlineCode(s)
+    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+}
+
+// Host name, plus owner/repo for GitHub links, where the host alone says little.
+function host(url){
+  try {
+    const u = new URL(url);
+    const name = u.host.replace(/^www\./, '');
+    const path = u.pathname.split('/').filter(Boolean).slice(0, 2);
+    return name === 'github.com' ? [name].concat(path).join('/') : name;
+  } catch (e) { return url; }
+}
+
+function renderText(){
+  const chrome = BY_CODE[lang].chrome, site = BY_CODE[lang].site, ui = labels();
+  const browse = site.browse.replace('{n}', TOTAL);
+  const text = {
+    'skip': browse, 't-browse': browse,
+    's-projects': site.projects, 's-cats': site.cats, 's-official': site.official, 's-langs': site.langs,
+    't-what': chrome.what_title, 'n-what': chrome.what_title,
+    't-start': chrome.start_title, 'n-start': chrome.start_title,
+    'empty': site.empty, 'footnote': site.footnote, 'copybtn': ui.copy,
+    'l-repo': ui.repo, 'l-contrib': chrome.contrib_title, 'l-suggest': ui.suggest, 'l-tracker': ui.tracker
+  };
+  for (const id in text) $(id).textContent = text[id];
+
+  document.documentElement.lang = lang;
+  document.title = site.title.replace('{n}', TOTAL);
+  $('lang').value = lang;
+  $('lang').setAttribute('aria-label', site.langs);
+  $('chips').setAttribute('aria-label', site.cats);
+  $('nav-top').setAttribute('aria-label', chrome.contents_title);
+  $('q').placeholder = site.search;
+
+  // The tagline is "**statement** — scope": the bold part is the headline, the rest its subline.
+  const parts = chrome.tagline.match(/^\*\*(.+?)\*\*(.*)$/) || ['', chrome.tagline, ''];
+  const scope = parts[2].replace(/^[\s—–:：-]+/, '');
+  $('statement').innerHTML = inlineMarkdown(parts[1]);
+  $('scope').innerHTML = inlineMarkdown(scope.charAt(0).toUpperCase() + scope.slice(1));
+
+  $('p-warn').innerHTML = inlineMarkdown(chrome.warning);
+  $('p-agent').innerHTML = inlineMarkdown(chrome.start_after);
+  $('p-what').innerHTML = chrome.what_bullets.map(b => '<li>' + b + '</li>').join('');
+}
+
+function sectionName(s){ return s.names[lang] || s.names.en; }
+
+function renderChips(){
+  const all = { key: 'all', label: BY_CODE[lang].site.all, count: TOTAL };
+  const rest = DATA.sections.map(s => ({ key: s.key, label: sectionName(s), count: s.count }));
+  $('chips').innerHTML = [all].concat(rest).map(c =>
+    '<button class="chip" type="button" data-key="' + escapeHtml(c.key) + '" aria-pressed="' + (c.key === section) + '">' +
+    '<span>' + escapeHtml(c.label) + '</span> <span class="n">' + c.count + '</span></button>'
+  ).join('');
+}
+
+function renderList(){
+  const describe = e => e.d[lang] || e.d.en || '';
+  const bySection = DATA.sections.map(s => ({ s: s, entries: DATA.entries.filter(e => e.section === s.key) }));
+
+  $('groups').innerHTML = bySection.map(({ s, entries }) =>
+    '<section class="group" aria-labelledby="sec-' + s.key + '">' +
+    '<h3><span id="sec-' + s.key + '">' + escapeHtml(sectionName(s)) + '</span> <span class="n"></span></h3>' +
+    '<ul role="list">' + entries.map(e =>
+      '<li><a class="item" href="' + escapeHtml(e.url) + '" target="_blank" rel="noopener">' +
+      '<span><span class="name">' + escapeHtml(e.name) + '</span> <span class="host">' + escapeHtml(host(e.url)) + '</span></span> ' +
+      '<span class="desc">' + inlineCode(describe(e)) + '</span>' +
+      '<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a></li>'
+    ).join('') + '</ul></section>'
+  ).join('');
+
+  const sectionEls = $('groups').children;
+  groups = bySection.map(({ s, entries }, i) => {
+    const rowEls = sectionEls[i].querySelectorAll('li');
+    return {
+      key: s.key,
+      el: sectionEls[i],
+      countEl: sectionEls[i].querySelector('.n'),
+      rows: entries.map((e, j) => ({ el: rowEls[j], text: [e.name, e.url, describe(e)].join(' ').toLowerCase() }))
+    };
+  });
+}
+
+// Filtering only toggles visibility, so the search field keeps its focus, caret and IME state.
+function applyFilter(){
+  const q = $('q').value.trim().toLowerCase();
+  let visible = 0;
+  for (const g of groups){
+    const inSection = section === 'all' || section === g.key;
+    let shown = 0;
+    for (const row of g.rows){
+      const match = inSection && (!q || row.text.includes(q));
+      row.el.hidden = !match;
+      if (match) shown++;
+    }
+    g.el.hidden = shown === 0;
+    g.countEl.textContent = shown === g.rows.length ? shown : shown + ' / ' + g.rows.length;
+    visible += shown;
+  }
+  $('count').textContent = visible + ' / ' + TOTAL;
+  $('empty').hidden = visible > 0;
+  $('chips').querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.key === section));
+}
+
+// Bring the results under the sticky search bar when they start above it or sit below the fold.
+function revealResults(){
+  const top = $('list').getBoundingClientRect().top;
+  const edge = $('bar').offsetHeight + 16;
+  const height = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+  if (top < edge - 1 || top > height - 200) window.scrollBy(0, top - edge);
+}
+
+function render(){
+  renderText();
+  renderChips();
+  renderList();
+  applyFilter();
+}
+
+async function copyText(text){
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+  // Fallback for contexts where the Clipboard API is unavailable.
+  const area = document.createElement('textarea');
+  area.value = text;
+  area.style.position = 'fixed';
+  area.style.opacity = '0';
+  document.body.appendChild(area);
+  area.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) {}
+  area.remove();
+  $('copybtn').focus();
+  return ok;
+}
+
+$('lang').addEventListener('change', ev => { lang = ev.target.value; saveLang(); render(); });
+$('q').addEventListener('input', () => { applyFilter(); if ($('q').value.trim()) revealResults(); });
+$('chips').addEventListener('click', ev => {
+  const chip = ev.target.closest('.chip');
+  if (!chip) return;
+  section = chip.dataset.key;
+  applyFilter();
+  revealResults();
 });
-document.addEventListener('keydown', (e) => {
-  if (e.key === '/' && document.activeElement.id !== 'q'){ const q = document.getElementById('q'); if (q){ e.preventDefault(); q.focus(); } }
+
+let copyTimer = 0;
+$('copybtn').addEventListener('click', async () => {
+  const ok = await copyText($('install').textContent);
+  $('copybtn').textContent = ok ? labels().copied : labels().failed;
+  clearTimeout(copyTimer);
+  copyTimer = setTimeout(() => { $('copybtn').textContent = labels().copy; }, 1600);
 });
+
+document.addEventListener('keydown', ev => {
+  if (ev.key !== '/' || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+  if (/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName)) return;
+  ev.preventDefault();
+  $('q').focus();
+});
+
 render();
 </script>
 </body>
@@ -309,6 +521,12 @@ def main():
     banner = os.path.join(ROOT, "assets", "banner.svg")
     if os.path.exists(banner):
         shutil.copyfile(banner, os.path.join(DOCS, "assets", "banner.svg"))
+    font_src = os.path.join(ROOT, "assets", "fonts")
+    font_dst = os.path.join(DOCS, "assets", "fonts")
+    os.makedirs(font_dst, exist_ok=True)
+    for name in sorted(os.listdir(font_src)):
+        if name.endswith((".woff2", ".txt")):
+            shutil.copyfile(os.path.join(font_src, name), os.path.join(font_dst, name))
 
     official = len([e for e in entries if e["section"] == "Official"])
     options = "".join(f'<option value="{l["code"]}">{l["native"]}</option>' for l in langs)
