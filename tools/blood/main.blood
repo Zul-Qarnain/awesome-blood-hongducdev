@@ -43,15 +43,15 @@ struct Repository {
 }
 
 @derive(std.Json)
-struct RepoRow {
-    full: str,
-    stars: u64,
-    license: str,
+pub struct RepoRow {
+    pub full: str,
+    pub stars: u64,
+    pub license: str,
 }
 
 @derive(std.Json)
-struct ReposFile {
-    repos: Vec<RepoRow>,
+pub struct ReposFile {
+    pub repos: Vec<RepoRow>,
 }
 
 const CATALOG_PATH: str = "data/entries.json"
@@ -75,7 +75,7 @@ pub fn read_catalog(path: str) -> Catalog needs { std.sys.Fs } fails { std.sys.I
 }
 
 // "https://github.com/owner/repo" -> "owner/repo"
-priv fn repo_of(url: str) -> Option<str> {
+pub fn repo_of(url: str) -> Option<str> {
     let prefix = "https://github.com/"
     if !url.starts_with(prefix) { return Option.None }
     let rest = url.replace(prefix, "")

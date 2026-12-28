@@ -431,6 +431,14 @@ function host(url){
   } catch (e) { return url; }
 }
 
+// "★ 16.9k · MIT" for GitHub repositories we watch; nothing otherwise.
+function fmtStars(n){
+  return n >= 1000 ? (Math.floor(n / 100) / 10) + 'k' : String(n);
+}
+function meta(e){
+  return e.stars ? ' · \u2605 ' + fmtStars(e.stars) + ' · ' + e.license : '';
+}
+
 function renderText(){
   const chrome = BY_CODE[lang].chrome, site = BY_CODE[lang].site, ui = labels();
   const browse = site.browse.replace('{n}', TOTAL);
@@ -484,7 +492,7 @@ function renderList(){
     '<h3 class="label"><span id="sec-' + s.key + '">' + escapeHtml(sectionName(s)) + '</span> <span class="n"></span></h3>' +
     '<ul role="list">' + entries.map(e =>
       '<li><a class="item" href="' + escapeHtml(e.url) + '" target="_blank" rel="noopener">' +
-      '<span><span class="name">' + escapeHtml(e.name) + '</span> <span class="host">' + escapeHtml(host(e.url)) + '</span></span> ' +
+      '<span><span class="name">' + escapeHtml(e.name) + '</span> <span class="host">' + escapeHtml(host(e.url) + meta(e)) + '</span></span> ' +
       '<span class="desc">' + inlineCode(describe(e)) + '</span>' +
       '<span class="arrow" aria-hidden="true">↗&#xFE0E;</span></a></li>'
     ).join('') + '</ul></section>'
@@ -617,6 +625,15 @@ render();
 """
 
 
+def github_repo(url):
+    """https://github.com/owner/repo... -> owner/repo (only for github links)."""
+    prefix = "https://github.com/"
+    if not url.startswith(prefix):
+        return ""
+    parts = url[len(prefix):].split("/")
+    return "/".join(parts[:2]) if len(parts) >= 2 else ""
+
+
 def load_langs(entries):
     langs = []
     for code in LANG_ORDER:
@@ -637,6 +654,12 @@ def main():
     for s in data["sections"]:
         names = {l["code"]: l["chrome"]["sections"].get(s["key"], s["en"]) for l in langs}
         sections.append({"key": s["key"], "count": s["count"], "names": names})
+    repos = {}
+    repos_path = os.path.join(ROOT, "data", "repos.json")
+    if os.path.exists(repos_path):
+        for row in json.load(open(repos_path, encoding="utf-8")).get("repos", []):
+            repos[row["full"]] = row
+
     entries = []
     for e in data["entries"]:
         d = {"en": e["en"], "vi": e["vi"]}
@@ -644,7 +667,9 @@ def main():
             if l["code"] in ("en", "vi"):
                 continue
             d[l["code"]] = l["desc"].get(e["url"]) or e["en"]
-        entries.append({"name": e["name"], "url": e["url"], "section": e["section"], "d": d})
+        repo = repos.get(github_repo(e["url"]))
+        entries.append({"name": e["name"], "url": e["url"], "section": e["section"], "d": d,
+                        "stars": repo["stars"] if repo else 0, "license": repo["license"] if repo else ""})
 
     payload = {
         "sections": sections,

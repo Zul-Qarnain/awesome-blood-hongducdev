@@ -425,7 +425,7 @@ def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool, ready: dic
             lines.append("**Needs changes:**")
             lines += [f"- {x}" for x in problems]
         elif url:
-            lines.append("**Result:** ✅ Ready — a maintainer still has to add it to the README.")
+            lines.append("**Result:** ✅ Ready — a maintainer still has to add it to the README. Closing this issue; the bot will comment \"Done\" once the entry lands.")
         else:
             lines.append("**Result:** ℹ️ This issue does not follow the suggestion form, the bot cannot check it.")
         lines.append("")
@@ -451,11 +451,48 @@ def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool, ready: dic
             res = api(f"/repos/{repo}/issues/{number}/comments", method="POST", payload={"body": body})
             if "__error__" in res:
                 return {"number": number, "verdict": verdict, "commented": False, "note": res["__error__"][:120]}
+        if verdict in ("ok", "changes"):
+            # The bot has said everything it can: close the issue, the maintainer reopens if needed.
+            api(f"/repos/{repo}/issues/{number}", method="PATCH",
+                payload={"state": "closed",
+                         "state_reason": "completed" if verdict == "ok" else "not_planned"})
         if verdict == "added":
             api(f"/repos/{repo}/issues/{number}", method="PATCH",
                 payload={"state": "closed", "state_reason": "completed"})
             ready.pop(str(number), None)
     return {"number": number, "verdict": verdict, "commented": not dry_run and not already, "problems": problems}
+
+
+def sweep_added(dry_run: bool, readmes: dict[str, str]) -> list[dict]:
+    """Closed issues we approved: tick them off once the entry is in the README."""
+    res = api(f"/repos/{REPO_SLUG}/issues?state=closed&labels=bot%3A%20ready&per_page=50&sort=updated&direction=desc")
+    if not isinstance(res, list):
+        return []
+    urls = known_urls(readmes)
+    out: list[dict] = []
+    for issue in res:
+        if issue.get("pull_request"):
+            continue
+        labels = [l["name"] for l in issue.get("labels", []) if isinstance(l, dict)]
+        if "bot: added" in labels:
+            continue
+        fields = parse_form(issue.get("body") or "")
+        url = (fields.get("repo") or "").split()[0] if fields.get("repo") else ""
+        if not url or norm(url) not in urls:
+            continue
+        name = (fields.get("name") or "").strip().strip("`")
+        if dry_run:
+            out.append({"number": issue["number"], "verdict": "added", "commented": False})
+            continue
+        existing = comment_bodies(issue["number"])
+        if not any(DONE_MARKER in b for b in existing):
+            body = "\n".join([DONE_MARKER, "### 🤖 bot review", "",
+                               f"✅ **Done** — `{name or url}` is in the list now. Closing this suggestion."])
+            api(f"/repos/{REPO_SLUG}/issues/{issue['number']}/comments", method="POST", payload={"body": body})
+        ensure_label("bot: added", "0e8a16", "Added to the list, closed by the bot")
+        add_label(issue, issue["number"], "bot: added")
+        out.append({"number": issue["number"], "verdict": "added", "commented": True})
+    return out
 
 
 def review_issues(dry_run: bool) -> list[dict]:
@@ -483,6 +520,7 @@ def review_issues(dry_run: bool) -> list[dict]:
         out.append(r)
         if not dry_run:
             seen[num] = stamp
+    out.extend(sweep_added(dry_run, readmes))
     if not dry_run:
         state["issue_state"] = seen
         state["issue_ready"] = ready

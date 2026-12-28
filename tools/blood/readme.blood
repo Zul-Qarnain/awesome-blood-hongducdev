@@ -277,7 +277,41 @@ priv fn desc_for(code: str, e: Entry, i18n: I18n) -> str {
     e.en.clone()
 }
 
-priv fn sections(ch: Chrome, cat: Catalog, code: str, i18n: I18n) -> str {
+priv fn read_repos(root: str) -> ReposFile needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let text = std.sys.Fs.read_text("${root}data/repos.json")?
+    std.json.decode<ReposFile>(text)?
+}
+
+// 16954 -> "16.9k", 946 -> "946"
+pub fn stars_text(n: u64) -> str {
+    if n >= 1000 {
+        let whole = n / 1000
+        let tenth = (n % 1000) / 100
+        "${whole}.${tenth}k"
+    } else {
+        "$n"
+    }
+}
+
+// repository full name -> "★ 16.9k · MIT"
+pub fn meta_map(file: ReposFile) -> Map<str, str> {
+    let map = Map.new<str, str>()
+    for row in file.repos {
+        map.insert(row.full.clone(), "★ ${stars_text(row.stars)} · ${row.license}")
+    }
+    map
+}
+
+priv fn entry_meta(url: str, meta: Map<str, str>) -> str {
+    if repo_of(url) is .Some(full) {
+        if meta.lookup(full) is .Some(text) {
+            return " · ${text}"
+        }
+    }
+    ""
+}
+
+priv fn sections(ch: Chrome, cat: Catalog, code: str, i18n: I18n, meta: Map<str, str>) -> str {
     let lines = Vec.new<str>()
     for s in cat.sections {
         let h = if ch.sections.lookup(s.key) is .Some(l) { l.clone() } else { s.en.clone() }
@@ -285,7 +319,7 @@ priv fn sections(ch: Chrome, cat: Catalog, code: str, i18n: I18n) -> str {
         lines.push("")
         for e in cat.entries {
             if e.section == s.key {
-                lines.push("- [${e.name}](${e.url}) - ${desc_for(code, e, i18n)}")
+                lines.push("- [${e.name}](${e.url}) - ${desc_for(code, e, i18n)}${entry_meta(e.url, meta)}")
             }
         }
         lines.push("")
@@ -333,6 +367,7 @@ pub fn write_readmes(dry_run: bool) -> u64 needs { std.sys.Fs } fails { std.sys.
     let root = cat_path.replace("data/entries.json", "")
     let cat = read_catalog(cat_path)?
     let total = cat.entries.len()
+    let meta = meta_map(read_repos(root)?)
     let written = 0
     for l in lang_list() {
         let i18n = read_i18n(root, l.code)?
@@ -340,7 +375,7 @@ pub fn write_readmes(dry_run: bool) -> u64 needs { std.sys.Fs } fails { std.sys.
         parts.push(hero(i18n.chrome, l.code, total))
         parts.push(toc(i18n.chrome, cat))
         parts.push(intro(i18n.chrome, l.code))
-        parts.push(sections(i18n.chrome, cat, l.code, i18n))
+        parts.push(sections(i18n.chrome, cat, l.code, i18n, meta))
         parts.push(tail(i18n.chrome))
         let text = std.text.join(parts, "\n")
         if !dry_run {
@@ -361,7 +396,7 @@ test "the english readme has the banner, the contents and the footnotes" {
         parts.push(hero(i18n.chrome, "en", cat.entries.len()))
         parts.push(toc(i18n.chrome, cat))
         parts.push(intro(i18n.chrome, "en"))
-        parts.push(sections(i18n.chrome, cat, "en", i18n))
+        parts.push(sections(i18n.chrome, cat, "en", i18n, meta_map(read_repos(root)?)))
         parts.push(tail(i18n.chrome))
         let text = std.text.join(parts, "\n")
         assert text.contains("# Awesome Blood [![Awesome]")
