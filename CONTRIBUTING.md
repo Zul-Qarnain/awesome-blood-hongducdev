@@ -66,7 +66,22 @@ python3 scripts/blood_bot.py all --dry-run                    # show what would 
 
 - `find-new` reads the blood-watch tracker plus repos tagged `topic:blood-lang`, ignores anything already linked in any README, and reports the rest (also to Telegram when `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` are set).
 - `review-pr` parses the entry lines added by each PR, flags duplicates, repos without `.blood` files and formatting problems, and leaves exactly one review comment per head commit.
-- State (already-reported projects, reviewed PR heads) lives in `data/bot-state.json`, which is git-ignored.
+- `review-issues` reads each open issue written with the "Suggest a project" form, checks the same rules, comments once, and adds the label `bot: ready` or `bot: needs changes`.
+- State (already-reported projects, reviewed PR heads, reviewed issues) lives in `data/bot-state.json`, which is git-ignored.
+
+## Editing the list itself
+
+The README files and the site are generated, so do not hand-edit all six of them:
+
+```sh
+python3 tools/gen_readme.py      # entries_data.py + tools/i18n/*.json -> README*.md + data/i18n/*.json
+python3 tools/export_entries.py  # entries_data.py -> data/entries.json (used by the site)
+python3 scripts/update_pulse.py  # blood-watch stats + fresh-this-week tables
+python3 scripts/build_site.py    # data/** -> docs/index.html (GitHub Pages)
+```
+
+`tools/entries_data.py` is the source of truth for entries (English + Vietnamese), `tools/i18n/<code>.json`
+holds the chrome and descriptions of the other languages.
 
 ### Running it from Hermes instead of GitHub Actions
 

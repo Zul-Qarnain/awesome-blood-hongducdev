@@ -62,6 +62,17 @@ def main() -> int:
         if rv.get("verdict") not in ("skipped",):
             report.append(f"🔎 PR #{rv['number']}: {rv.get('verdict')} (commented={rv.get('commented')}) " + "; ".join(rv.get("problems", [])[:3]))
 
+    # 2b) issue suggestions
+    r = run([PY, "scripts/blood_bot.py", "review-issues", "--json", "--no-notify"])
+    try:
+        data = json.loads(r.stdout[r.stdout.index("{"):])
+    except Exception:
+        data = {}
+        report.append("⚠️ review-issues: " + (r.stdout or r.stderr).strip()[:400])
+    for rv in data.get("issue_reviews", []):
+        if rv.get("verdict") not in ("skipped",):
+            report.append(f"🧾 issue #{rv['number']}: {rv.get('verdict')} (commented={rv.get('commented')}) " + "; ".join(rv.get("problems", [])[:3]))
+
     # 3) new projects
     r = run([PY, "scripts/blood_bot.py", "find-new", "--json", "--no-notify"])
     try:
