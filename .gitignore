@@ -5,3 +5,4 @@ data/bot-state.json
 # python caches
 __pycache__/
 *.pyc
+.bin/
