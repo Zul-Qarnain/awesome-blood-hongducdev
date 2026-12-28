@@ -1,3 +1,7 @@
 # bot runtime state
 data/bot-state.json
 .env
+
+# python caches
+__pycache__/
+*.pyc
