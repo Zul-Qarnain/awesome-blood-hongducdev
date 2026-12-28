@@ -344,7 +344,21 @@ def ensure_label(name: str, colour: str, description: str) -> None:
     api(f"/repos/{REPO_SLUG}/labels", method="POST", payload={"name": name, "color": colour, "description": description})
 
 
-def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool) -> dict:
+DONE_MARKER = "<!-- awesome-blood-bot:done -->"
+
+
+def comment_bodies(number: int) -> list[str]:
+    res = api(f"/repos/{REPO_SLUG}/issues/{number}/comments?per_page=100")
+    return [c.get("body") or "" for c in res] if isinstance(res, list) else []
+
+
+def add_label(issue: dict, number: int, label: str) -> None:
+    current = [l["name"] for l in issue.get("labels", []) if isinstance(l, dict)]
+    if label not in current:
+        api(f"/repos/{REPO_SLUG}/issues/{number}/labels", method="POST", payload={"labels": [label]})
+
+
+def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool, ready: dict) -> dict:
     number = issue["number"]
     repo = REPO_SLUG
     fields = parse_form(issue.get("body") or "")
@@ -352,81 +366,95 @@ def review_issue(issue: dict, readmes: dict[str, str], dry_run: bool) -> dict:
     name = (fields.get("name") or "").strip().strip("`")
     desc = (fields.get("desc") or "").strip()
     urls = known_urls(readmes)
+    already_listed = bool(url) and norm(url) in urls
 
     problems: list[str] = []
     notes: list[str] = []
 
     if not url:
-        notes.append("Không tìm thấy URL trong issue — issue không theo form hoặc form thiếu link.")
+        notes.append("No URL found in the issue body — it was not written with the suggestion form.")
     else:
-        if norm(url) in urls:
-            problems.append(f"❌ `{url}` **đã có trong list** (README đã có link này).")
+        if already_listed and not ready.get(str(number)):
+            problems.append(f"❌ `{url}` is **already in the list** (the README already links to it).")
         if url.startswith("https://github.com/"):
-            stripped = url.rstrip("/").split("/")
-            if len(stripped) >= 5:
-                full = "/".join(stripped[-2:])
-                if full.lower() in {k.lower() for k in known_urls(readmes)} or f"github.com/{full}".lower() in urls:
-                    pass
+            parts = url.rstrip("/").split("/")
+            if len(parts) >= 5:
+                full = "/".join(parts[-2:])
                 ok, note = has_blood_code(full)
                 notes.append(f"`{full}`: {'✅' if ok else '⚠️'} {note}")
                 if not ok:
-                    problems.append(f"⚠️ `{full}` không có file `.blood` nào — tiêu chí của list là phải có code Blood thật.")
+                    problems.append(f"⚠️ `{full}` has no `.blood` files — the list only takes projects with real Blood code.")
         if not url.startswith("http"):
-            problems.append("⚠️ URL không hợp lệ.")
+            problems.append("⚠️ The URL does not look valid.")
     if not name:
-        problems.append("⚠️ Thiếu tên ngắn để hiển thị (`Short name`).")
+        problems.append("⚠️ Missing the short display name (`Short name`).")
     if not desc:
-        problems.append("⚠️ Thiếu mô tả một dòng.")
+        problems.append("⚠️ Missing the one-line description.")
     else:
         if not desc.endswith("."):
-            problems.append("⚠️ Mô tả chưa kết thúc bằng dấu chấm.")
+            problems.append("⚠️ The description does not end with a period.")
         if len(desc) > 160:
-            problems.append(f"⚠️ Mô tả dài {len(desc)} ký tự, nên dưới 160.")
+            problems.append(f"⚠️ The description is {len(desc)} characters long, keep it under 160.")
     if not fields.get("section"):
-        notes.append("Không rõ nhóm nào — maintainer sẽ tự xếp.")
+        notes.append("No section given — the maintainer will pick one.")
 
-    verdict = "changes" if problems else ("ok" if url else "needs-form")
-    lines = [MARKER, "### 🤖 bot review", ""]
-    if url:
-        lines.append(f"- Repo đề xuất: {url}")
-    if name:
-        lines.append(f"- Tên: `{name}`")
-    if fields.get("section"):
-        lines.append(f"- Nhóm: {fields['section']}")
-    if desc:
-        lines.append(f"- Mô tả: {desc[:200]}")
-    lines.append("")
-    if notes:
-        lines.append("**Kiểm tra:**")
-        lines += [f"- {n}" for n in notes]
-        lines.append("")
-    if problems:
-        lines.append("**Cần sửa:**")
-        lines += [f"- {x}" for x in problems]
-    elif url:
-        lines.append("**Kết quả:** ✅ ổn, chờ maintainer thêm vào README.")
+    if already_listed and ready.get(str(number)):
+        verdict = "added"
     else:
-        lines.append("**Kết quả:** ℹ️ issue này không theo form đề xuất project, bot không kiểm được.")
-    lines.append("")
-    lines.append("_Automated check: mechanical rules only, the maintainer still decides._")
+        verdict = "changes" if problems else ("ok" if url else "needs-form")
+
+    if verdict == "added":
+        lines = [DONE_MARKER, "### 🤖 bot review", "",
+                 f"✅ **Done** — `{name or url}` is in the list now. Closing this suggestion."]
+    else:
+        lines = [MARKER, "### 🤖 bot review", ""]
+        if url:
+            lines.append(f"- Suggested repo: {url}")
+        if name:
+            lines.append(f"- Name: `{name}`")
+        if fields.get("section"):
+            lines.append(f"- Section: {fields['section']}")
+        if desc:
+            lines.append(f"- Description: {desc[:200]}")
+        lines.append("")
+        if notes:
+            lines.append("**Checks:**")
+            lines += [f"- {n}" for n in notes]
+            lines.append("")
+        if problems:
+            lines.append("**Needs changes:**")
+            lines += [f"- {x}" for x in problems]
+        elif url:
+            lines.append("**Result:** ✅ Ready — a maintainer still has to add it to the README.")
+        else:
+            lines.append("**Result:** ℹ️ This issue does not follow the suggestion form, the bot cannot check it.")
+        lines.append("")
+        lines.append("_Automated check: mechanical rules only, the maintainer still decides._")
     body = "\n".join(lines)
 
-    existing = api(f"/repos/{repo}/issues/{number}/comments?per_page=100")
-    already = isinstance(existing, list) and any(MARKER in (c.get("body") or "") for c in existing)
+    existing = comment_bodies(number)
+    marker = DONE_MARKER if verdict == "added" else MARKER
+    already = any(marker in b for b in existing)
 
     if not dry_run:
-        labels = ["bot: ready"] if verdict == "ok" else (["bot: needs changes"] if verdict == "changes" else [])
-        if labels:
+        if verdict == "ok":
             ensure_label("bot: ready", "1f883d", "Bot found no problem, maintainer can add it")
+            add_label(issue, number, "bot: ready")
+            ready[str(number)] = True
+        elif verdict == "changes":
             ensure_label("bot: needs changes", "d93f0b", "Bot found problems to fix first")
-            current = [l["name"] for l in issue.get("labels", []) if isinstance(l, dict)]
-            for lb in labels:
-                if lb not in current:
-                    api(f"/repos/{repo}/issues/{number}/labels", method="POST", payload={"labels": [lb]})
+            add_label(issue, number, "bot: needs changes")
+        elif verdict == "added":
+            ensure_label("bot: added", "0e8a16", "Added to the list, closed by the bot")
+            add_label(issue, number, "bot: added")
         if not already:
             res = api(f"/repos/{repo}/issues/{number}/comments", method="POST", payload={"body": body})
             if "__error__" in res:
                 return {"number": number, "verdict": verdict, "commented": False, "note": res["__error__"][:120]}
+        if verdict == "added":
+            api(f"/repos/{repo}/issues/{number}", method="PATCH",
+                payload={"state": "closed", "state_reason": "completed"})
+            ready.pop(str(number), None)
     return {"number": number, "verdict": verdict, "commented": not dry_run and not already, "problems": problems}
 
 
@@ -438,6 +466,7 @@ def review_issues(dry_run: bool) -> list[dict]:
     readmes = load_readmes()
     state = load_state()
     seen = state.get("issue_state", {})
+    ready = state.get("issue_ready", {})
     out = []
     for issue in issues:
         if issue.get("pull_request"):
@@ -448,14 +477,15 @@ def review_issues(dry_run: bool) -> list[dict]:
         num = str(issue["number"])
         stamp = issue.get("updated_at", "")
         if seen.get(num) == stamp:
-            out.append({"number": issue["number"], "verdict": "skipped", "commented": False, "note": "issue chưa thay đổi"})
+            out.append({"number": issue["number"], "verdict": "skipped", "commented": False, "note": "issue unchanged"})
             continue
-        r = review_issue(issue, readmes, dry_run)
+        r = review_issue(issue, readmes, dry_run, ready)
         out.append(r)
         if not dry_run:
             seen[num] = stamp
     if not dry_run:
         state["issue_state"] = seen
+        state["issue_ready"] = ready
         state["last_review_issues"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
         save_state(state)
     return out
