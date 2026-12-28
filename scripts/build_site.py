@@ -94,8 +94,16 @@ button,input,select{font:inherit;color:inherit;border-radius:0}
 .brand{margin-right:auto}
 .top nav{order:3;width:100%;display:flex;flex-wrap:wrap;column-gap:1.25rem;text-transform:lowercase}
 .top nav a{display:inline-flex;align-items:center;min-height:2.5rem;color:inherit}
-.top nav a:hover,#lang:hover{color:var(--fg)}
-#lang{height:2.5rem;padding:0;border:0;background:var(--bg);cursor:pointer}
+.top nav a:hover,.lang-btn:hover,.lang-btn[aria-expanded="true"]{color:var(--fg)}
+/* Language picker: a button and a listbox, so the popup keeps our colours instead of the OS ones. */
+.lang{position:relative}
+.lang-btn{display:inline-flex;align-items:center;gap:.5rem;min-height:2.5rem;padding:0;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.lang-btn svg{flex:none;width:.6875rem;height:.6875rem;transition:transform var(--med) var(--ease)}
+.lang-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.lang-menu{position:absolute;right:0;top:100%;z-index:6;min-width:11.5rem;margin:0;padding:.25rem 0;border:1px solid var(--line);border-radius:2px;background:var(--panel)}
+.lang-menu li{display:flex;align-items:center;min-height:2.25rem;padding:0 .875rem;color:var(--text);font-size:.8125rem;white-space:nowrap;cursor:pointer}
+.lang-menu li:hover,.lang-menu li:focus{outline:0;background:var(--panel-2);color:var(--fg)}
+.lang-menu li[aria-selected="true"]{color:var(--accent);box-shadow:inset 2px 0 0 var(--accent)}
 
 /* Hero */
 .hero{padding:3rem 0 7.5rem}
@@ -239,7 +247,10 @@ pre{overflow-x:auto;padding:1.25rem 1.25rem 3rem;font-size:.8125rem;line-height:
       <a href="https://blood-lang.org" target="_blank" rel="noopener">blood-lang.org</a>
       <a href="https://github.com/hongducdev/awesome-blood" target="_blank" rel="noopener">GitHub</a>
     </nav>
-    <select id="lang" aria-label="Language">__LANG_OPTIONS__</select>
+    <div class="lang">
+      <button class="lang-btn" id="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-menu" aria-label="Language"><span id="lang-name">English</span><svg viewBox="0 0 12 8" width="11" height="7" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <ul class="lang-menu" id="lang-menu" role="listbox" aria-label="Language" hidden></ul>
+    </div>
   </div>
 
   <div class="hero">
@@ -358,6 +369,35 @@ let groups = [];   // [{ key, el, countEl, rows: [{ el, text }] }], rebuilt when
 
 function labels(){ return LABELS[lang] || LABELS.en; }
 
+// Language picker: our own listbox instead of the native select popup.
+const langBtn = $('lang-btn'), langMenu = $('lang-menu');
+langMenu.innerHTML = DATA.langs.map(l =>
+  '<li role="option" tabindex="-1" aria-selected="false" data-code="' + l.code + '">' + escapeHtml(l.native) + '</li>').join('');
+
+function syncLang(){
+  const cur = BY_CODE[lang];
+  $('lang-name').textContent = cur.native;
+  langBtn.setAttribute('aria-label', cur.site.langs);
+  langMenu.setAttribute('aria-label', cur.site.langs);
+  langMenu.querySelectorAll('li').forEach(li => li.setAttribute('aria-selected', li.dataset.code === lang ? 'true' : 'false'));
+}
+function langOpen(open){
+  langMenu.hidden = !open;
+  langBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (open) (langMenu.querySelector('[aria-selected="true"]') || langMenu.firstElementChild).focus();
+}
+function setLang(code){
+  if (BY_CODE[code] && code !== lang){
+    lang = code;
+    saveLang();
+    render();
+    swapFade(document.querySelector('.hero'));
+    swapFade($('list'));
+  }
+  langOpen(false);
+  langBtn.focus();
+}
+
 function escapeHtml(s){
   return s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 }
@@ -408,8 +448,7 @@ function renderText(){
 
   document.documentElement.lang = lang;
   document.title = site.title.replace('{n}', TOTAL);
-  $('lang').value = lang;
-  $('lang').setAttribute('aria-label', site.langs);
+  syncLang();
   $('chips').setAttribute('aria-label', site.cats);
   $('nav-top').setAttribute('aria-label', chrome.contents_title);
   $('q').placeholder = site.search;
@@ -522,7 +561,28 @@ async function copyText(text, button){
   return ok;
 }
 
-$('lang').addEventListener('change', ev => { lang = ev.target.value; saveLang(); render(); swapFade(document.querySelector('.hero')); swapFade($('list')); });
+langBtn.addEventListener('click', () => langOpen(langMenu.hidden));
+langBtn.addEventListener('keydown', ev => {
+  if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp'){ ev.preventDefault(); langOpen(true); }
+});
+langMenu.addEventListener('click', ev => {
+  const li = ev.target.closest('li');
+  if (li) setLang(li.dataset.code);
+});
+langMenu.addEventListener('keydown', ev => {
+  const items = [...langMenu.children];
+  const i = items.indexOf(document.activeElement);
+  if (ev.key === 'ArrowDown'){ ev.preventDefault(); items[(i + 1) % items.length].focus(); }
+  else if (ev.key === 'ArrowUp'){ ev.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+  else if (ev.key === 'Home'){ ev.preventDefault(); items[0].focus(); }
+  else if (ev.key === 'End'){ ev.preventDefault(); items[items.length - 1].focus(); }
+  else if (ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); if (document.activeElement.dataset.code) setLang(document.activeElement.dataset.code); }
+  else if (ev.key === 'Escape'){ ev.preventDefault(); langOpen(false); langBtn.focus(); }
+  else if (ev.key === 'Tab'){ langOpen(false); }
+});
+document.addEventListener('click', ev => {
+  if (!langMenu.hidden && !ev.target.closest('.lang')) langOpen(false);
+});
 $('q').addEventListener('input', () => { applyFilter(); if ($('q').value.trim()) revealResults(); });
 $('chips').addEventListener('click', ev => {
   const chip = ev.target.closest('.chip');
@@ -604,14 +664,12 @@ def main():
             shutil.copyfile(os.path.join(font_src, name), os.path.join(font_dst, name))
 
     official = len([e for e in entries if e["section"] == "Official"])
-    options = "".join(f'<option value="{l["code"]}">{l["native"]}</option>' for l in langs)
     html = (HTML
             .replace("__COUNT__", str(len(entries)))
             .replace("__SECTIONS__", str(len(sections)))
             .replace("__OFFICIAL__", str(official))
             .replace("__LANGS__", str(len(langs)))
             .replace("__BROWSE__", f"Browse {len(entries)} projects")
-            .replace("__LANG_OPTIONS__", options)
             .replace("__INSTALL__", INSTALL)
             .replace("__INSTALL_LINE__", INSTALL_LINE)
             .replace("__DATA__", json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")))
