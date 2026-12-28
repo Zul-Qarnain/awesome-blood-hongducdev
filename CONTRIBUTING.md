@@ -81,3 +81,15 @@ hermes cron create "0 3 * * *" --name blood-daily --timezone Asia/Ho_Chi_Minh \
 `scripts/cron_daily.py` pulls the repo, runs `scripts/update_pulse.py` (commit + push when something
 changed), runs `scripts/blood_bot.py review-pr`, `blood_bot.py find-new`, and once a week
 `blood_bot.py check-links`. Needs `GITHUB_TOKEN` in the environment and a git remote that can push.
+
+A second job scans X for projects that have not reached blood-watch yet. It is an agent job
+(`web_search` + `grep README.md`) and stays quiet unless it finds something:
+
+```sh
+hermes cron create "20 */6 * * *" --name awesome-blood-x --timezone Asia/Ho_Chi_Minh \
+  --workdir /root/awesome-blood --deliver telegram --reasoning-effort low \
+  "$(cat scripts/x-scan-prompt.md | sed -n '/^```text$/,/^```$/p' | sed '1d;$d')"
+```
+
+The prompt lives in [`scripts/x-scan-prompt.md`](scripts/x-scan-prompt.md). It answers `[SILENT]` when
+there is nothing new, which makes Hermes skip the delivery.
