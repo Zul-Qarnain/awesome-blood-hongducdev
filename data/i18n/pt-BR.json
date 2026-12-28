@@ -256,6 +256,21 @@
   "https://github.com/yvescomputer/v8-blood": "V8 reescrito em Blood: um engine JavaScript com interpretador, compilador otimizador e regexps nativas.",
   "https://github.com/decocereus/blood-code": "Um frontend próprio para o T3 Code, escrito em Blood e compilado para WebAssembly.",
   "https://github.com/MarrowMC/marrow": "Um loader de mods de Minecraft independente escrito em Blood: inicialização rápida, live reload e testes headless embutidos.",
-  "https://github.com/consolelabs/bloodbank": "Um diretório de pacotes Blood: cada um é instalado e tem os tipos verificados antes de entrar na lista."
+  "https://github.com/consolelabs/bloodbank": "Um diretório de pacotes Blood: cada um é instalado e tem os tipos verificados antes de entrar na lista.",
+  "https://github.com/shivamnarkar47/hemopod": "Veja seus contêineres Docker e inicie ou pare o engine sem a janela do Docker Desktop: app nativo de Windows em Blood.",
+  "https://github.com/leyscore/bloodtype": "Segure uma tecla, fale e o texto aparece: ditado no dispositivo para Mac, Windows e Linux.",
+  "https://github.com/Dafenxz0/blooddesk": "AnyDesk/RustDesk repensado em Blood: binário de 1,2 MB, 5,4 MiB de RAM, codec dirty-tile, relay próprio e viewer de 60 FPS no navegador.",
+  "https://github.com/mortezaom/bloodfetch": "Ferramenta mínima de informações do sistema para Windows, Linux e macOS.",
+  "https://github.com/arxhr007/blood-bank": "Os utilitários de sempre (ls, head, awk…) reescritos em Blood para Linux e Windows.",
+  "https://github.com/Siyfion/coagula": "Um workbench de API em um único binário: CLI estilo curl, GUI de desktop, TUI, testes de carga/corrida/diff e um servidor MCP.",
+  "https://github.com/ananjaemin/bloodpack": "Bundler de React Native independente em Blood puro: binário de 2,4 MB; o autor relata 31-114x mais rápido que o Metro.",
+  "https://github.com/dazacode/bloodcn": "shadcn/ui para Blood: 61 componentes de UI nativos e acessíveis, 8 temas claro/escuro, frames sem alocação.",
+  "https://github.com/rishabhx29/serumui": "Biblioteca e registro de componentes UI para copiar e colar no Blood.",
+  "https://github.com/isbkch/bloodtv": "Player IPTV gratuito com menos de 5 MB para Mac Apple Silicon e Android TV: M3U, Xtream Codes e guia de TV.",
+  "https://github.com/nichochar/koma": "Editor de fotos para Mac pensado para agentes: recorte uma sessão inteira com seu agente, compare rascunhos e guarde os originais.",
+  "https://github.com/getbloodfrost/bloodfrost": "Gateway LLM compatível com OpenAI em um único binário: streaming SSE, failover, chaves virtuais, orçamentos e console de administração.",
+  "https://github.com/jayleaton/qwen4-blood-spark": "Engine de inferência CUDA nativo para Qwen4-35B-A3B EXL3 no NVIDIA DGX Spark, escrito em Blood.",
+  "https://github.com/luizsdev/BloodKit": "Cinquenta projetos open source para devs de Blood: 46 pacotes nativos para Node.js, Python e C, três bibliotecas Swift e um simulador de gestos.",
+  "https://madewithblood.com": "Índice navegável de projetos Blood agrupados por tipo (cli, terminal, graphics, web, audio), atualizado conforme saem builds."
  }
 }

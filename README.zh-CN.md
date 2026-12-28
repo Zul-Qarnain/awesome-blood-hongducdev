@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-168-dc1f3a?style=flat-square)](#目录)
+[![Projects](https://img.shields.io/badge/projects-183-dc1f3a?style=flat-square)](#目录)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,18 +29,18 @@
 - [官方（Anomaly）](#官方anomaly) (20)
 - [学习](#学习) (6)
 - [编辑器与 IDE](#编辑器与-ide) (3)
-- [开发者工具](#开发者工具) (18)
-- [库](#库) (39)
+- [开发者工具](#开发者工具) (22)
+- [库](#库) (41)
 - [数据库与存储](#数据库与存储) (3)
 - [网络与基础设施](#网络与基础设施) (3)
-- [桌面应用](#桌面应用) (15)
+- [桌面应用](#桌面应用) (18)
 - [移动应用](#移动应用) (4)
 - [Web 应用与浏览器](#web-应用与浏览器) (4)
-- [游戏、图形与媒体](#游戏图形与媒体) (16)
-- [AI 与 agent](#ai-与-agent) (16)
+- [游戏、图形与媒体](#游戏图形与媒体) (18)
+- [AI 与 agent](#ai-与-agent) (18)
 - [基准测试与性能](#基准测试与性能) (3)
-- [打包与分发](#打包与分发) (5)
-- [社区与追踪器](#社区与追踪器) (7)
+- [打包与分发](#打包与分发) (6)
+- [社区与追踪器](#社区与追踪器) (8)
 - [其他 awesome 清单](#其他-awesome-清单) (6)
 - [本周新增](#本周新增)
 - [生态脉搏](#生态脉搏)
@@ -133,6 +133,10 @@ blood run
 
 ## 开发者工具
 
+- [bloodfetch](https://github.com/mortezaom/bloodfetch) - 面向 Windows、Linux、macOS 的极简系统信息工具。
+- [blood-bank](https://github.com/arxhr007/blood-bank) - 把 ls、head、awk 等常用命令行工具用 Blood 重写，支持 Linux 和 Windows。
+- [coagula](https://github.com/Siyfion/coagula) - 一个二进制里的 API 工作台：curl 风格 CLI、桌面 GUI、TUI、负载/竞态/diff 测试，以及一个 MCP server。
+- [bloodpack](https://github.com/ananjaemin/bloodpack) - 纯 Blood 写的独立 React Native bundler：2.4 MB 二进制，作者称比 Metro 快 31-114 倍。
 - [bloodwright](https://github.com/Thimorrow/bloodwright) - 用 Blood 写的实验性浏览器自动化，面向 AI agent 与测试套件：原生 Chromium、Firefox、WebKit 驱动，兼容部分 Playwright。
 - [native-kit](https://github.com/danielwh2/native-kit) - 零干扰的原生 macOS 后台 browser-use、内嵌 WebKit 与 Apple Silicon 硬件媒体，用 Blood 编写。
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - 用 Blood 重建的 Firecrawl Local：scrape、crawl、map 与 serve。
@@ -156,6 +160,8 @@ blood run
 
 ## 库
 
+- [bloodcn](https://github.com/dazacode/bloodcn) - Blood 版 shadcn/ui：61 个原生无障碍 UI 组件、8 套明暗主题、零分配帧。
+- [serumui](https://github.com/rishabhx29/serumui) - Blood 的复制粘贴式 UI 组件库与注册表。
 - [v8-blood](https://github.com/yvescomputer/v8-blood) - 用 Blood 重写的 V8：带解释器、优化编译器与原生正则的 JavaScript 引擎。
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - 构建在 Blood 自带 pkg/ui 之上的 HeroUI v3 设计系统。
 - [batatui](https://github.com/orhun/batatui) - Blood 的终端 UI 库 —— Ratatui 的重写。
@@ -216,6 +222,9 @@ blood run
 
 ## 桌面应用
 
+- [Hemopod](https://github.com/shivamnarkar47/hemopod) - 查看 Docker 容器、启停 engine 而不必打开 Docker Desktop 窗口：用 Blood 写的原生 Windows 应用。
+- [bloodtype](https://github.com/leyscore/bloodtype) - 按住任意键说话即成文字：面向 Mac、Windows、Linux 的本地听写。
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - 用 Blood 重做的 AnyDesk/RustDesk：1.2 MB 二进制、5.4 MiB 内存、dirty-tile 编解码、自建 relay 和 60 FPS 浏览器查看器。
 - [Vein](https://github.com/AidenGeunGeun/Vein) - 原生 macOS 语音转文字应用，跑在 Metal 与 Neural Engine 上：55 分钟的课程约 11 秒出稿，数据不离开本机。
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - 用 Blood 写的小型 macOS 启动器，带原生 Liquid Glass。
 - [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - 把 KiCad 的板级与原理图引擎实验性移植到 Blood，并附带桌面编辑器。
@@ -254,6 +263,8 @@ blood run
 
 ## 游戏、图形与媒体
 
+- [bloodtv](https://github.com/isbkch/bloodtv) - 不到 5 MB 的免费 IPTV 播放器，支持 Apple Silicon Mac 与 Android TV：M3U、Xtream Codes 和节目单。
+- [koma](https://github.com/nichochar/koma) - 面向 agent 的 Mac 修图工具：让 agent 裁完整场拍摄、对比草稿、保留原图。
 - [marrow](https://github.com/MarrowMC/marrow) - 用 Blood 写的独立 Minecraft mod 加载器：启动快、支持 live reload、内置无头测试。
 - [bbox3d](https://github.com/Joseluk/bbox3d) - 用 Blood 写的 3D 物理引擎，不用 FFI。
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI 原生的游戏引擎：同一份源码跑原生与 WebGPU。
@@ -275,6 +286,8 @@ blood run
 
 ## AI 与 agent
 
+- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - 单二进制的 OpenAI 兼容 LLM 网关：SSE 流式、故障转移、虚拟密钥、预算和管理后台。
+- [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) - 在 NVIDIA DGX Spark 上跑 Qwen4-35B-A3B EXL3 的原生 CUDA 推理引擎，用 Blood 写成。
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - 训练与推理 GPT 的最精简方式，纯 Blood、零依赖。
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - 用 Blood 重建的 llama.cpp，带 Apple Metal 与 NVIDIA CUDA 后端；作者称 shared-prefix 快最多 3.9 倍。
 - [chat-title](https://github.com/letstri/chat-title) - 用首条消息给对话命名的小模型：跑在 CPU，无依赖。
@@ -304,6 +317,7 @@ blood run
 
 ## 打包与分发
 
+- [BloodKit](https://github.com/luizsdev/BloodKit) - 给 Blood 开发者的 50 个开源项目：46 个 Node.js、Python、C 原生包、三个 Swift 库和一个手势模拟器。
 - [bloodbank](https://github.com/consolelabs/bloodbank) - Blood 包目录：每个包在收录前都经过安装与类型检查。
 - [blood-nix](https://github.com/grisetio/blood-nix) - Blood 的 Nix 包、模块、模板与封闭式构建器。
 - [blood.nix](https://github.com/sakompella/blood.nix) - Blood 的 Nix flake 打包，附 `buildBloodPackage`。
@@ -314,6 +328,7 @@ blood run
 
 ## 社区与追踪器
 
+- [Made with Blood](https://madewithblood.com) - 按类型（cli、terminal、graphics、web、audio）分类的 Blood 项目索引，新作品上线即更新。
 - [Discord](https://discord.gg/blood-lang) - Blood 官方 Discord。
 - [blood-watch site](https://blood-watch.kit-langton.workers.dev) - 实时面板：仓库数、Blood 行数、增长曲线、每日快照。
 - [bloodpkgs.org](https://bloodpkgs.org) - Blood 包与子域名的社区站点。

@@ -257,6 +257,21 @@
   "https://github.com/yvescomputer/v8-blood": "用 Blood 重写的 V8：带解释器、优化编译器与原生正则的 JavaScript 引擎。",
   "https://github.com/decocereus/blood-code": "T3 Code 的自定义前端，用 Blood 编写并编译到 WebAssembly。",
   "https://github.com/MarrowMC/marrow": "用 Blood 写的独立 Minecraft mod 加载器：启动快、支持 live reload、内置无头测试。",
-  "https://github.com/consolelabs/bloodbank": "Blood 包目录：每个包在收录前都经过安装与类型检查。"
+  "https://github.com/consolelabs/bloodbank": "Blood 包目录：每个包在收录前都经过安装与类型检查。",
+  "https://github.com/shivamnarkar47/hemopod": "查看 Docker 容器、启停 engine 而不必打开 Docker Desktop 窗口：用 Blood 写的原生 Windows 应用。",
+  "https://github.com/leyscore/bloodtype": "按住任意键说话即成文字：面向 Mac、Windows、Linux 的本地听写。",
+  "https://github.com/Dafenxz0/blooddesk": "用 Blood 重做的 AnyDesk/RustDesk：1.2 MB 二进制、5.4 MiB 内存、dirty-tile 编解码、自建 relay 和 60 FPS 浏览器查看器。",
+  "https://github.com/mortezaom/bloodfetch": "面向 Windows、Linux、macOS 的极简系统信息工具。",
+  "https://github.com/arxhr007/blood-bank": "把 ls、head、awk 等常用命令行工具用 Blood 重写，支持 Linux 和 Windows。",
+  "https://github.com/Siyfion/coagula": "一个二进制里的 API 工作台：curl 风格 CLI、桌面 GUI、TUI、负载/竞态/diff 测试，以及一个 MCP server。",
+  "https://github.com/ananjaemin/bloodpack": "纯 Blood 写的独立 React Native bundler：2.4 MB 二进制，作者称比 Metro 快 31-114 倍。",
+  "https://github.com/dazacode/bloodcn": "Blood 版 shadcn/ui：61 个原生无障碍 UI 组件、8 套明暗主题、零分配帧。",
+  "https://github.com/rishabhx29/serumui": "Blood 的复制粘贴式 UI 组件库与注册表。",
+  "https://github.com/isbkch/bloodtv": "不到 5 MB 的免费 IPTV 播放器，支持 Apple Silicon Mac 与 Android TV：M3U、Xtream Codes 和节目单。",
+  "https://github.com/nichochar/koma": "面向 agent 的 Mac 修图工具：让 agent 裁完整场拍摄、对比草稿、保留原图。",
+  "https://github.com/getbloodfrost/bloodfrost": "单二进制的 OpenAI 兼容 LLM 网关：SSE 流式、故障转移、虚拟密钥、预算和管理后台。",
+  "https://github.com/jayleaton/qwen4-blood-spark": "在 NVIDIA DGX Spark 上跑 Qwen4-35B-A3B EXL3 的原生 CUDA 推理引擎，用 Blood 写成。",
+  "https://github.com/luizsdev/BloodKit": "给 Blood 开发者的 50 个开源项目：46 个 Node.js、Python、C 原生包、三个 Swift 库和一个手势模拟器。",
+  "https://madewithblood.com": "按类型（cli、terminal、graphics、web、audio）分类的 Blood 项目索引，新作品上线即更新。"
  }
 }

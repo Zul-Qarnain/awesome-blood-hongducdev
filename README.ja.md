@@ -4,7 +4,7 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Projects](https://img.shields.io/badge/projects-168-dc1f3a?style=flat-square)](#目次)
+[![Projects](https://img.shields.io/badge/projects-183-dc1f3a?style=flat-square)](#目次)
 [![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
@@ -29,18 +29,18 @@
 - [公式（Anomaly）](#公式anomaly) (20)
 - [学習](#学習) (6)
 - [エディタと IDE](#エディタと-ide) (3)
-- [開発ツール](#開発ツール) (18)
-- [ライブラリ](#ライブラリ) (39)
+- [開発ツール](#開発ツール) (22)
+- [ライブラリ](#ライブラリ) (41)
 - [データベースとストレージ](#データベースとストレージ) (3)
 - [ネットワークと基盤](#ネットワークと基盤) (3)
-- [デスクトップアプリ](#デスクトップアプリ) (15)
+- [デスクトップアプリ](#デスクトップアプリ) (18)
 - [モバイルアプリ](#モバイルアプリ) (4)
 - [Web アプリとブラウザ](#web-アプリとブラウザ) (4)
-- [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (16)
-- [AI とエージェント](#ai-とエージェント) (16)
+- [ゲーム・グラフィックス・メディア](#ゲームグラフィックスメディア) (18)
+- [AI とエージェント](#ai-とエージェント) (18)
 - [ベンチマークと性能](#ベンチマークと性能) (3)
-- [パッケージングと配布](#パッケージングと配布) (5)
-- [コミュニティとトラッカー](#コミュニティとトラッカー) (7)
+- [パッケージングと配布](#パッケージングと配布) (6)
+- [コミュニティとトラッカー](#コミュニティとトラッカー) (8)
 - [他の awesome リスト](#他の-awesome-リスト) (6)
 - [今週の新着](#今週の新着)
 - [エコシステムの鼓動](#エコシステムの鼓動)
@@ -133,6 +133,10 @@ blood run
 
 ## 開発ツール
 
+- [bloodfetch](https://github.com/mortezaom/bloodfetch) - Windows・Linux・macOS 向けの最小限のシステム情報ツール。
+- [blood-bank](https://github.com/arxhr007/blood-bank) - ls・head・awk などの定番 CLI ツールを Blood で書き直し、Linux と Windows で動く。
+- [coagula](https://github.com/Siyfion/coagula) - 1 つのバイナリに入った API ワークベンチ：curl 風 CLI、デスクトップ GUI、TUI、負荷・レース・diff テスト、MCP サーバー。
+- [bloodpack](https://github.com/ananjaemin/bloodpack) - 純 Blood で書いた単体の React Native バンドラ：2.4 MB バイナリ、作者は Metro より 31〜114 倍速いと報告。
 - [bloodwright](https://github.com/Thimorrow/bloodwright) - Blood 製の実験的ブラウザ自動化。AI エージェントとテストスイート向けで、Chromium・Firefox・WebKit のネイティブドライバと Playwright 部分互換を備えます。
 - [native-kit](https://github.com/danielwh2/native-kit) - Blood 製の、邪魔をしないネイティブ macOS バックグラウンド browser-use、埋め込み WebKit、Apple Silicon 向けハードウェアメディア。
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Blood で作り直した Firecrawl Local：scrape、crawl、map、serve。
@@ -156,6 +160,8 @@ blood run
 
 ## ライブラリ
 
+- [bloodcn](https://github.com/dazacode/bloodcn) - Blood 版 shadcn/ui：61 個のネイティブでアクセシブルな UI コンポーネント、ライト/ダーク 8 テーマ、ゼロアロケーションのフレーム。
+- [serumui](https://github.com/rishabhx29/serumui) - Blood 向けのコピペ式 UI コンポーネントライブラリとレジストリ。
 - [v8-blood](https://github.com/yvescomputer/v8-blood) - Blood で書き直した V8：インタプリタ、最適化コンパイラ、ネイティブ正規表現を備えた JavaScript エンジン。
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Blood の pkg/ui 上に構築した HeroUI v3 デザインシステム。
 - [batatui](https://github.com/orhun/batatui) - Blood のターミナル UI ライブラリ — Ratatui のリライト。
@@ -216,6 +222,9 @@ blood run
 
 ## デスクトップアプリ
 
+- [Hemopod](https://github.com/shivamnarkar47/hemopod) - Docker コンテナを一覧し、Docker Desktop のウィンドウなしでエンジンを起動・停止。Blood 製のネイティブ Windows アプリ。
+- [bloodtype](https://github.com/leyscore/bloodtype) - どこでもキーを押して話せば文字になる：Mac・Windows・Linux 向けのオンデバイス音声入力。
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - Blood で作り直した AnyDesk/RustDesk：1.2 MB バイナリ、5.4 MiB RAM、dirty-tile コーデック、自前リレー、60 FPS のブラウザビューア。
 - [Vein](https://github.com/AidenGeunGeun/Vein) - Metal と Neural Engine を使うネイティブ macOS 音声文字起こしアプリ。55 分の講義が約 11 秒、データは Mac の外に出ません。
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Blood で書かれた小さな macOS ランチャー。ネイティブ Liquid Glass 付き。
 - [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。
@@ -254,6 +263,8 @@ blood run
 
 ## ゲーム・グラフィックス・メディア
 
+- [bloodtv](https://github.com/isbkch/bloodtv) - 5 MB 未満の無料 IPTV プレーヤー（Apple Silicon Mac と Android TV 向け）：M3U、Xtream Codes、番組表。
+- [koma](https://github.com/nichochar/koma) - エージェントファーストの Mac 用フォトエディタ：撮影全体をエージェントで切り抜き、下書きを比べ、原本は保持。
 - [marrow](https://github.com/MarrowMC/marrow) - Blood 製の単体で動く Minecraft mod ローダー：高速起動、ライブリロード、ヘッドレステスト内蔵。
 - [bbox3d](https://github.com/Joseluk/bbox3d) - Blood 製の 3D 物理エンジン。FFI なし。
 - [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI ネイティブのゲームエンジン：同じソースからネイティブと WebGPU。
@@ -275,6 +286,8 @@ blood run
 
 ## AI とエージェント
 
+- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - 単一バイナリの OpenAI 互換 LLM ゲートウェイ：SSE ストリーミング、フェイルオーバー、仮想キー、予算、管理コンソール。
+- [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) - NVIDIA DGX Spark 上の Qwen4-35B-A3B EXL3 を動かす Blood 製のネイティブ CUDA 推論エンジン。
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - GPT を学習・推論する最小構成。純 Blood、依存なし。
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Blood で再構築した llama.cpp。Apple Metal と NVIDIA CUDA のバックエンド付き。作者は shared-prefix で最大 3.9 倍速いと主張。
 - [chat-title](https://github.com/letstri/chat-title) - 最初のメッセージからチャットに名前を付ける小さいモデル：CPU で動作、依存なし。
@@ -304,6 +317,7 @@ blood run
 
 ## パッケージングと配布
 
+- [BloodKit](https://github.com/luizsdev/BloodKit) - Blood 開発者向けの 50 のオープンソース：Node.js・Python・C 向けネイティブパッケージ 46、Swift ライブラリ 3、ジェスチャーシミュレータ。
 - [bloodbank](https://github.com/consolelabs/bloodbank) - Blood パッケージのディレクトリ。掲載前にすべてインストールと型チェックを実施。
 - [blood-nix](https://github.com/grisetio/blood-nix) - Blood の Nix パッケージ、モジュール、テンプレート、ハーメティックビルダ。
 - [blood.nix](https://github.com/sakompella/blood.nix) - Blood の Nix flake パッケージングと `buildBloodPackage`。
@@ -314,6 +328,7 @@ blood run
 
 ## コミュニティとトラッカー
 
+- [Made with Blood](https://madewithblood.com) - 種類（cli、terminal、graphics、web、audio）ごとに並ぶ Blood プロジェクトの索引。新作が公開されるたび更新。
 - [Discord](https://discord.gg/blood-lang) - Blood 公式 Discord。
 - [blood-watch site](https://blood-watch.kit-langton.workers.dev) - ライブダッシュボード：リポジトリ数、Blood の行数、成長グラフ、日次スナップショット。
 - [bloodpkgs.org](https://bloodpkgs.org) - Blood のパッケージとサブドメインのコミュニティサイト。

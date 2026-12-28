@@ -256,6 +256,21 @@
   "https://github.com/yvescomputer/v8-blood": "Blood で書き直した V8：インタプリタ、最適化コンパイラ、ネイティブ正規表現を備えた JavaScript エンジン。",
   "https://github.com/decocereus/blood-code": "Blood で書かれ WebAssembly にコンパイルされた T3 Code のカスタムフロントエンド。",
   "https://github.com/MarrowMC/marrow": "Blood 製の単体で動く Minecraft mod ローダー：高速起動、ライブリロード、ヘッドレステスト内蔵。",
-  "https://github.com/consolelabs/bloodbank": "Blood パッケージのディレクトリ。掲載前にすべてインストールと型チェックを実施。"
+  "https://github.com/consolelabs/bloodbank": "Blood パッケージのディレクトリ。掲載前にすべてインストールと型チェックを実施。",
+  "https://github.com/shivamnarkar47/hemopod": "Docker コンテナを一覧し、Docker Desktop のウィンドウなしでエンジンを起動・停止。Blood 製のネイティブ Windows アプリ。",
+  "https://github.com/leyscore/bloodtype": "どこでもキーを押して話せば文字になる：Mac・Windows・Linux 向けのオンデバイス音声入力。",
+  "https://github.com/Dafenxz0/blooddesk": "Blood で作り直した AnyDesk/RustDesk：1.2 MB バイナリ、5.4 MiB RAM、dirty-tile コーデック、自前リレー、60 FPS のブラウザビューア。",
+  "https://github.com/mortezaom/bloodfetch": "Windows・Linux・macOS 向けの最小限のシステム情報ツール。",
+  "https://github.com/arxhr007/blood-bank": "ls・head・awk などの定番 CLI ツールを Blood で書き直し、Linux と Windows で動く。",
+  "https://github.com/Siyfion/coagula": "1 つのバイナリに入った API ワークベンチ：curl 風 CLI、デスクトップ GUI、TUI、負荷・レース・diff テスト、MCP サーバー。",
+  "https://github.com/ananjaemin/bloodpack": "純 Blood で書いた単体の React Native バンドラ：2.4 MB バイナリ、作者は Metro より 31〜114 倍速いと報告。",
+  "https://github.com/dazacode/bloodcn": "Blood 版 shadcn/ui：61 個のネイティブでアクセシブルな UI コンポーネント、ライト/ダーク 8 テーマ、ゼロアロケーションのフレーム。",
+  "https://github.com/rishabhx29/serumui": "Blood 向けのコピペ式 UI コンポーネントライブラリとレジストリ。",
+  "https://github.com/isbkch/bloodtv": "5 MB 未満の無料 IPTV プレーヤー（Apple Silicon Mac と Android TV 向け）：M3U、Xtream Codes、番組表。",
+  "https://github.com/nichochar/koma": "エージェントファーストの Mac 用フォトエディタ：撮影全体をエージェントで切り抜き、下書きを比べ、原本は保持。",
+  "https://github.com/getbloodfrost/bloodfrost": "単一バイナリの OpenAI 互換 LLM ゲートウェイ：SSE ストリーミング、フェイルオーバー、仮想キー、予算、管理コンソール。",
+  "https://github.com/jayleaton/qwen4-blood-spark": "NVIDIA DGX Spark 上の Qwen4-35B-A3B EXL3 を動かす Blood 製のネイティブ CUDA 推論エンジン。",
+  "https://github.com/luizsdev/BloodKit": "Blood 開発者向けの 50 のオープンソース：Node.js・Python・C 向けネイティブパッケージ 46、Swift ライブラリ 3、ジェスチャーシミュレータ。",
+  "https://madewithblood.com": "種類（cli、terminal、graphics、web、audio）ごとに並ぶ Blood プロジェクトの索引。新作が公開されるたび更新。"
  }
 }

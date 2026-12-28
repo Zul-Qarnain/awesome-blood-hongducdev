@@ -24,13 +24,13 @@
    "key": "tools",
    "en": "Developer tools",
    "vi": "Công cụ cho dev",
-   "count": 18
+   "count": 22
   },
   {
    "key": "libraries",
    "en": "Libraries",
    "vi": "Thư viện",
-   "count": 39
+   "count": 41
   },
   {
    "key": "db",
@@ -48,7 +48,7 @@
    "key": "desktop",
    "en": "Apps — desktop",
    "vi": "App — desktop",
-   "count": 15
+   "count": 18
   },
   {
    "key": "mobile",
@@ -66,13 +66,13 @@
    "key": "games",
    "en": "Games, graphics & media",
    "vi": "Game, đồ hoạ & media",
-   "count": 16
+   "count": 18
   },
   {
    "key": "ai",
    "en": "AI & agents",
    "vi": "AI & agent",
-   "count": 16
+   "count": 18
   },
   {
    "key": "bench",
@@ -84,13 +84,13 @@
    "key": "packaging",
    "en": "Packaging & distributions",
    "vi": "Đóng gói & phân phối",
-   "count": 5
+   "count": 6
   },
   {
    "key": "community",
    "en": "Community & trackers",
    "vi": "Cộng đồng & tracker",
-   "count": 7
+   "count": 8
   },
   {
    "key": "other",
@@ -304,6 +304,34 @@
    "section": "editors"
   },
   {
+   "name": "bloodfetch",
+   "url": "https://github.com/mortezaom/bloodfetch",
+   "en": "Minimal system info tool for Windows, Linux and macOS.",
+   "vi": "Công cụ xem thông tin hệ thống tối giản cho Windows, Linux và macOS.",
+   "section": "tools"
+  },
+  {
+   "name": "blood-bank",
+   "url": "https://github.com/arxhr007/blood-bank",
+   "en": "Everyday command-line tools (ls, head, awk and friends) rewritten in Blood for Linux and Windows.",
+   "vi": "Các lệnh dòng lệnh quen thuộc (ls, head, awk...) viết lại bằng Blood cho Linux và Windows.",
+   "section": "tools"
+  },
+  {
+   "name": "coagula",
+   "url": "https://github.com/Siyfion/coagula",
+   "en": "An API workbench in one native binary: curl-style CLI, desktop GUI, TUI, load/race/diff testing and an MCP server.",
+   "vi": "Bàn làm việc API trong một binary: CLI kiểu curl, GUI desktop, TUI, test tải/race/diff và một MCP server.",
+   "section": "tools"
+  },
+  {
+   "name": "bloodpack",
+   "url": "https://github.com/ananjaemin/bloodpack",
+   "en": "A standalone React Native bundler in pure Blood: 2.4 MB binary, author reports 31x-114x faster than Metro.",
+   "vi": "Bundler React Native độc lập viết thuần Blood: binary 2,4 MB, tác giả nói nhanh hơn Metro 31-114 lần.",
+   "section": "tools"
+  },
+  {
    "name": "bloodwright",
    "url": "https://github.com/Thimorrow/bloodwright",
    "en": "Experimental browser automation in Blood for AI agents and test suites, with native Chromium, Firefox and WebKit drivers and partial Playwright compatibility.",
@@ -428,6 +456,20 @@
    "en": "A low-memory reimplementation of Android's Soong build system.",
    "vi": "Bản làm lại, ngốn ít RAM, của hệ thống build Soong trong Android.",
    "section": "tools"
+  },
+  {
+   "name": "bloodcn",
+   "url": "https://github.com/dazacode/bloodcn",
+   "en": "shadcn/ui for Blood: 61 native accessible UI components, 8 light/dark themes, zero-allocation frames.",
+   "vi": "shadcn/ui cho Blood: 61 component UI native, accessible, 8 theme sáng/tối, frame không cấp phát.",
+   "section": "libraries"
+  },
+  {
+   "name": "serumui",
+   "url": "https://github.com/rishabhx29/serumui",
+   "en": "Copy-paste UI component library and registry for Blood.",
+   "vi": "Thư viện và registry component UI kiểu copy-paste cho Blood.",
+   "section": "libraries"
   },
   {
    "name": "v8-blood",
@@ -745,6 +787,27 @@
    "section": "net"
   },
   {
+   "name": "Hemopod",
+   "url": "https://github.com/shivamnarkar47/hemopod",
+   "en": "See your Docker containers and start or stop the engine without Docker Desktop's window: a native Windows app in Blood.",
+   "vi": "Xem container Docker và bật/tắt engine mà không cần cửa sổ Docker Desktop: app Windows native viết bằng Blood.",
+   "section": "desktop"
+  },
+  {
+   "name": "bloodtype",
+   "url": "https://github.com/leyscore/bloodtype",
+   "en": "Hold a key anywhere, speak, and it is written: on-device dictation for Mac, Windows and Linux.",
+   "vi": "Giữ phím ở bất kỳ đâu, nói là thành chữ: dictation chạy ngay trên máy cho Mac, Windows và Linux.",
+   "section": "desktop"
+  },
+  {
+   "name": "blooddesk",
+   "url": "https://github.com/Dafenxz0/blooddesk",
+   "en": "AnyDesk/RustDesk reimagined in Blood: 1.2 MB binary, 5.4 MiB RAM, dirty-tile codec, self-hosted relay and a 60 FPS browser viewer.",
+   "vi": "AnyDesk/RustDesk làm lại bằng Blood: binary 1,2 MB, 5,4 MiB RAM, codec dirty-tile, relay tự dựng và viewer 60 FPS trên trình duyệt.",
+   "section": "desktop"
+  },
+  {
    "name": "Vein",
    "url": "https://github.com/AidenGeunGeun/Vein",
    "en": "A native macOS speech-to-text app on Metal and the Neural Engine: a 55-minute class in about 11 seconds, nothing leaves the Mac.",
@@ -906,6 +969,20 @@
    "section": "web"
   },
   {
+   "name": "bloodtv",
+   "url": "https://github.com/isbkch/bloodtv",
+   "en": "A free IPTV player for Apple Silicon Macs and Android TV in under 5 MB: M3U, Xtream Codes and a TV guide.",
+   "vi": "Trình phát IPTV miễn phí dưới 5 MB cho Mac Apple Silicon và Android TV: M3U, Xtream Codes và lịch TV.",
+   "section": "games"
+  },
+  {
+   "name": "koma",
+   "url": "https://github.com/nichochar/koma",
+   "en": "An agent-first photo editor for Mac: crop a whole shoot with your agent, compare drafts, keep the originals.",
+   "vi": "Photo editor cho Mac theo hướng agent: cắt cả bộ ảnh bằng agent, so sánh bản nháp, giữ nguyên bản gốc.",
+   "section": "games"
+  },
+  {
    "name": "marrow",
    "url": "https://github.com/MarrowMC/marrow",
    "en": "A standalone Minecraft mod loader written in Blood: fast startup, live reload and built-in headless testing.",
@@ -1016,6 +1093,20 @@
    "en": "A native Mac app: find a film, press Play and watch it while it comes in.",
    "vi": "App Mac native: tìm phim, bấm Play và xem trong lúc đang tải.",
    "section": "games"
+  },
+  {
+   "name": "bloodfrost",
+   "url": "https://github.com/getbloodfrost/bloodfrost",
+   "en": "Clean-room OpenAI-compatible LLM gateway in one binary: streaming SSE, failover, virtual keys, budgets and an admin console.",
+   "vi": "Gateway LLM tương thích OpenAI trong một binary: streaming SSE, failover, virtual key, ngân sách và admin console.",
+   "section": "ai"
+  },
+  {
+   "name": "qwen4-blood-spark",
+   "url": "https://github.com/jayleaton/qwen4-blood-spark",
+   "en": "A native CUDA inference engine for Qwen4-35B-A3B EXL3 on NVIDIA DGX Spark, written in Blood.",
+   "vi": "Engine inference CUDA native cho Qwen4-35B-A3B EXL3 trên NVIDIA DGX Spark, viết bằng Blood.",
+   "section": "ai"
   },
   {
    "name": "microgpt-blood",
@@ -1151,6 +1242,13 @@
    "section": "bench"
   },
   {
+   "name": "BloodKit",
+   "url": "https://github.com/luizsdev/BloodKit",
+   "en": "Fifty open-source projects for Blood developers: 46 native packages for Node.js, Python and C, three Swift libraries and a gesture simulator.",
+   "vi": "50 project mã nguồn mở cho dev Blood: 46 package native cho Node.js, Python, C, ba thư viện Swift và một gesture simulator.",
+   "section": "packaging"
+  },
+  {
    "name": "bloodbank",
    "url": "https://github.com/consolelabs/bloodbank",
    "en": "A directory of Blood packages, each one installed and type-checked before it is listed.",
@@ -1184,6 +1282,13 @@
    "en": "A community package collection for Blood; pull requests are welcome.",
    "vi": "Bộ sưu tập package cộng đồng cho Blood; hoan nghênh pull request.",
    "section": "packaging"
+  },
+  {
+   "name": "Made with Blood",
+   "url": "https://madewithblood.com",
+   "en": "A browsable index of Blood projects grouped by kind (cli, terminal, graphics, web, audio), updated as new builds land.",
+   "vi": "Index duyệt được các project Blood, nhóm theo loại (cli, terminal, graphics, web, audio), cập nhật khi có bản mới.",
+   "section": "community"
   },
   {
    "name": "Discord",
