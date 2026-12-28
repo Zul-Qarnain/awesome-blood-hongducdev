@@ -35,6 +35,10 @@
   --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
   --serif:"Geist Serif",Georgia,"Times New Roman",serif;
   --pixel:"Geist Pixel","Geist Mono",ui-monospace,monospace;
+  /* Motion: one decelerating curve for everything, two durations. */
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --ease-out:cubic-bezier(.16,1,.3,1);
+  --fast:.14s; --med:.24s;
 }
 
 /* Base */
@@ -98,17 +102,17 @@ mark{display:inline-block;padding:2px 6px;border-radius:2px;background:var(--acc
 .chips{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:1rem}
 .chip{display:flex;flex:none;align-items:center;gap:.625rem;min-height:2.75rem;padding:0;border:0;background:transparent;color:var(--muted);font-size:.8125rem;line-height:1.35;text-align:left;cursor:pointer}
 .chip:focus-visible{outline-offset:-2px}
-.chip .t{padding:.3rem 0 .45rem}
+.chip .t{padding:.3rem 0 .45rem;background:var(--marker) 0 100%/0 5px no-repeat}
 .chip .n{font-family:var(--pixel)}
 .chip .fill{display:none}
 .chip:hover,.chip[aria-pressed="true"]{color:var(--fg)}
-.chip[aria-pressed="true"] .t{background:var(--marker) 0 100%/100% 5px no-repeat}
+.chip[aria-pressed="true"] .t{background-size:100% 5px}
 .chip[aria-pressed="true"] .n{color:var(--accent)}
 
 .results{min-width:0}
 .bar{position:sticky;top:0;z-index:2;padding:.5rem 0;background:var(--bg)}
 .field{display:flex;align-items:center;gap:1rem;height:3.5rem;padding-right:1.25rem;border-radius:2px;background:var(--panel)}
-.field:focus-within{outline:2px solid var(--accent)}
+.field:focus-within{outline:2px solid var(--accent);background:var(--panel-2)}
 #q{flex:1;min-width:0;height:100%;padding:0 0 0 1.25rem;border:0;outline:0;background:transparent;color:var(--fg);font-size:1rem;appearance:none}
 #q::placeholder{color:var(--muted);opacity:1}
 .field kbd{display:none;padding:0 .5rem;border:1px solid var(--line-2);border-radius:2px;background:var(--panel-2);color:var(--muted);font-size:.8125rem}
@@ -170,16 +174,28 @@ pre{overflow-x:auto;padding:1.25rem 1.25rem 3rem;font-size:.8125rem;line-height:
   .chips{flex-direction:column;gap:0;min-height:0;overflow:hidden auto}
   .chip{min-height:2rem}
   .chip .t{flex:0 1 auto}
-  .chip .fill{display:block;flex:1;height:.625rem}
-  .chip:hover .fill{background:repeating-linear-gradient(45deg,var(--dim) 0 1px,transparent 1px 4px)}
-  .chip[aria-pressed="true"] .fill{background:repeating-linear-gradient(45deg,var(--accent) 0 2px,transparent 2px 4px)}
+  .chip .fill{display:block;flex:1;height:.625rem;opacity:0;background:repeating-linear-gradient(45deg,var(--dim) 0 1px,transparent 1px 4px)}
+  .chip:hover .fill{opacity:1}
+  .chip[aria-pressed="true"] .fill{opacity:1;background:repeating-linear-gradient(45deg,var(--accent) 0 2px,transparent 2px 4px)}
   .reference{grid-template-columns:minmax(0,5fr) minmax(0,6fr);padding:10rem 0 7.5rem}
 }
 @media (min-width:62rem) and (pointer:coarse){
   .chip{min-height:2.5rem}
 }
 @media (prefers-reduced-motion:no-preference){
-  a,button,.item,.arrow{transition:color .12s,border-color .12s,background-color .12s}
+  html{scroll-behavior:smooth}
+  a,button,select,.item,.field,.star,.copy,.skip,.chip .t,.chip .fill,.arrow{
+    transition-duration:var(--med);transition-timing-function:var(--ease)
+  }
+  a,button,select,.star,.copy{transition-property:color,background-color,border-color,outline-color}
+  .item{transition-property:border-color,color}
+  .field{transition-property:background-color}
+  .skip{transition-property:top}
+  .arrow{transition-property:color,transform;transition-duration:var(--fast)}
+  .item:hover .arrow,.item:focus-visible .arrow{transform:translate(2px,-2px)}
+  /* The marker stroke draws itself from left to right when a filter becomes active. */
+  .chip .t{transition-property:background-size;transition-duration:var(--med);transition-timing-function:var(--ease-out)}
+  .chip .fill{transition-property:opacity}
 }
 </style>
 </head>
@@ -461,6 +477,13 @@ function render(){
   applyFilter();
 }
 
+// A short fade so a language switch or a filter change does not blink.
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+function swapFade(el, from){
+  if (calm.matches || !el || !el.animate) return;
+  el.animate([{opacity:from || .55},{opacity:1}], {duration:220, easing:'cubic-bezier(.22,.61,.36,1)'});
+}
+
 async function copyText(text, button){
   try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
   // Fallback for contexts where the Clipboard API is unavailable.
@@ -477,13 +500,14 @@ async function copyText(text, button){
   return ok;
 }
 
-$('lang').addEventListener('change', ev => { lang = ev.target.value; saveLang(); render(); });
+$('lang').addEventListener('change', ev => { lang = ev.target.value; saveLang(); render(); swapFade(document.querySelector('.hero')); swapFade($('list')); });
 $('q').addEventListener('input', () => { applyFilter(); if ($('q').value.trim()) revealResults(); });
 $('chips').addEventListener('click', ev => {
   const chip = ev.target.closest('.chip');
   if (!chip) return;
   section = chip.dataset.key;
   applyFilter();
+  swapFade($('list'), .7);
   revealResults();
 });
 
