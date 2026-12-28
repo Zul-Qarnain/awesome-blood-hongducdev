@@ -83,6 +83,10 @@ python3 scripts/build_site.py    # data/** -> docs/index.html (GitHub Pages)
 `tools/entries_data.py` is the source of truth for entries (English + Vietnamese), `tools/i18n/<code>.json`
 holds the chrome and descriptions of the other languages.
 
+`tools/blood` carries the same generator written in Blood: inside that folder run
+`blood build -o ../../.bin/awesome.exe`, then `awesome readme` writes the six README files and
+`awesome stars` refreshes `data/repos.json` from the GitHub API.
+
 ### Running it from Hermes instead of GitHub Actions
 
 The scheduled work runs on the self-hosted Hermes agent (no Actions minutes). On the VPS:

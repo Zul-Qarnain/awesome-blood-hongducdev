@@ -1,0 +1,372 @@
+namespace awesome
+
+// Generates the six README files from data/entries.json + data/i18n/<code>.json.
+// Everything the Python generator used to do, in Blood.
+
+@derive(std.Json)
+struct Chrome {
+    native: str,
+    switcher_note: str,
+    tagline: str,
+    warning: str,
+    different_title: str,
+    different_items: Vec<str>,
+    what_title: str,
+    what_para: str,
+    start_title: str,
+    start_after: str,
+    notable_title: str,
+    notable_note: str,
+    contents_title: str,
+    back_to_contents: str,
+    fresh_title: str,
+    fresh_note: str,
+    pulse_title: str,
+    pulse_note: str,
+    contrib_title: str,
+    contrib_text: str,
+    footnotes_title: str,
+    footnotes_items: Vec<str>,
+    sections: Map<str, str>,
+}
+
+@derive(std.Json)
+struct I18n {
+    chrome: Chrome,
+    desc: Map<str, str>,
+}
+
+struct Lang {
+    code: str,
+    file: str,
+    native: str,
+}
+
+const INSTALL: str = "```sh\ncurl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh &&\n  sh install.sh\nexport PATH=\"$$HOME/.blood/bin:$$PATH\"\n\nblood new hello && cd hello\nblood test\nblood run\n```"
+
+const FRESH_PH: str = "<!-- fresh:start -->\n<!-- Rewritten by scripts/update_pulse.py from blood-watch data. Do not edit by hand. -->\n<!-- fresh:end -->"
+
+const PULSE_PH: str = "<!-- pulse:start -->\n<!-- Rewritten by scripts/update_pulse.py from blood-watch data. Do not edit by hand. -->\n<!-- pulse:end -->"
+
+const BANNER_ALT: str = "Awesome Blood — a hand-picked list for the Blood programming language"
+
+priv fn lang_list() -> Vec<Lang> {
+    [
+        Lang { code: "en", file: "README.md", native: "English" },
+        Lang { code: "vi", file: "README.vi.md", native: "Tiếng Việt" },
+        Lang { code: "zh-CN", file: "README.zh-CN.md", native: "简体中文" },
+        Lang { code: "ja", file: "README.ja.md", native: "日本語" },
+        Lang { code: "es", file: "README.es.md", native: "Español" },
+        Lang { code: "pt-BR", file: "README.pt-BR.md", native: "Português (Brasil)" },
+    ]
+}
+
+// Text the list highlights under "Notable right now" (repo + one line per language).
+struct Featured {
+    repo: str,
+    en: str,
+    vi: str,
+    zh: str,
+    ja: str,
+    es: str,
+    pt: str,
+}
+
+priv fn featured() -> Vec<Featured> {
+    [
+        Featured {
+            repo: "anomalyco/blood",
+            en: "the compiler, std and first-party packages",
+            vi: "compiler, std và các package first-party",
+            zh: "编译器、标准库与第一方包",
+            ja: "コンパイラ、標準ライブラリ、ファーストパーティのパッケージ",
+            es: "el compilador, la std y los paquetes propios",
+            pt: "o compilador, a std e os pacotes próprios",
+        },
+        Featured {
+            repo: "context-dot-dev/blood-browser",
+            en: "a headless browser written from scratch in Blood",
+            vi: "trình duyệt headless viết từ đầu bằng Blood",
+            zh: "用 Blood 从零写的 headless 浏览器",
+            ja: "Blood でゼロから書いたヘッドレスブラウザ",
+            es: "un navegador headless escrito desde cero en Blood",
+            pt: "um navegador headless escrito do zero em Blood",
+        },
+        Featured {
+            repo: "anomalyco/bloodshot",
+            en: "a code-first film studio",
+            vi: "studio làm phim theo kiểu code-first",
+            zh: "code-first 的电影工作室",
+            ja: "コードファーストの映画スタジオ",
+            es: "un estudio de cine code-first",
+            pt: "um estúdio de cinema code-first",
+        },
+        Featured {
+            repo: "erkamyaman/blood-native",
+            en: "native iOS/Android apps with Expo",
+            vi: "app iOS/Android native với Expo",
+            zh: "用 Expo 写原生 iOS/Android 应用",
+            ja: "Expo で作るネイティブ iOS/Android アプリ",
+            es: "apps nativas de iOS/Android con Expo",
+            pt: "apps nativos de iOS/Android com Expo",
+        },
+        Featured {
+            repo: "cyriltovena/leech",
+            en: "a native macOS disk explorer built on Metal",
+            vi: "trình duyệt ổ đĩa macOS native trên Metal",
+            zh: "基于 Metal 的原生 macOS 磁盘浏览器",
+            ja: "Metal で作ったネイティブ macOS ディスクエクスプローラ",
+            es: "un explorador de disco nativo de macOS sobre Metal",
+            pt: "um explorador de disco nativo de macOS sobre Metal",
+        },
+        Featured {
+            repo: "orhun/batatui",
+            en: "Ratatui rewritten for Blood",
+            vi: "Ratatui viết lại cho Blood",
+            zh: "为 Blood 重写的 Ratatui",
+            ja: "Blood 向けに書き直された Ratatui",
+            es: "Ratatui reescrito para Blood",
+            pt: "Ratatui reescrito para Blood",
+        },
+        Featured {
+            repo: "0xkernveil/BloodDB",
+            en: "versioned, branchable data store for agents",
+            vi: "data store có version, có branch cho agent",
+            zh: "面向 agent 的版本化、可分支数据存储",
+            ja: "エージェント向けのバージョン管理・ブランチ対応データストア",
+            es: "almacén de datos versionado y con ramas para agentes",
+            pt: "armazenamento versionado e com branches para agentes",
+        },
+        Featured {
+            repo: "vixhal-baraiya/microgpt-blood",
+            en: "train and run a GPT with no dependencies",
+            vi: "train và chạy GPT không cần dependency",
+            zh: "零依赖训练并运行 GPT",
+            ja: "依存なしで GPT を学習・実行",
+            es: "entrenar y ejecutar un GPT sin dependencias",
+            pt: "treinar e rodar um GPT sem dependências",
+        },
+    ]
+}
+
+priv fn featured_text(f: Featured, code: str) -> str {
+    if code == "vi" { return f.vi.clone() }
+    if code == "zh-CN" { return f.zh.clone() }
+    if code == "ja" { return f.ja.clone() }
+    if code == "es" { return f.es.clone() }
+    if code == "pt-BR" { return f.pt.clone() }
+    f.en.clone()
+}
+
+// Same anchors GitHub makes: lowercase, keep letters, digits, space, dash and underscore.
+priv fn slug(text: str) -> str {
+    let lowered = std.text.lower(text)
+    let out = ""
+    for c in lowered.chars() {
+        if c == 32 {
+            std.text.push_char(mut out, std.text.Char(45))
+        } else if c == 45 || c == 95 || std.text.is_alphanumeric(std.text.Char(c)) {
+            std.text.push_char(mut out, std.text.Char(c))
+        }
+    }
+    out
+}
+
+priv fn switcher(ch: Chrome, code: str) -> str {
+    let parts = Vec.new<str>()
+    for l in lang_list() {
+        if l.code == code {
+            parts.push("**${l.native}**")
+        } else {
+            parts.push("[${l.native}](${l.file})")
+        }
+    }
+    let labels = std.text.join(parts, " · ")
+    "${ch.switcher_note} $labels"
+}
+
+priv fn hero(ch: Chrome, code: str, total: u64) -> str {
+    let anchor = slug(ch.contents_title)
+    let lines = Vec.new<str>()
+    lines.push("<div align=\"center\">")
+    lines.push("")
+    lines.push("<img src=\"assets/banner.svg\" alt=\"${BANNER_ALT}\" width=\"100%\">")
+    lines.push("")
+    lines.push("# Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)")
+    lines.push("")
+    lines.push("[![Projects](https://img.shields.io/badge/projects-${total}-dc1f3a?style=flat-square)](#${anchor})")
+    lines.push("[![Blood version](https://img.shields.io/badge/Blood-0.0.x-dc1f3a?style=flat-square)](https://github.com/anomalyco/blood/releases)")
+    lines.push("[![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey?style=flat-square)](LICENSE)")
+    lines.push("[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)")
+    lines.push("[![Last commit](https://img.shields.io/github/last-commit/hongducdev/awesome-blood?style=flat-square)](https://github.com/hongducdev/awesome-blood/commits/main)")
+    lines.push("[![Stars](https://img.shields.io/github/stars/hongducdev/awesome-blood?style=flat-square&color=dc1f3a)](https://github.com/hongducdev/awesome-blood)")
+    lines.push("")
+    lines.push(ch.tagline.clone())
+    lines.push("")
+    lines.push(switcher(ch, code))
+    lines.push("")
+    lines.push("</div>")
+    lines.push("")
+    lines.push("> [!WARNING]")
+    lines.push("> ${ch.warning}")
+    let body = std.text.join(lines, "\n")
+    "${body}\n"
+}
+
+priv fn toc(ch: Chrome, cat: Catalog) -> str {
+    let lines = Vec.new<str>()
+    let front = Vec.new<str>()
+    front.push(ch.different_title.clone())
+    front.push(ch.what_title.clone())
+    front.push(ch.start_title.clone())
+    front.push(ch.notable_title.clone())
+    for h in front {
+        lines.push("- [$h](#${slug(h)})")
+    }
+    for s in cat.sections {
+        let h = if ch.sections.lookup(s.key) is .Some(l) { l.clone() } else { s.en.clone() }
+        lines.push("- [$h](#${slug(h)}) (${s.count})")
+    }
+    let back = Vec.new<str>()
+    back.push(ch.fresh_title.clone())
+    back.push(ch.pulse_title.clone())
+    back.push(ch.contrib_title.clone())
+    back.push(ch.footnotes_title.clone())
+    for h in back {
+        lines.push("- [$h](#${slug(h)})")
+    }
+    let body = std.text.join(lines, "\n")
+    "## ${ch.contents_title}\n\n${body}\n"
+}
+
+priv fn intro(ch: Chrome, code: str) -> str {
+    let lines = Vec.new<str>()
+    lines.push("## ${ch.different_title}")
+    lines.push("")
+    for item in ch.different_items {
+        lines.push("- ${item}")
+    }
+    lines.push("")
+    lines.push("## ${ch.what_title}")
+    lines.push("")
+    lines.push(ch.what_para.clone())
+    lines.push("")
+    lines.push("## ${ch.start_title}")
+    lines.push("")
+    lines.push(INSTALL.clone())
+    lines.push("")
+    lines.push(ch.start_after.clone())
+    lines.push("")
+    lines.push("## ${ch.notable_title}")
+    lines.push("")
+    lines.push(ch.notable_note.clone())
+    lines.push("")
+    lines.push("| Project | | Stars |")
+    lines.push("| --- | --- | --- |")
+    for f in featured() {
+        lines.push("| [${f.repo}](https://github.com/${f.repo}) | ${featured_text(f, code)} | ![stars](https://img.shields.io/github/stars/${f.repo}?style=flat-square&color=dc1f3a) |")
+    }
+    lines.push("")
+    std.text.join(lines, "\n")
+}
+
+priv fn desc_for(code: str, e: Entry, i18n: I18n) -> str {
+    if code == "en" { return e.en.clone() }
+    if code == "vi" { return e.vi.clone() }
+    if i18n.desc.lookup(e.url) is .Some(d) { return d.clone() }
+    e.en.clone()
+}
+
+priv fn sections(ch: Chrome, cat: Catalog, code: str, i18n: I18n) -> str {
+    let lines = Vec.new<str>()
+    for s in cat.sections {
+        let h = if ch.sections.lookup(s.key) is .Some(l) { l.clone() } else { s.en.clone() }
+        lines.push("## $h")
+        lines.push("")
+        for e in cat.entries {
+            if e.section == s.key {
+                lines.push("- [${e.name}](${e.url}) - ${desc_for(code, e, i18n)}")
+            }
+        }
+        lines.push("")
+        lines.push(ch.back_to_contents.clone())
+        lines.push("")
+    }
+    std.text.join(lines, "\n")
+}
+
+priv fn tail(ch: Chrome) -> str {
+    let lines = Vec.new<str>()
+    lines.push("## ${ch.fresh_title}")
+    lines.push("")
+    lines.push(ch.fresh_note.clone())
+    lines.push("")
+    lines.push(FRESH_PH.clone())
+    lines.push("")
+    lines.push("## ${ch.pulse_title}")
+    lines.push("")
+    lines.push(ch.pulse_note.clone())
+    lines.push("")
+    lines.push(PULSE_PH.clone())
+    lines.push("")
+    lines.push("## ${ch.contrib_title}")
+    lines.push("")
+    lines.push(ch.contrib_text.clone())
+    lines.push("")
+    lines.push("## ${ch.footnotes_title}")
+    lines.push("")
+    for item in ch.footnotes_items {
+        lines.push("- ${item}")
+    }
+    lines.push("")
+    std.text.join(lines, "\n")
+}
+
+priv fn read_i18n(root: str, code: str) -> I18n needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let text = std.sys.Fs.read_text("${root}data/i18n/${code}.json")?
+    std.json.decode<I18n>(text)?
+}
+
+// Writes the six README files next to the catalogue; returns how many.
+pub fn write_readmes(dry_run: bool) -> u64 needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed, std.json.Bad } {
+    let cat_path = locate_catalog() ?? CATALOG_PATH
+    let root = cat_path.replace("data/entries.json", "")
+    let cat = read_catalog(cat_path)?
+    let total = cat.entries.len()
+    let written = 0
+    for l in lang_list() {
+        let i18n = read_i18n(root, l.code)?
+        let parts = Vec.new<str>()
+        parts.push(hero(i18n.chrome, l.code, total))
+        parts.push(toc(i18n.chrome, cat))
+        parts.push(intro(i18n.chrome, l.code))
+        parts.push(sections(i18n.chrome, cat, l.code, i18n))
+        parts.push(tail(i18n.chrome))
+        let text = std.text.join(parts, "\n")
+        if !dry_run {
+            std.sys.write_text("${root}${l.file}", text)?
+        }
+        written += 1
+    }
+    written
+}
+
+test "the english readme has the banner, the contents and the footnotes" {
+    provide { std.sys.Host } {
+        let cat_path = locate_catalog() ?? CATALOG_PATH
+        let root = cat_path.replace("data/entries.json", "")
+        let cat = read_catalog(cat_path)?
+        let i18n = read_i18n(root, "en")?
+        let parts = Vec.new<str>()
+        parts.push(hero(i18n.chrome, "en", cat.entries.len()))
+        parts.push(toc(i18n.chrome, cat))
+        parts.push(intro(i18n.chrome, "en"))
+        parts.push(sections(i18n.chrome, cat, "en", i18n))
+        parts.push(tail(i18n.chrome))
+        let text = std.text.join(parts, "\n")
+        assert text.contains("# Awesome Blood [![Awesome]")
+        assert text.contains("- [Developer tools](#developer-tools) (22)")
+        assert text.contains("## Footnotes")
+        assert text.len() > 30000
+    }
+}
