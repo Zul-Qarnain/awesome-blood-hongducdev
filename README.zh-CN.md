@@ -89,25 +89,25 @@ blood run
 
 ## 官方（Anomaly）
 
-- [Blood](https://github.com/anomalyco/blood) - 语言本体：编译器、标准库、第一方包和应用。MIT。 · ★ 17.0k · MIT
+- [Blood](https://github.com/anomalyco/blood) - 语言本体：编译器、标准库、第一方包和应用。MIT。 · ★ 20.0k · MIT
 - [blood-lang.org](https://blood-lang.org) - 官方网站：安装、对比 ripgrep/jq/Zig 的基准测试，以及项目宣言。
-- [Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - 官方指南：语法、ownership、effect、service 与包。 · ★ 17.0k · MIT
-- [Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - 随编译器一起提供的小型可运行程序。 · ★ 17.0k · MIT
-- [blood guide](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - 内置于 CLI：`blood guide` 讲语言，`blood guide std` 讲标准库。 · ★ 17.0k · MIT
-- [Skills for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - 面向编码 agent 的说明（含参考资料），维护者给自己 agent 用的就是它。 · ★ 17.0k · MIT
+- [Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - 官方指南：语法、ownership、effect、service 与包。 · ★ 20.0k · MIT
+- [Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - 随编译器一起提供的小型可运行程序。 · ★ 20.0k · MIT
+- [blood guide](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - 内置于 CLI：`blood guide` 讲语言，`blood guide std` 讲标准库。 · ★ 20.0k · MIT
+- [Skills for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - 面向编码 agent 的说明（含参考资料），维护者给自己 agent 用的就是它。 · ★ 20.0k · MIT
 - [llms.txt](https://blood-lang.org/llms.txt) - 给 LLM 的单文件入门：安装、编辑器、已校验示例。
 - [Changelog](https://blood-lang.org/changelog) - 发布说明；语言在版本间仍会破坏兼容（pre-alpha）。
-- [Releases](https://github.com/anomalyco/blood/releases) - 预编译编译器：macOS（Apple Silicon）、Linux x86-64/arm64、Windows（实验性）。 · ★ 17.0k · MIT
-- [Windows bootstrap guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - 实验性 Windows 工具链是怎么搭起来的。 · ★ 17.0k · MIT
-- [bloodshot](https://github.com/anomalyco/bloodshot) - 用 Blood 写的 code-first 电影工作室。 · ★ 4.7k · MIT
-- [blood-watch](https://github.com/anomalyco/blood-watch) - 追踪公开的 Blood 仓库：数量、diff、图表、CSV/JSON 下载。用 Blood 编写。 · ★ 30 · MIT
-- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - 可复现、零 unsafe 的基准测试，对手是 Rust、C、C++、Go、Zig 与 Rattle。 · ★ 26 · MIT
-- [thorn](https://github.com/anomalyco/thorn) - 用 JavaScript 写 recipe 的包管理器与构建系统，本体用 Blood 编写。 · ★ 146 · NOASSERTION
+- [Releases](https://github.com/anomalyco/blood/releases) - 预编译编译器：macOS（Apple Silicon）、Linux x86-64/arm64、Windows（实验性）。 · ★ 20.0k · MIT
+- [Windows bootstrap guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - 实验性 Windows 工具链是怎么搭起来的。 · ★ 20.0k · MIT
+- [bloodshot](https://github.com/anomalyco/bloodshot) - 用 Blood 写的 code-first 电影工作室。 · ★ 5.8k · MIT
+- [blood-watch](https://github.com/anomalyco/blood-watch) - 追踪公开的 Blood 仓库：数量、diff、图表、CSV/JSON 下载。用 Blood 编写。 · ★ 31 · MIT
+- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - 可复现、零 unsafe 的基准测试，对手是 Rust、C、C++、Go、Zig 与 Rattle。 · ★ 32 · MIT
+- [thorn](https://github.com/anomalyco/thorn) - 用 JavaScript 写 recipe 的包管理器与构建系统，本体用 Blood 编写。 · ★ 148 · NOASSERTION
 - [thorn-packages](https://github.com/anomalyco/thorn-packages) - thorn 的默认包仓库。 · ★ 6 · NOASSERTION
 - [casket](https://github.com/anomalyco/casket) - Linux 与 macOS 上的原生构建隔离，用 Blood 编写。 · ★ 15 · NOASSERTION
-- [bpack](https://github.com/anomalyco/bpack) - 用 Blood 直接从 Dockerfile 构建 Linux OCI 镜像，不需要 Docker 或守护进程。 · ★ 28 · MIT
-- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Blood 的 Tree-sitter 语法（编辑器工具的生成解析器镜像）。 · ★ 9 · MIT
-- [blood-textmate](https://github.com/anomalyco/blood-textmate) - VS Code 与 Sublime 包使用的 TextMate 语法（source.blood）。 · ★ 3 · MIT
+- [bpack](https://github.com/anomalyco/bpack) - 用 Blood 直接从 Dockerfile 构建 Linux OCI 镜像，不需要 Docker 或守护进程。 · ★ 31 · MIT
+- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Blood 的 Tree-sitter 语法（编辑器工具的生成解析器镜像）。 · ★ 12 · MIT
+- [blood-textmate](https://github.com/anomalyco/blood-textmate) - VS Code 与 Sublime 包使用的 TextMate 语法（source.blood）。 · ★ 4 · MIT
 - [homebrew-tap](https://github.com/anomalyco/homebrew-tap) - 在 macOS 上安装 Blood 的 Homebrew tap。 · ★ 16 · NOASSERTION
 
 **[⬆ 返回目录](#目录)**
@@ -125,7 +125,7 @@ blood run
 
 ## 编辑器与 IDE
 
-- [Editor setup (official)](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - 为 VS Code/Cursor/Windsurf/VSCodium、Zed、Neovim 与 Sublime Text 提供高亮与配置。 · ★ 17.0k · MIT
+- [Editor setup (official)](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - 为 VS Code/Cursor/Windsurf/VSCodium、Zed、Neovim 与 Sublime Text 提供高亮与配置。 · ★ 20.0k · MIT
 - [snav](https://github.com/m7b-io/snav) - Blood 项目的交互式符号查找器。 · ★ 12 · MIT
 - [bliggity](https://github.com/Den1zzDev/bliggity) - ziggity 的非官方重写：为零 subprocess 的 Git 读取提供 Blood 工具。 · ★ 14 · GPL-2.0
 
@@ -134,19 +134,19 @@ blood run
 ## 开发者工具
 
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - 面向 Windows、Linux、macOS 的极简系统信息工具。 · ★ 10 · MIT
-- [blood-bank](https://github.com/arxhr007/blood-bank) - 把 ls、head、awk 等常用命令行工具用 Blood 重写，支持 Linux 和 Windows。 · ★ 6 · MIT
-- [coagula](https://github.com/Siyfion/coagula) - 一个二进制里的 API 工作台：curl 风格 CLI、桌面 GUI、TUI、负载/竞态/diff 测试，以及一个 MCP server。 · ★ 6 · MIT
+- [blood-bank](https://github.com/arxhr007/blood-bank) - 把 ls、head、awk 等常用命令行工具用 Blood 重写，支持 Linux 和 Windows。 · ★ 16 · MIT
+- [coagula](https://github.com/Siyfion/coagula) - 一个二进制里的 API 工作台：curl 风格 CLI、桌面 GUI、TUI、负载/竞态/diff 测试，以及一个 MCP server。 · ★ 7 · MIT
 - [bloodpack](https://github.com/ananjaemin/bloodpack) - 纯 Blood 写的独立 React Native bundler：2.4 MB 二进制，作者称比 Metro 快 31-114 倍。 · ★ 5 · MIT
-- [bloodwright](https://github.com/Thimorrow/bloodwright) - 用 Blood 写的实验性浏览器自动化，面向 AI agent 与测试套件：原生 Chromium、Firefox、WebKit 驱动，兼容部分 Playwright。 · ★ 67 · Apache-2.0
+- [bloodwright](https://github.com/Thimorrow/bloodwright) - 用 Blood 写的实验性浏览器自动化，面向 AI agent 与测试套件：原生 Chromium、Firefox、WebKit 驱动，兼容部分 Playwright。 · ★ 82 · Apache-2.0
 - [native-kit](https://github.com/danielwh2/native-kit) - 零干扰的原生 macOS 后台 browser-use、内嵌 WebKit 与 Apple Silicon 硬件媒体，用 Blood 编写。
-- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - 用 Blood 重建的 Firecrawl Local：scrape、crawl、map 与 serve。 · ★ 187 · AGPL-3.0
-- [skybleed](https://github.com/ribelo/skybleed) - 纯 Blood 的 CLI 与 MCP runner，跑在 argos/niri 上，内置本地 Liquid AI 模型。 · ★ 80 · MIT
-- [bandage](https://github.com/anveld-dev/bandage) - 在 Blood 工作区里找出死代码、未用依赖、import 环、重复代码与纠缠函数。 · ★ 64 · MIT
+- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - 用 Blood 重建的 Firecrawl Local：scrape、crawl、map 与 serve。 · ★ 190 · AGPL-3.0
+- [skybleed](https://github.com/ribelo/skybleed) - 纯 Blood 的 CLI 与 MCP runner，跑在 argos/niri 上，内置本地 Liquid AI 模型。 · ★ 83 · MIT
+- [bandage](https://github.com/anveld-dev/bandage) - 在 Blood 工作区里找出死代码、未用依赖、import 环、重复代码与纠缠函数。 · ★ 68 · MIT
 - [bloodfmt](https://github.com/devalade/bloodfmt) - Blood 源码格式化工具，用 Blood 编写。 · ★ 2 · MIT
 - [krew](https://github.com/crqch/krew) - Blood 语言的预处理器，用 Blood 编写。 · ★ 2 · NOASSERTION
-- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Blood 项目的静态安全扫描与信任评分。 · ★ 61 · Apache-2.0
+- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Blood 项目的静态安全扫描与信任评分。 · ★ 110 · Apache-2.0
 - [pathogen](https://github.com/drj613/pathogen) - 面向 Blood 的变异测试。 · ★ 3 · MIT
-- [typ0](https://github.com/galfrevn/typ0) - 目标是成为最小、最快的终端编码 agent。 · ★ 55 · Apache-2.0
+- [typ0](https://github.com/galfrevn/typ0) - 目标是成为最小、最快的终端编码 agent。 · ★ 61 · Apache-2.0
 - [Term1zz](https://github.com/Den1zzDev/Term1zz) - Linux 与 macOS 的终端环境管理与 dotfile 编排器，基于 batatui。 · ★ 4 · MIT
 - [bpip](https://github.com/tryalan-ai/bpip) - 可直接替换 pip 的实现：单个约 3.7 MB 的二进制，作者称比 uv 快 1.5-7.1 倍。 · ★ 25 · MIT
 - [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) - 用 Blood 重写 uv。 · ★ 15 · NOASSERTION
@@ -160,32 +160,32 @@ blood run
 
 ## 库
 
-- [bloodcn](https://github.com/dazacode/bloodcn) - Blood 版 shadcn/ui：61 个原生无障碍 UI 组件、8 套明暗主题、零分配帧。 · ★ 11 · MIT
-- [serumui](https://github.com/rishabhx29/serumui) - Blood 的复制粘贴式 UI 组件库与注册表。 · ★ 11 · NOASSERTION
-- [v8-blood](https://github.com/yvescomputer/v8-blood) - 用 Blood 重写的 V8：带解释器、优化编译器与原生正则的 JavaScript 引擎。 · ★ 25 · BSD-3-Clause
-- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - 构建在 Blood 自带 pkg/ui 之上的 HeroUI v3 设计系统。 · ★ 89 · Apache-2.0
-- [batatui](https://github.com/orhun/batatui) - Blood 的终端 UI 库 —— Ratatui 的重写。 · ★ 101 · MIT
-- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web 框架：写一次 API，得到服务器、OpenAPI、MCP server 与鉴权。 · ★ 18 · MIT
-- [blood-oath](https://github.com/baronunread/blood-oath) - Blood 应用的账号与登录。 · ★ 34 · MIT
+- [bloodcn](https://github.com/dazacode/bloodcn) - Blood 版 shadcn/ui：61 个原生无障碍 UI 组件、8 套明暗主题、零分配帧。 · ★ 12 · MIT
+- [serumui](https://github.com/rishabhx29/serumui) - Blood 的复制粘贴式 UI 组件库与注册表。 · ★ 23 · MIT
+- [v8-blood](https://github.com/yvescomputer/v8-blood) - 用 Blood 重写的 V8：带解释器、优化编译器与原生正则的 JavaScript 引擎。 · ★ 92 · BSD-3-Clause
+- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - 构建在 Blood 自带 pkg/ui 之上的 HeroUI v3 设计系统。
+- [batatui](https://github.com/orhun/batatui) - Blood 的终端 UI 库 —— Ratatui 的重写。 · ★ 108 · MIT
+- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web 框架：写一次 API，得到服务器、OpenAPI、MCP server 与鉴权。 · ★ 19 · MIT
+- [blood-oath](https://github.com/baronunread/blood-oath) - Blood 应用的账号与登录。 · ★ 39 · MIT
 - [spatter](https://github.com/rvcas/spatter) - Drizzle 风格的 类型安全 SQL 查询构建器。 · ★ 13 · MIT
-- [hemocharts](https://github.com/fcaravaca/hemocharts) - 零依赖核心的数据可视化：35 种图表，支持空间与流式布局。 · ★ 7 · MIT
+- [hemocharts](https://github.com/fcaravaca/hemocharts) - 零依赖核心的数据可视化：35 种图表，支持空间与流式布局。 · ★ 9 · MIT
 - [artery](https://github.com/matthewp/artery) - 用 Blood 写 Cloudflare Workers。 · ★ 44 · MIT
-- [blade](https://github.com/ryuzcorp/blade) - Actor 持久执行：用 Blood 写的 Durable Objects 运行时。 · ★ 26 · Apache-2.0
+- [blade](https://github.com/ryuzcorp/blade) - Actor 持久执行：用 Blood 写的 Durable Objects 运行时。 · ★ 30 · Apache-2.0
 - [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Cap'n Proto 的线格式、分帧与 level-1 RPC 运行时。 · ★ 3 · MIT
 - [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - Blood 的 Restate SDK，构建在共享 SDK 核心之上。 · ★ 3 · MIT
 - [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) - 持久流 API S2 的 Blood SDK。 · ★ 4 · MIT
-- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - 非官方 AWS SDK for Blood，由 AWS 的 Smithy 模型生成。 · ★ 14 · Apache-2.0
-- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord 机器人库：斜杠命令、组件、带类型的事件。 · ★ 15 · MIT
-- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Blood 的 MongoDB 客户端。 · ★ 10 · MIT
+- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - 非官方 AWS SDK for Blood，由 AWS 的 Smithy 模型生成。 · ★ 15 · Apache-2.0
+- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord 机器人库：斜杠命令、组件、带类型的事件。 · ★ 16 · MIT
+- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Blood 的 MongoDB 客户端。 · ★ 11 · MIT
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - 把数字、字节大小、时长与时间变成可读文本。 · ★ 7 · MIT
 - [slaughterhouse](https://github.com/oorestisime/slaughterhouse) - 原生 ClickHouse 客户端 —— 不走 HTTP，不用 C。 · ★ 5 · MIT
 - [btorrent](https://github.com/nexxeln/btorrent) - 用 Blood 写的 BitTorrent 库。 · ★ 67 · MIT
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - 用 Blood 重写的 Supercluster：同样的地图聚合，加载更快。 · ★ 23 · MIT
-- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - 不靠浏览器把 HTML 和 CSS 转成 PDF：单个约 1/3 MB 的 WebAssembly 文件。 · ★ 13 · MIT
-- [blood-html](https://github.com/jamesward/blood-html) - Blood 的 HTML 库：像浏览器那样读取文本与引用，模板在编译期检查。 · ★ 10 · MIT
-- [bsoup](https://github.com/dallas-ng/bsoup) - Blood 的 Beautiful Soup：解析、搜索、修改坏 HTML，也支持 XML feed。 · ★ 3 · MIT
+- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - 不靠浏览器把 HTML 和 CSS 转成 PDF：单个约 1/3 MB 的 WebAssembly 文件。 · ★ 15 · MIT
+- [blood-html](https://github.com/jamesward/blood-html) - Blood 的 HTML 库：像浏览器那样读取文本与引用，模板在编译期检查。 · ★ 13 · MIT
+- [bsoup](https://github.com/dallas-ng/bsoup) - Blood 的 Beautiful Soup：解析、搜索、修改坏 HTML，也支持 XML feed。 · ★ 4 · MIT
 - [blood-kernels](https://github.com/atbender/blood-kernels) - 从 Blood 生成 PTX 并启动 NVIDIA GPU kernel（在 DGX Spark 上测试过）。 · ★ 6 · MIT
-- [bgpu](https://github.com/Joseluk/bgpu) - 跨平台、安全、纯 Blood 的图形 API。 · ★ 57 · MIT
+- [bgpu](https://github.com/Joseluk/bgpu) - 跨平台、安全、纯 Blood 的图形 API。 · ★ 62 · MIT
 - [blood-glass](https://github.com/cmdr-chara/blood-glass) - 从零绘制的 Liquid Glass，附 macOS 风格控件画廊；跑在 Metal 上。 · ★ 4 · MIT
 - [macml-blood](https://github.com/pottekkat/macml-blood) - Apple 端侧 Vision、Speech、Natural Language、Translation 与 Foundation Models 的 Blood 封装。 · ★ 5 · MIT
 - [stark-blood](https://github.com/starkwm/stark-blood) - macOS 系统服务的 Blood 库。 · ★ 3 · BSD-3-Clause
@@ -198,23 +198,23 @@ blood run
 - [oplusplus](https://github.com/lutvzn/oplusplus) - O++：用 Blood 写的 Lua 5.5 解释器，可从 Blood、C 及任何有 C FFI 的语言嵌入。 · ★ 4 · MIT
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc) - 把 TypeScript 7 编译器实验性移植到 Blood。 · ★ 10 · MIT
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - 用 Blood 写的 TSX/JSX React Compiler。 · ★ 5 · MIT
-- [stlaplus](https://github.com/vjeux/stlaplus) - sTLA+：把 TLA+ 工具（SANY、TLC、PlusCal、TLA2TeX）从 Java 逐行移植到 Blood。 · ★ 9 · MIT
-- [telos](https://github.com/just-be-dev/telos) - 一门带 effect 的小语言，用 Blood 实现。 · ★ 7 · MIT
+- [stlaplus](https://github.com/vjeux/stlaplus) - sTLA+：把 TLA+ 工具（SANY、TLC、PlusCal、TLA2TeX）从 Java 逐行移植到 Blood。 · ★ 11 · MIT
+- [telos](https://github.com/just-be-dev/telos) - 一门带 effect 的小语言，用 Blood 实现。 · ★ 8 · MIT
 - [php-blood](https://github.com/artisan-build/php-blood) - 在 Blood 里复刻 PHP 8.5 行为的实验，连怪癖一起复刻。 · ★ 12 · MIT
 
 **[⬆ 返回目录](#目录)**
 
 ## 数据库与存储
 
-- [BloodDB](https://github.com/0xkernveil/BloodDB) - 为本地数据与 agent 记忆做的 Git：单文件版本化数据库，支持分支与三方合并。 · ★ 140 · MIT
+- [BloodDB](https://github.com/0xkernveil/BloodDB) - 为本地数据与 agent 记忆做的 Git：单文件版本化数据库，支持分支与三方合并。 · ★ 148 · MIT
 - [pulse](https://github.com/SnaetWarre/pulse) - 兼容 Redis 的内存存储，用 Blood 编写。 · ★ 17 · MIT
-- [iceblood](https://github.com/nicosuave/iceblood) - 原生 Iceberg 的 OLAP 引擎，兼容 DuckDB 的 SQL 方言。 · ★ 31 · MIT
+- [iceblood](https://github.com/nicosuave/iceblood) - 原生 Iceberg 的 OLAP 引擎，兼容 DuckDB 的 SQL 方言。 · ★ 33 · MIT
 
 **[⬆ 返回目录](#目录)**
 
 ## 网络与基础设施
 
-- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - 用短码在两台电脑间传文件。端到端加密，无需账号。 · ★ 54 · MIT
+- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - 用短码在两台电脑间传文件。端到端加密，无需账号。 · ★ 56 · MIT
 - [bloodbond](https://github.com/irlserver/bloodbond) - 用 Blood 写的 SRTLA bonding 发送端：可直接替换 srtla_send。 · ★ 3 · MIT
 - [devour](https://github.com/fahmiirsyadk/devour) - 日志、trace、metric 与 uptime 检查合于一个小程序。 · ★ 26 · MIT
 
@@ -223,20 +223,20 @@ blood run
 ## 桌面应用
 
 - [Hemopod](https://github.com/shivamnarkar47/hemopod) - 查看 Docker 容器、启停 engine 而不必打开 Docker Desktop 窗口：用 Blood 写的原生 Windows 应用。 · ★ 1 · MIT
-- [bloodtype](https://github.com/leyscore/bloodtype) - 按住任意键说话即成文字：面向 Mac、Windows、Linux 的本地听写。 · ★ 0 · GPL-3.0
-- [blooddesk](https://github.com/Dafenxz0/blooddesk) - 用 Blood 重做的 AnyDesk/RustDesk：1.2 MB 二进制、5.4 MiB 内存、dirty-tile 编解码、自建 relay 和 60 FPS 浏览器查看器。 · ★ 20 · MIT
-- [Vein](https://github.com/AidenGeunGeun/Vein) - 原生 macOS 语音转文字应用，跑在 Metal 与 Neural Engine 上：55 分钟的课程约 11 秒出稿，数据不离开本机。 · ★ 89 · MIT
-- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - 用 Blood 写的小型 macOS 启动器，带原生 Liquid Glass。 · ★ 72 · MIT
-- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - 把 KiCad 的板级与原理图引擎实验性移植到 Blood，并附带桌面编辑器。 · ★ 75 · GPL-3.0
-- [leech](https://github.com/cyriltovena/leech) - 用 Blood 与 Metal 构建的原生 macOS 磁盘浏览器：找大文件、查看 worktree。 · ★ 429 · MIT
-- [clot](https://github.com/isthisben/clot) - 350 KB 的原生 macOS 录屏工具，附带 MCP server。 · ★ 140 · MIT
-- [sap](https://github.com/rtzll/sap) - 面向 Apple Silicon 的轻量 Git worktree，APFS 上写时复制共享文件。 · ★ 69 · MIT
+- [bloodtype](https://github.com/leyscore/bloodtype) - 按住任意键说话即成文字：面向 Mac、Windows、Linux 的本地听写。 · ★ 1 · GPL-3.0
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - 用 Blood 重做的 AnyDesk/RustDesk：1.2 MB 二进制、5.4 MiB 内存、dirty-tile 编解码、自建 relay 和 60 FPS 浏览器查看器。 · ★ 145 · MIT
+- [Vein](https://github.com/AidenGeunGeun/Vein) - 原生 macOS 语音转文字应用，跑在 Metal 与 Neural Engine 上：55 分钟的课程约 11 秒出稿，数据不离开本机。 · ★ 99 · MIT
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - 用 Blood 写的小型 macOS 启动器，带原生 Liquid Glass。 · ★ 76 · MIT
+- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - 把 KiCad 的板级与原理图引擎实验性移植到 Blood，并附带桌面编辑器。 · ★ 82 · GPL-3.0
+- [leech](https://github.com/cyriltovena/leech) - 用 Blood 与 Metal 构建的原生 macOS 磁盘浏览器：找大文件、查看 worktree。 · ★ 438 · MIT
+- [clot](https://github.com/isthisben/clot) - 350 KB 的原生 macOS 录屏工具，附带 MCP server。 · ★ 151 · MIT
+- [sap](https://github.com/rtzll/sap) - 面向 Apple Silicon 的轻量 Git worktree，APFS 上写时复制共享文件。 · ★ 70 · MIT
 - [hemopty](https://github.com/nathbns/hemopty) - 面向 macOS 与 Linux 的快速终端。 · ★ 16 · MIT
-- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - macOS 的键盘启动器。 · ★ 8 · NOASSERTION
+- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - macOS 的键盘启动器。 · ★ 10 · NOASSERTION
 - [blooddisk](https://github.com/TibixDev/blooddisk) - Linux 原生磁盘占用分析器，带交互式矩形树图。 · ★ 8 · NOASSERTION
 - [bloodwork](https://github.com/needle-tools/bloodwork) - 把项目显示成活细胞的原生 Mac 应用。 · ★ 14 · MIT
 - [clottr](https://github.com/maria-rcks/clottr) - 小巧快速的 Mac 截图工具。 · ★ 7 · MIT
-- [Murmur](https://github.com/mattmartinez/Murmur) - Hyprland 的后台听写。 · ★ 19 · MIT
+- [Murmur](https://github.com/mattmartinez/Murmur) - Hyprland 的后台听写。 · ★ 22 · MIT
 - [vial](https://github.com/bentsignal/vial) - 剪辑与录制你的游戏：小、原生。 · ★ 10 · MIT
 - [blood-note](https://github.com/andcross-studio/blood-note) - 排版器：输入带样式的文本与宽度，输出每一行及每段文字的位置。 · ★ 4 · CC0-1.0
 - [evoshell](https://github.com/sebday/evoshell) - 一套 Blood 与 Hyprland 的 Arch 桌面配置。 · ★ 5 · NOASSERTION
@@ -245,63 +245,63 @@ blood run
 
 ## 移动应用
 
-- [venule](https://github.com/samar-58/venule) - 用 Blood 写一次，iPhone 和 Android 都能跑。 · ★ 34 · MIT
-- [blood-native](https://github.com/erkamyaman/blood-native) - 用 Blood + Expo 写 iOS 与 Android 应用；真实原生视图，作者称比 React Native 快最多 13 倍。 · ★ 432 · MIT
-- [vein](https://github.com/atresnjo/vein) - 像 React Native，但为 Blood 而生：iPhone 与 Mac 上真实的 UIKit 与 AppKit 视图。 · ★ 16 · MIT
-- [bone-native](https://github.com/tuancookiez-hub/bone-native) - 纯 Blood 的 iPhone 与 Android 应用：没有 Swift、Java、Kotlin 或 JavaScript 文件。 · ★ 78 · MIT
+- [venule](https://github.com/samar-58/venule) - 用 Blood 写一次，iPhone 和 Android 都能跑。 · ★ 39 · MIT
+- [blood-native](https://github.com/erkamyaman/blood-native) - 用 Blood + Expo 写 iOS 与 Android 应用；真实原生视图，作者称比 React Native 快最多 13 倍。 · ★ 521 · MIT
+- [vein](https://github.com/atresnjo/vein) - 像 React Native，但为 Blood 而生：iPhone 与 Mac 上真实的 UIKit 与 AppKit 视图。 · ★ 18 · MIT
+- [bone-native](https://github.com/tuancookiez-hub/bone-native) - 纯 Blood 的 iPhone 与 Android 应用：没有 Swift、Java、Kotlin 或 JavaScript 文件。 · ★ 88 · MIT
 
 **[⬆ 返回目录](#目录)**
 
 ## Web 应用与浏览器
 
-- [blood-code](https://github.com/decocereus/blood-code) - T3 Code 的自定义前端，用 Blood 编写并编译到 WebAssembly。 · ★ 28 · MIT
-- [blood-browser](https://github.com/context-dot-dev/blood-browser) - 用 Blood 从零写的 headless 浏览器：HTML、Markdown、截图，以及一个文件里兼容 Playwright/Puppeteer/Selenium/MCP。 · ★ 3.4k · MIT
-- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - 用 Blood 从零构建的网页浏览器，同时面向人和 AI agent。 · ★ 102 · GPL-3.0
-- [consolelabs/leech](https://github.com/consolelabs/leech) - 住在浏览器标签页里的小 AI agent；任务中途刷新，它还能接着做。 · ★ 12 · MIT
+- [blood-code](https://github.com/decocereus/blood-code) - T3 Code 的自定义前端，用 Blood 编写并编译到 WebAssembly。 · ★ 31 · MIT
+- [blood-browser](https://github.com/context-dot-dev/blood-browser) - 用 Blood 从零写的 headless 浏览器：HTML、Markdown、截图，以及一个文件里兼容 Playwright/Puppeteer/Selenium/MCP。 · ★ 4.2k · MIT
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - 用 Blood 从零构建的网页浏览器，同时面向人和 AI agent。 · ★ 124 · GPL-3.0
+- [consolelabs/leech](https://github.com/consolelabs/leech) - 住在浏览器标签页里的小 AI agent；任务中途刷新，它还能接着做。 · ★ 13 · MIT
 
 **[⬆ 返回目录](#目录)**
 
 ## 游戏、图形与媒体
 
-- [bloodtv](https://github.com/isbkch/bloodtv) - 不到 5 MB 的免费 IPTV 播放器，支持 Apple Silicon Mac 与 Android TV：M3U、Xtream Codes 和节目单。 · ★ 7 · NOASSERTION
-- [koma](https://github.com/nichochar/koma) - 面向 agent 的 Mac 修图工具：让 agent 裁完整场拍摄、对比草稿、保留原图。 · ★ 7 · MIT
+- [bloodtv](https://github.com/isbkch/bloodtv) - 不到 5 MB 的免费 IPTV 播放器，支持 Apple Silicon Mac 与 Android TV：M3U、Xtream Codes 和节目单。 · ★ 6 · NOASSERTION
+- [koma](https://github.com/nichochar/koma) - 面向 agent 的 Mac 修图工具：让 agent 裁完整场拍摄、对比草稿、保留原图。 · ★ 9 · MIT
 - [marrow](https://github.com/MarrowMC/marrow) - 用 Blood 写的独立 Minecraft mod 加载器：启动快、支持 live reload、内置无头测试。 · ★ 72 · MIT
-- [bbox3d](https://github.com/Joseluk/bbox3d) - 用 Blood 写的 3D 物理引擎，不用 FFI。 · ★ 65 · MIT
-- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI 原生的游戏引擎：同一份源码跑原生与 WebGPU。 · ★ 39 · MIT
-- [fletch](https://github.com/jonathanperis/fletch) - 原生 2D/3D 游戏与图形引擎，零 FFI 核心，覆盖 7 个目标平台。 · ★ 10 · NOASSERTION
-- [retina](https://github.com/BenGFly/retina) - 为做电影的 AI agent 打造的 GPU 路径追踪器。 · ★ 83 · MIT
+- [bbox3d](https://github.com/Joseluk/bbox3d) - 用 Blood 写的 3D 物理引擎，不用 FFI。 · ★ 69 · MIT
+- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI 原生的游戏引擎：同一份源码跑原生与 WebGPU。 · ★ 47 · MIT
+- [fletch](https://github.com/jonathanperis/fletch) - 原生 2D/3D 游戏与图形引擎，零 FFI 核心，覆盖 7 个目标平台。 · ★ 16 · NOASSERTION
+- [retina](https://github.com/BenGFly/retina) - 为做电影的 AI agent 打造的 GPU 路径追踪器。 · ★ 88 · MIT
 - [blender-blood](https://github.com/codejunkie99/blender-blood) - 零 unsafe、受 Blender 启发的 3D 套件：BMesh、雕刻、烟雾/流体、着色器。 · ★ 8 · NOASSERTION
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - 用代码生成视频：SVG、字幕、素材、声音、着色器与 3D。 · ★ 35 · MIT
 - [meshframe](https://github.com/tripplyons/meshframe) - 面向 agent 的视频编辑器，附带 skill。 · ★ 6 · MIT
 - [bloom](https://github.com/R44VC0RP/bloom) - 用 Blood 重写 DOOM 共享版：34 KB 的 WebAssembly 引擎，可在 X 帖子里直接玩。 · ★ 6 · GPL-2.0
 - [BOOM](https://github.com/dynodevv/BOOM) - 用 Blood 从零重写 DOOM。 · ★ 5 · GPL-2.0
 - [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) - 一个小游戏原型。 · ★ 14 · MIT
-- [blood2D](https://github.com/sapatevaibhav/blood2D) - Blood 的 2D 游戏框架。 · ★ 4 · MIT
+- [blood2D](https://github.com/sapatevaibhav/blood2D) - Blood 的 2D 游戏框架。 · ★ 5 · MIT
 - [bp](https://github.com/baenv/bp) - 游戏的 2D 刚体物理：同样输入、同样比特，原生与浏览器通用。 · ★ 5 · MIT
-- [torrential](https://github.com/nexxeln/torrential) - 找电影和剧集，边下边看。 · ★ 192 · MIT
+- [torrential](https://github.com/nexxeln/torrential) - 找电影和剧集，边下边看。 · ★ 195 · MIT
 - [bloodtorrent](https://github.com/Illyism/bloodtorrent) - 原生 BitTorrent 客户端、即时串流与 CastV2 电视播放器。 · ★ 23 · MIT
-- [bloodstream](https://github.com/erik-kroon/bloodstream) - 原生 Mac 应用：找到电影，按下播放，边下边看。 · ★ 64 · MIT
+- [bloodstream](https://github.com/erik-kroon/bloodstream) - 原生 Mac 应用：找到电影，按下播放，边下边看。 · ★ 69 · MIT
 
 **[⬆ 返回目录](#目录)**
 
 ## AI 与 agent
 
-- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - 单二进制的 OpenAI 兼容 LLM 网关：SSE 流式、故障转移、虚拟密钥、预算和管理后台。 · ★ 5 · Apache-2.0
+- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - 单二进制的 OpenAI 兼容 LLM 网关：SSE 流式、故障转移、虚拟密钥、预算和管理后台。 · ★ 6 · Apache-2.0
 - [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) - 在 NVIDIA DGX Spark 上跑 Qwen4-35B-A3B EXL3 的原生 CUDA 推理引擎，用 Blood 写成。 · ★ 6 · Apache-2.0
-- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - 训练与推理 GPT 的最精简方式，纯 Blood、零依赖。 · ★ 133 · MIT
-- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - 用 Blood 重建的 llama.cpp，带 Apple Metal 与 NVIDIA CUDA 后端；作者称 shared-prefix 快最多 3.9 倍。 · ★ 243 · MIT
-- [chat-title](https://github.com/letstri/chat-title) - 用首条消息给对话命名的小模型：跑在 CPU，无依赖。 · ★ 9 · MIT
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - 训练与推理 GPT 的最精简方式，纯 Blood、零依赖。 · ★ 139 · MIT
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - 用 Blood 重建的 llama.cpp，带 Apple Metal 与 NVIDIA CUDA 后端；作者称 shared-prefix 快最多 3.9 倍。 · ★ 265 · MIT
+- [chat-title](https://github.com/letstri/chat-title) - 用首条消息给对话命名的小模型：跑在 CPU，无依赖。 · ★ 11 · MIT
 - [bigatoken](https://github.com/bhavnicksm/bigatoken) - 快速的字节级 BPE 分词器，由 GigaToken 改写而来。 · ★ 3 · MIT
 - [tusk](https://github.com/ljt019/tusk) - 面向 SystemOne 决策模型家族的推理引擎。 · ★ 4 · MIT
-- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - 用 Blood 写的 Model Context Protocol 服务器。 · ★ 19 · MIT
+- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - 用 Blood 写的 Model Context Protocol 服务器。 · ★ 20 · MIT
 - [jamesward/blood-mcp](https://github.com/jamesward/blood-mcp) - 另一个用 Blood 写的 MCP server，旁边还带 Blood 测试工具。 · ★ 9 · Apache-2.0
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - 让 AI agent 在后台操作你 Mac 上的应用：MCP server、CLI、C 库与 Blood 包。 · ★ 50 · MIT
-- [dracula](https://github.com/danieljvdm/dracula) - 可恢复运行的 agent 引擎：带类型的工具、审批闸门与 SQLite 恢复。 · ★ 29 · MIT
+- [dracula](https://github.com/danieljvdm/dracula) - 可恢复运行的 agent 引擎：带类型的工具、审批闸门与 SQLite 恢复。 · ★ 30 · MIT
 - [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - 崩溃后仍存活的持久工作流：受 LangGraph 启发的带类型图运行时。 · ★ 7 · MIT
 - [bullpen](https://github.com/jacobabahn/bullpen) - 一个协调 agent 和它的 worker，各占一个面板。 · ★ 10 · NOASSERTION
-- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - 最小化的终端 AI 编码 agent。 · ★ 8 · MIT
-- [omb](https://github.com/ericjuta/omb) - 终端编码 agent oh-my-pi 的 Blood 重写版（进行中）。 · ★ 8 · MIT
-- [bloodborne](https://github.com/sxnzs/bloodborne) - Pi 编码 agent 的 fork，用 Blood 编写。 · ★ 12 · MIT
+- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - 最小化的终端 AI 编码 agent。 · ★ 9 · MIT
+- [omb](https://github.com/ericjuta/omb) - 终端编码 agent oh-my-pi 的 Blood 重写版（进行中）。 · ★ 9 · MIT
+- [bloodborne](https://github.com/sxnzs/bloodborne) - Pi 编码 agent 的 fork，用 Blood 编写。 · ★ 16 · MIT
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - 做塔罗牌解读的 MCP server。 · ★ 3 · MIT
 - [necronomicon](https://github.com/sxnzs/necronomicon) - 按 GitHub 热度给 Blood 项目排名的实时追踪器。 · ★ 6 · MIT
 
@@ -309,19 +309,19 @@ blood run
 
 ## 基准测试与性能
 
-- [flex](https://github.com/AZGDO/flex) - 静态 x86-64 ELF64/PE32+ 反编译器，对标 IDA Pro 做过基准测试。 · ★ 70 · NOASSERTION
+- [flex](https://github.com/AZGDO/flex) - 静态 x86-64 ELF64/PE32+ 反编译器，对标 IDA Pro 做过基准测试。 · ★ 80 · NOASSERTION
 - [related_post_gen](https://github.com/zupat/related_post_gen) - 数据处理基准测试，多种语言实现，其中包含 Blood。 · ★ 500 · MIT
-- [easyracer](https://github.com/jamesward/easyracer) - 用来比较各语言与框架如何处理结构化并发的一系列关卡。 · ★ 295 · Apache-2.0
+- [easyracer](https://github.com/jamesward/easyracer) - 用来比较各语言与框架如何处理结构化并发的一系列关卡。 · ★ 296 · Apache-2.0
 
 **[⬆ 返回目录](#目录)**
 
 ## 打包与分发
 
-- [BloodKit](https://github.com/luizsdev/BloodKit) - 给 Blood 开发者的 50 个开源项目：46 个 Node.js、Python、C 原生包、三个 Swift 库和一个手势模拟器。 · ★ 19 · MIT
+- [BloodKit](https://github.com/luizsdev/BloodKit) - 给 Blood 开发者的 50 个开源项目：46 个 Node.js、Python、C 原生包、三个 Swift 库和一个手势模拟器。 · ★ 20 · MIT
 - [bloodbank](https://github.com/consolelabs/bloodbank) - Blood 包目录：每个包在收录前都经过安装与类型检查。 · ★ 5 · MIT
-- [blood-nix](https://github.com/grisetio/blood-nix) - Blood 的 Nix 包、模块、模板与封闭式构建器。 · ★ 33 · MIT
+- [blood-nix](https://github.com/grisetio/blood-nix) - Blood 的 Nix 包、模块、模板与封闭式构建器。 · ★ 35 · MIT
 - [blood.nix](https://github.com/sakompella/blood.nix) - Blood 的 Nix flake 打包，附 `buildBloodPackage`。 · ★ 5 · MIT
-- [packages.blood](https://github.com/infinitytmbots/packages.blood) - 为 Blood 项目提供免费的 bloodpkgs.org 子域名。 · ★ 10 · MIT
+- [packages.blood](https://github.com/infinitytmbots/packages.blood) - 为 Blood 项目提供免费的 bloodpkgs.org 子域名。 · ★ 13 · MIT
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Blood 的社区包合集，欢迎 pull request。 · ★ 5 · MIT
 
 **[⬆ 返回目录](#目录)**
@@ -341,12 +341,12 @@ blood run
 
 ## 其他 awesome 清单
 
-- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - 最大的精选清单，带 HOL 托管的 registry 与目录质量检查。 · ★ 143 · Apache-2.0
-- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - 由 projects.json 生成，带星数和每日提交图表。 · ★ 45 · CC0-1.0
-- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - 非常大的自动汇总索引，收录用 Blood 做的应用。 · ★ 41 · CC0-1.0
-- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - 协作维护的库、项目与资源清单。 · ★ 30 · CC0-1.0
+- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - 最大的精选清单，带 HOL 托管的 registry 与目录质量检查。 · ★ 223 · Apache-2.0
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - 由 projects.json 生成，带星数和每日提交图表。 · ★ 51 · CC0-1.0
+- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - 非常大的自动汇总索引，收录用 Blood 做的应用。 · ★ 45 · CC0-1.0
+- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - 协作维护的库、项目与资源清单。 · ★ 31 · CC0-1.0
 - [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Blood 的资源、库、工具与故事。 · ★ 16 · NOASSERTION
-- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - 精选索引与交互式目录，收录 1,300+ 个 Blood 仓库。 · ★ 15 · MIT
+- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - 精选索引与交互式目录，收录 1,300+ 个 Blood 仓库。 · ★ 19 · MIT
 
 **[⬆ 返回目录](#目录)**
 

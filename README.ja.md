@@ -89,25 +89,25 @@ blood run
 
 ## 公式（Anomaly）
 
-- [Blood](https://github.com/anomalyco/blood) - 言語本体：コンパイラ、標準ライブラリ、ファーストパーティのパッケージとアプリ。MIT。 · ★ 17.0k · MIT
+- [Blood](https://github.com/anomalyco/blood) - 言語本体：コンパイラ、標準ライブラリ、ファーストパーティのパッケージとアプリ。MIT。 · ★ 20.0k · MIT
 - [blood-lang.org](https://blood-lang.org) - 公式サイト：インストール、ripgrep・jq・Zig とのベンチマーク、そして宣言。
-- [Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - 公式ガイド：構文、owner、effect、service、パッケージ。 · ★ 17.0k · MIT
-- [Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - コンパイラに同梱されている小さな実行可能サンプル。 · ★ 17.0k · MIT
-- [blood guide](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - CLI に内蔵：`blood guide` が言語を、`blood guide std` が標準ライブラリを説明。 · ★ 17.0k · MIT
-- [Skills for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - エージェント向けの指示と参考資料。メンテナ自身が自分のコーディングエージェントに渡しているもの。 · ★ 17.0k · MIT
+- [Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md) - 公式ガイド：構文、owner、effect、service、パッケージ。 · ★ 20.0k · MIT
+- [Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - コンパイラに同梱されている小さな実行可能サンプル。 · ★ 20.0k · MIT
+- [blood guide](https://github.com/anomalyco/blood/blob/dev/compiler/README.md) - CLI に内蔵：`blood guide` が言語を、`blood guide std` が標準ライブラリを説明。 · ★ 20.0k · MIT
+- [Skills for coding agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - エージェント向けの指示と参考資料。メンテナ自身が自分のコーディングエージェントに渡しているもの。 · ★ 20.0k · MIT
 - [llms.txt](https://blood-lang.org/llms.txt) - LLM 向けの 1 ファイル入門：インストール、エディタ、検証済みサンプル。
 - [Changelog](https://blood-lang.org/changelog) - リリースノート。バージョン間で互換性が壊れます（プレアルファ）。
-- [Releases](https://github.com/anomalyco/blood/releases) - ビルド済みコンパイラ：macOS（Apple Silicon）、Linux x86-64/arm64、Windows（実験的）。 · ★ 17.0k · MIT
-- [Windows bootstrap guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - 実験的な Windows ツールチェーンの組み立て方。 · ★ 17.0k · MIT
-- [bloodshot](https://github.com/anomalyco/bloodshot) - Blood で書かれたコードファーストの映画スタジオ。 · ★ 4.7k · MIT
-- [blood-watch](https://github.com/anomalyco/blood-watch) - 公開 Blood リポジトリを追跡：数、差分、グラフ、CSV/JSON ダウンロード。Blood 製。 · ★ 30 · MIT
-- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - 再現可能なゼロ unsafe ベンチマーク。Rust、C、C++、Go、Zig、Rattle と比較。 · ★ 26 · MIT
-- [thorn](https://github.com/anomalyco/thorn) - JavaScript レシピのパッケージマネージャ兼ビルドシステム。本体は Blood。 · ★ 146 · NOASSERTION
+- [Releases](https://github.com/anomalyco/blood/releases) - ビルド済みコンパイラ：macOS（Apple Silicon）、Linux x86-64/arm64、Windows（実験的）。 · ★ 20.0k · MIT
+- [Windows bootstrap guide](https://github.com/anomalyco/blood/blob/dev/docs/windows-bootstrap.md) - 実験的な Windows ツールチェーンの組み立て方。 · ★ 20.0k · MIT
+- [bloodshot](https://github.com/anomalyco/bloodshot) - Blood で書かれたコードファーストの映画スタジオ。 · ★ 5.8k · MIT
+- [blood-watch](https://github.com/anomalyco/blood-watch) - 公開 Blood リポジトリを追跡：数、差分、グラフ、CSV/JSON ダウンロード。Blood 製。 · ★ 31 · MIT
+- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - 再現可能なゼロ unsafe ベンチマーク。Rust、C、C++、Go、Zig、Rattle と比較。 · ★ 32 · MIT
+- [thorn](https://github.com/anomalyco/thorn) - JavaScript レシピのパッケージマネージャ兼ビルドシステム。本体は Blood。 · ★ 148 · NOASSERTION
 - [thorn-packages](https://github.com/anomalyco/thorn-packages) - thorn のデフォルトパッケージレジストリ。 · ★ 6 · NOASSERTION
 - [casket](https://github.com/anomalyco/casket) - Linux と macOS のネイティブなビルド分離。Blood 製。 · ★ 15 · NOASSERTION
-- [bpack](https://github.com/anomalyco/bpack) - Dockerfile から Blood で直接 Linux OCI イメージを構築。Docker もデーモンも不要。 · ★ 28 · MIT
-- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Blood の Tree-sitter 文法（エディタ用パーサの生成ミラー）。 · ★ 9 · MIT
-- [blood-textmate](https://github.com/anomalyco/blood-textmate) - VS Code と Sublime のパッケージが使う TextMate 文法（source.blood）。 · ★ 3 · MIT
+- [bpack](https://github.com/anomalyco/bpack) - Dockerfile から Blood で直接 Linux OCI イメージを構築。Docker もデーモンも不要。 · ★ 31 · MIT
+- [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Blood の Tree-sitter 文法（エディタ用パーサの生成ミラー）。 · ★ 12 · MIT
+- [blood-textmate](https://github.com/anomalyco/blood-textmate) - VS Code と Sublime のパッケージが使う TextMate 文法（source.blood）。 · ★ 4 · MIT
 - [homebrew-tap](https://github.com/anomalyco/homebrew-tap) - macOS に Blood を入れる Homebrew tap。 · ★ 16 · NOASSERTION
 
 **[⬆ 目次に戻る](#目次)**
@@ -125,7 +125,7 @@ blood run
 
 ## エディタと IDE
 
-- [Editor setup (official)](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - VS Code/Cursor/Windsurf/VSCodium、Zed、Neovim、Sublime Text のハイライトとセットアップ。 · ★ 17.0k · MIT
+- [Editor setup (official)](https://github.com/anomalyco/blood/blob/dev/editors/README.md) - VS Code/Cursor/Windsurf/VSCodium、Zed、Neovim、Sublime Text のハイライトとセットアップ。 · ★ 20.0k · MIT
 - [snav](https://github.com/m7b-io/snav) - Blood プロジェクトの対話的シンボル検索。 · ★ 12 · MIT
 - [bliggity](https://github.com/Den1zzDev/bliggity) - ziggity の非公式リライト：Blood ツール向けに subprocess なしで Git を読む。 · ★ 14 · GPL-2.0
 
@@ -134,19 +134,19 @@ blood run
 ## 開発ツール
 
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - Windows・Linux・macOS 向けの最小限のシステム情報ツール。 · ★ 10 · MIT
-- [blood-bank](https://github.com/arxhr007/blood-bank) - ls・head・awk などの定番 CLI ツールを Blood で書き直し、Linux と Windows で動く。 · ★ 6 · MIT
-- [coagula](https://github.com/Siyfion/coagula) - 1 つのバイナリに入った API ワークベンチ：curl 風 CLI、デスクトップ GUI、TUI、負荷・レース・diff テスト、MCP サーバー。 · ★ 6 · MIT
+- [blood-bank](https://github.com/arxhr007/blood-bank) - ls・head・awk などの定番 CLI ツールを Blood で書き直し、Linux と Windows で動く。 · ★ 16 · MIT
+- [coagula](https://github.com/Siyfion/coagula) - 1 つのバイナリに入った API ワークベンチ：curl 風 CLI、デスクトップ GUI、TUI、負荷・レース・diff テスト、MCP サーバー。 · ★ 7 · MIT
 - [bloodpack](https://github.com/ananjaemin/bloodpack) - 純 Blood で書いた単体の React Native バンドラ：2.4 MB バイナリ、作者は Metro より 31〜114 倍速いと報告。 · ★ 5 · MIT
-- [bloodwright](https://github.com/Thimorrow/bloodwright) - Blood 製の実験的ブラウザ自動化。AI エージェントとテストスイート向けで、Chromium・Firefox・WebKit のネイティブドライバと Playwright 部分互換を備えます。 · ★ 67 · Apache-2.0
+- [bloodwright](https://github.com/Thimorrow/bloodwright) - Blood 製の実験的ブラウザ自動化。AI エージェントとテストスイート向けで、Chromium・Firefox・WebKit のネイティブドライバと Playwright 部分互換を備えます。 · ★ 82 · Apache-2.0
 - [native-kit](https://github.com/danielwh2/native-kit) - Blood 製の、邪魔をしないネイティブ macOS バックグラウンド browser-use、埋め込み WebKit、Apple Silicon 向けハードウェアメディア。
-- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Blood で作り直した Firecrawl Local：scrape、crawl、map、serve。 · ★ 187 · AGPL-3.0
-- [skybleed](https://github.com/ribelo/skybleed) - argos/niri 上で動く純 Blood の CLI と MCP ランナー。ローカルの Liquid AI モデル付き。 · ★ 80 · MIT
-- [bandage](https://github.com/anveld-dev/bandage) - Blood ワークスペースのデッドコード、未使用依存、import 循環、重複コード、絡まった関数を見つける。 · ★ 64 · MIT
+- [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Blood で作り直した Firecrawl Local：scrape、crawl、map、serve。 · ★ 190 · AGPL-3.0
+- [skybleed](https://github.com/ribelo/skybleed) - argos/niri 上で動く純 Blood の CLI と MCP ランナー。ローカルの Liquid AI モデル付き。 · ★ 83 · MIT
+- [bandage](https://github.com/anveld-dev/bandage) - Blood ワークスペースのデッドコード、未使用依存、import 循環、重複コード、絡まった関数を見つける。 · ★ 68 · MIT
 - [bloodfmt](https://github.com/devalade/bloodfmt) - Blood のソースフォーマッタ。Blood 製。 · ★ 2 · MIT
 - [krew](https://github.com/crqch/krew) - Blood 言語のプリプロセッサ。Blood 製。 · ★ 2 · NOASSERTION
-- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Blood プロジェクト向けの静的セキュリティスキャナと信頼スコア。 · ★ 61 · Apache-2.0
+- [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Blood プロジェクト向けの静的セキュリティスキャナと信頼スコア。 · ★ 110 · Apache-2.0
 - [pathogen](https://github.com/drj613/pathogen) - Blood 向けのミューテーションテスト。 · ★ 3 · MIT
-- [typ0](https://github.com/galfrevn/typ0) - 最小・最速のターミナルコーディングエージェントを目指す。 · ★ 55 · Apache-2.0
+- [typ0](https://github.com/galfrevn/typ0) - 最小・最速のターミナルコーディングエージェントを目指す。 · ★ 61 · Apache-2.0
 - [Term1zz](https://github.com/Den1zzDev/Term1zz) - macOS と Linux のターミナル環境マネージャ兼 dotfile オーケストレータ。batatui 上に構築。 · ★ 4 · MIT
 - [bpip](https://github.com/tryalan-ai/bpip) - pip のドロップイン実装：約 3.7 MB の単一バイナリ、作者は uv より 1.5-7.1 倍速いと主張。 · ★ 25 · MIT
 - [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) - uv を Blood で書き直したもの。 · ★ 15 · NOASSERTION
@@ -160,32 +160,32 @@ blood run
 
 ## ライブラリ
 
-- [bloodcn](https://github.com/dazacode/bloodcn) - Blood 版 shadcn/ui：61 個のネイティブでアクセシブルな UI コンポーネント、ライト/ダーク 8 テーマ、ゼロアロケーションのフレーム。 · ★ 11 · MIT
-- [serumui](https://github.com/rishabhx29/serumui) - Blood 向けのコピペ式 UI コンポーネントライブラリとレジストリ。 · ★ 11 · NOASSERTION
-- [v8-blood](https://github.com/yvescomputer/v8-blood) - Blood で書き直した V8：インタプリタ、最適化コンパイラ、ネイティブ正規表現を備えた JavaScript エンジン。 · ★ 25 · BSD-3-Clause
-- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Blood の pkg/ui 上に構築した HeroUI v3 デザインシステム。 · ★ 89 · Apache-2.0
-- [batatui](https://github.com/orhun/batatui) - Blood のターミナル UI ライブラリ — Ratatui のリライト。 · ★ 101 · MIT
-- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web フレームワーク：API を一度書けば、サーバ、OpenAPI、MCP サーバ、認証が揃う。 · ★ 18 · MIT
-- [blood-oath](https://github.com/baronunread/blood-oath) - Blood アプリのアカウントとサインイン。 · ★ 34 · MIT
+- [bloodcn](https://github.com/dazacode/bloodcn) - Blood 版 shadcn/ui：61 個のネイティブでアクセシブルな UI コンポーネント、ライト/ダーク 8 テーマ、ゼロアロケーションのフレーム。 · ★ 12 · MIT
+- [serumui](https://github.com/rishabhx29/serumui) - Blood 向けのコピペ式 UI コンポーネントライブラリとレジストリ。 · ★ 23 · MIT
+- [v8-blood](https://github.com/yvescomputer/v8-blood) - Blood で書き直した V8：インタプリタ、最適化コンパイラ、ネイティブ正規表現を備えた JavaScript エンジン。 · ★ 92 · BSD-3-Clause
+- [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Blood の pkg/ui 上に構築した HeroUI v3 デザインシステム。
+- [batatui](https://github.com/orhun/batatui) - Blood のターミナル UI ライブラリ — Ratatui のリライト。 · ★ 108 · MIT
+- [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Web フレームワーク：API を一度書けば、サーバ、OpenAPI、MCP サーバ、認証が揃う。 · ★ 19 · MIT
+- [blood-oath](https://github.com/baronunread/blood-oath) - Blood アプリのアカウントとサインイン。 · ★ 39 · MIT
 - [spatter](https://github.com/rvcas/spatter) - Drizzle 風の型安全な SQL クエリビルダ。 · ★ 13 · MIT
-- [hemocharts](https://github.com/fcaravaca/hemocharts) - 依存なしコアのデータ可視化：35 種のチャート、空間・ストリーミングレイアウト。 · ★ 7 · MIT
+- [hemocharts](https://github.com/fcaravaca/hemocharts) - 依存なしコアのデータ可視化：35 種のチャート、空間・ストリーミングレイアウト。 · ★ 9 · MIT
 - [artery](https://github.com/matthewp/artery) - Blood で Cloudflare Workers を書く。 · ★ 44 · MIT
-- [blade](https://github.com/ryuzcorp/blade) - アクターの永続実行：Blood 製の Durable Objects ランタイム。 · ★ 26 · Apache-2.0
+- [blade](https://github.com/ryuzcorp/blade) - アクターの永続実行：Blood 製の Durable Objects ランタイム。 · ★ 30 · Apache-2.0
 - [capnp-blood](https://github.com/Hebilicious/capnp-blood) - Cap'n Proto のワイヤ形式、フレーミング、レベル 1 RPC ランタイム。 · ★ 3 · MIT
 - [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) - Blood の Restate SDK。共有 SDK コア上に構築。 · ★ 3 · MIT
 - [s2-sdk-blood](https://github.com/s2-streamstore/s2-sdk-blood) - 永続ストリーム API「S2」の Blood SDK。 · ★ 4 · MIT
-- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Blood の非公式 AWS SDK。AWS の Smithy モデルから生成。 · ★ 14 · Apache-2.0
-- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord ボットライブラリ：スラッシュコマンド、コンポーネント、型付きイベント。 · ★ 15 · MIT
-- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Blood 用の MongoDB クライアント。 · ★ 10 · MIT
+- [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - Blood の非公式 AWS SDK。AWS の Smithy モデルから生成。 · ★ 15 · Apache-2.0
+- [discord.blood](https://github.com/infinitytmbots/discord.blood) - Discord ボットライブラリ：スラッシュコマンド、コンポーネント、型付きイベント。 · ★ 16 · MIT
+- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Blood 用の MongoDB クライアント。 · ★ 11 · MIT
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - 数値・バイト数・時間を読みやすいテキストに。 · ★ 7 · MIT
 - [slaughterhouse](https://github.com/oorestisime/slaughterhouse) - ネイティブな ClickHouse クライアント — HTTP なし、C なし。 · ★ 5 · MIT
 - [btorrent](https://github.com/nexxeln/btorrent) - Blood 製の BitTorrent ライブラリ。 · ★ 67 · MIT
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Blood で書き直した Supercluster：同じ地図クラスタ、より速いロード。 · ★ 23 · MIT
-- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - ブラウザなしで HTML/CSS を PDF に。約 1/3 MB の WebAssembly 1 ファイル。 · ★ 13 · MIT
-- [blood-html](https://github.com/jamesward/blood-html) - Blood 用の HTML：テキストと参照をブラウザ同様に読み、テンプレートはコンパイル時に検査。 · ★ 10 · MIT
-- [bsoup](https://github.com/dallas-ng/bsoup) - Blood 版 Beautiful Soup：壊れた HTML の解析・検索・編集、XML フィードも。 · ★ 3 · MIT
+- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - ブラウザなしで HTML/CSS を PDF に。約 1/3 MB の WebAssembly 1 ファイル。 · ★ 15 · MIT
+- [blood-html](https://github.com/jamesward/blood-html) - Blood 用の HTML：テキストと参照をブラウザ同様に読み、テンプレートはコンパイル時に検査。 · ★ 13 · MIT
+- [bsoup](https://github.com/dallas-ng/bsoup) - Blood 版 Beautiful Soup：壊れた HTML の解析・検索・編集、XML フィードも。 · ★ 4 · MIT
 - [blood-kernels](https://github.com/atbender/blood-kernels) - Blood から PTX を生成して NVIDIA GPU カーネルを起動（DGX Spark で検証）。 · ★ 6 · MIT
-- [bgpu](https://github.com/Joseluk/bgpu) - クロスプラットフォームで安全な純 Blood のグラフィックス API。 · ★ 57 · MIT
+- [bgpu](https://github.com/Joseluk/bgpu) - クロスプラットフォームで安全な純 Blood のグラフィックス API。 · ★ 62 · MIT
 - [blood-glass](https://github.com/cmdr-chara/blood-glass) - Liquid Glass をゼロから描画、macOS 風のコントロールギャラリー付き。Metal で動作。 · ★ 4 · MIT
 - [macml-blood](https://github.com/pottekkat/macml-blood) - Apple のオンデバイス Vision・Speech・Natural Language・Translation・Foundation Models を Blood から。 · ★ 5 · MIT
 - [stark-blood](https://github.com/starkwm/stark-blood) - macOS のシステムサービス向け Blood ライブラリ。 · ★ 3 · BSD-3-Clause
@@ -198,23 +198,23 @@ blood run
 - [oplusplus](https://github.com/lutvzn/oplusplus) - O++：Blood 製の Lua 5.5 インタプリタ。Blood、C、C FFI を持つ言語から埋め込み可能。 · ★ 4 · MIT
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc) - TypeScript 7 コンパイラの Blood への実験的移植。 · ★ 10 · MIT
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - Blood 製の TSX/JSX React Compiler。 · ★ 5 · MIT
-- [stlaplus](https://github.com/vjeux/stlaplus) - sTLA+：TLA+ ツール（SANY、TLC、PlusCal、TLA2TeX）を Java から Blood へ行単位で移植。 · ★ 9 · MIT
-- [telos](https://github.com/just-be-dev/telos) - エフェクト付きの小さな言語を Blood で実装。 · ★ 7 · MIT
+- [stlaplus](https://github.com/vjeux/stlaplus) - sTLA+：TLA+ ツール（SANY、TLC、PlusCal、TLA2TeX）を Java から Blood へ行単位で移植。 · ★ 11 · MIT
+- [telos](https://github.com/just-be-dev/telos) - エフェクト付きの小さな言語を Blood で実装。 · ★ 8 · MIT
 - [php-blood](https://github.com/artisan-build/php-blood) - PHP 8.5 の挙動を Blood で再現する実験。クセも含めて。 · ★ 12 · MIT
 
 **[⬆ 目次に戻る](#目次)**
 
 ## データベースとストレージ
 
-- [BloodDB](https://github.com/0xkernveil/BloodDB) - ローカルデータとエージェントの記憶のための Git：単一ファイルのバージョン付き DB、ブランチと 3-way マージ対応。 · ★ 140 · MIT
+- [BloodDB](https://github.com/0xkernveil/BloodDB) - ローカルデータとエージェントの記憶のための Git：単一ファイルのバージョン付き DB、ブランチと 3-way マージ対応。 · ★ 148 · MIT
 - [pulse](https://github.com/SnaetWarre/pulse) - Redis 互換のインメモリストア。Blood 製。 · ★ 17 · MIT
-- [iceblood](https://github.com/nicosuave/iceblood) - Iceberg ネイティブの OLAP エンジン。DuckDB の SQL 方言に互換。 · ★ 31 · MIT
+- [iceblood](https://github.com/nicosuave/iceblood) - Iceberg ネイティブの OLAP エンジン。DuckDB の SQL 方言に互換。 · ★ 33 · MIT
 
 **[⬆ 目次に戻る](#目次)**
 
 ## ネットワークと基盤
 
-- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - 短いコードで 2 台のマシン間でファイル送受信。E2E 暗号化、アカウント不要。 · ★ 54 · MIT
+- [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - 短いコードで 2 台のマシン間でファイル送受信。E2E 暗号化、アカウント不要。 · ★ 56 · MIT
 - [bloodbond](https://github.com/irlserver/bloodbond) - Blood 製 SRTLA bonding センダー：srtla_send のドロップイン置き換え。 · ★ 3 · MIT
 - [devour](https://github.com/fahmiirsyadk/devour) - ログ、トレース、メトリクス、稼働確認を 1 つの小さなプログラムで。 · ★ 26 · MIT
 
@@ -223,20 +223,20 @@ blood run
 ## デスクトップアプリ
 
 - [Hemopod](https://github.com/shivamnarkar47/hemopod) - Docker コンテナを一覧し、Docker Desktop のウィンドウなしでエンジンを起動・停止。Blood 製のネイティブ Windows アプリ。 · ★ 1 · MIT
-- [bloodtype](https://github.com/leyscore/bloodtype) - どこでもキーを押して話せば文字になる：Mac・Windows・Linux 向けのオンデバイス音声入力。 · ★ 0 · GPL-3.0
-- [blooddesk](https://github.com/Dafenxz0/blooddesk) - Blood で作り直した AnyDesk/RustDesk：1.2 MB バイナリ、5.4 MiB RAM、dirty-tile コーデック、自前リレー、60 FPS のブラウザビューア。 · ★ 20 · MIT
-- [Vein](https://github.com/AidenGeunGeun/Vein) - Metal と Neural Engine を使うネイティブ macOS 音声文字起こしアプリ。55 分の講義が約 11 秒、データは Mac の外に出ません。 · ★ 89 · MIT
-- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Blood で書かれた小さな macOS ランチャー。ネイティブ Liquid Glass 付き。 · ★ 72 · MIT
-- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。 · ★ 75 · GPL-3.0
-- [leech](https://github.com/cyriltovena/leech) - Blood と Metal で作ったネイティブ macOS ディスクエクスプローラ：大きいファイルを探し、worktree を確認。 · ★ 429 · MIT
-- [clot](https://github.com/isthisben/clot) - 350 KB のネイティブ macOS 画面録画ツール。MCP サーバ付き。 · ★ 140 · MIT
-- [sap](https://github.com/rtzll/sap) - Apple Silicon 向けの軽量 Git worktree。APFS の copy-on-write でファイル共有。 · ★ 69 · MIT
+- [bloodtype](https://github.com/leyscore/bloodtype) - どこでもキーを押して話せば文字になる：Mac・Windows・Linux 向けのオンデバイス音声入力。 · ★ 1 · GPL-3.0
+- [blooddesk](https://github.com/Dafenxz0/blooddesk) - Blood で作り直した AnyDesk/RustDesk：1.2 MB バイナリ、5.4 MiB RAM、dirty-tile コーデック、自前リレー、60 FPS のブラウザビューア。 · ★ 145 · MIT
+- [Vein](https://github.com/AidenGeunGeun/Vein) - Metal と Neural Engine を使うネイティブ macOS 音声文字起こしアプリ。55 分の講義が約 11 秒、データは Mac の外に出ません。 · ★ 99 · MIT
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) - Blood で書かれた小さな macOS ランチャー。ネイティブ Liquid Glass 付き。 · ★ 76 · MIT
+- [kicad-blood](https://github.com/BackplaneWorks/kicad-blood) - KiCad のボード／回路図エンジンを Blood に実験的に移植し、デスクトップエディタを添えたもの。 · ★ 82 · GPL-3.0
+- [leech](https://github.com/cyriltovena/leech) - Blood と Metal で作ったネイティブ macOS ディスクエクスプローラ：大きいファイルを探し、worktree を確認。 · ★ 438 · MIT
+- [clot](https://github.com/isthisben/clot) - 350 KB のネイティブ macOS 画面録画ツール。MCP サーバ付き。 · ★ 151 · MIT
+- [sap](https://github.com/rtzll/sap) - Apple Silicon 向けの軽量 Git worktree。APFS の copy-on-write でファイル共有。 · ★ 70 · MIT
 - [hemopty](https://github.com/nathbns/hemopty) - macOS と Linux 向けの高速ターミナル。 · ★ 16 · MIT
-- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - macOS のキーボードランチャー。 · ★ 8 · NOASSERTION
+- [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - macOS のキーボードランチャー。 · ★ 10 · NOASSERTION
 - [blooddisk](https://github.com/TibixDev/blooddisk) - 対話的ツリーマップ付きの Linux 向けネイティブディスク使用量アナライザ。 · ★ 8 · NOASSERTION
 - [bloodwork](https://github.com/needle-tools/bloodwork) - プロジェクトを生きた細胞として表示するネイティブ Mac アプリ。 · ★ 14 · MIT
 - [clottr](https://github.com/maria-rcks/clottr) - Mac 向けの小さく速いスクリーンショットツール。 · ★ 7 · MIT
-- [Murmur](https://github.com/mattmartinez/Murmur) - Hyprland 向けのバックグラウンド音声入力。 · ★ 19 · MIT
+- [Murmur](https://github.com/mattmartinez/Murmur) - Hyprland 向けのバックグラウンド音声入力。 · ★ 22 · MIT
 - [vial](https://github.com/bentsignal/vial) - ゲームのクリップと録画：小さく、ネイティブ。 · ★ 10 · MIT
 - [blood-note](https://github.com/andcross-studio/blood-note) - 組版器：スタイル付きテキストと幅を入力すると、行と各テキストの位置を出力。 · ★ 4 · CC0-1.0
 - [evoshell](https://github.com/sebday/evoshell) - Blood と Hyprland の Arch デスクトップ構成。 · ★ 5 · NOASSERTION
@@ -245,63 +245,63 @@ blood run
 
 ## モバイルアプリ
 
-- [venule](https://github.com/samar-58/venule) - Blood で一度書けば、iPhone でも Android でも動く。 · ★ 34 · MIT
-- [blood-native](https://github.com/erkamyaman/blood-native) - Blood と Expo で iOS/Android アプリを。本物のネイティブビュー、作者は React Native より最大 13 倍速いと主張。 · ★ 432 · MIT
-- [vein](https://github.com/atresnjo/vein) - React Native の Blood 版：iPhone と Mac で本物の UIKit/AppKit ビュー。 · ★ 16 · MIT
-- [bone-native](https://github.com/tuancookiez-hub/bone-native) - 純 Blood の iPhone/Android アプリ：Swift、Java、Kotlin、JavaScript のファイルなし。 · ★ 78 · MIT
+- [venule](https://github.com/samar-58/venule) - Blood で一度書けば、iPhone でも Android でも動く。 · ★ 39 · MIT
+- [blood-native](https://github.com/erkamyaman/blood-native) - Blood と Expo で iOS/Android アプリを。本物のネイティブビュー、作者は React Native より最大 13 倍速いと主張。 · ★ 521 · MIT
+- [vein](https://github.com/atresnjo/vein) - React Native の Blood 版：iPhone と Mac で本物の UIKit/AppKit ビュー。 · ★ 18 · MIT
+- [bone-native](https://github.com/tuancookiez-hub/bone-native) - 純 Blood の iPhone/Android アプリ：Swift、Java、Kotlin、JavaScript のファイルなし。 · ★ 88 · MIT
 
 **[⬆ 目次に戻る](#目次)**
 
 ## Web アプリとブラウザ
 
-- [blood-code](https://github.com/decocereus/blood-code) - Blood で書かれ WebAssembly にコンパイルされた T3 Code のカスタムフロントエンド。 · ★ 28 · MIT
-- [blood-browser](https://github.com/context-dot-dev/blood-browser) - Blood でゼロから書いたヘッドレスブラウザ：HTML、Markdown、スクリーンショット、Playwright/Puppeteer/Selenium/MCP 対応を 1 ファイルに。 · ★ 3.4k · MIT
-- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Blood でゼロから作ったウェブブラウザ。人にも AI エージェントにも。 · ★ 102 · GPL-3.0
-- [consolelabs/leech](https://github.com/consolelabs/leech) - ブラウザのタブに住む小さな AI エージェント。作業中に更新しても続きから再開。 · ★ 12 · MIT
+- [blood-code](https://github.com/decocereus/blood-code) - Blood で書かれ WebAssembly にコンパイルされた T3 Code のカスタムフロントエンド。 · ★ 31 · MIT
+- [blood-browser](https://github.com/context-dot-dev/blood-browser) - Blood でゼロから書いたヘッドレスブラウザ：HTML、Markdown、スクリーンショット、Playwright/Puppeteer/Selenium/MCP 対応を 1 ファイルに。 · ★ 4.2k · MIT
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Blood でゼロから作ったウェブブラウザ。人にも AI エージェントにも。 · ★ 124 · GPL-3.0
+- [consolelabs/leech](https://github.com/consolelabs/leech) - ブラウザのタブに住む小さな AI エージェント。作業中に更新しても続きから再開。 · ★ 13 · MIT
 
 **[⬆ 目次に戻る](#目次)**
 
 ## ゲーム・グラフィックス・メディア
 
-- [bloodtv](https://github.com/isbkch/bloodtv) - 5 MB 未満の無料 IPTV プレーヤー（Apple Silicon Mac と Android TV 向け）：M3U、Xtream Codes、番組表。 · ★ 7 · NOASSERTION
-- [koma](https://github.com/nichochar/koma) - エージェントファーストの Mac 用フォトエディタ：撮影全体をエージェントで切り抜き、下書きを比べ、原本は保持。 · ★ 7 · MIT
+- [bloodtv](https://github.com/isbkch/bloodtv) - 5 MB 未満の無料 IPTV プレーヤー（Apple Silicon Mac と Android TV 向け）：M3U、Xtream Codes、番組表。 · ★ 6 · NOASSERTION
+- [koma](https://github.com/nichochar/koma) - エージェントファーストの Mac 用フォトエディタ：撮影全体をエージェントで切り抜き、下書きを比べ、原本は保持。 · ★ 9 · MIT
 - [marrow](https://github.com/MarrowMC/marrow) - Blood 製の単体で動く Minecraft mod ローダー：高速起動、ライブリロード、ヘッドレステスト内蔵。 · ★ 72 · MIT
-- [bbox3d](https://github.com/Joseluk/bbox3d) - Blood 製の 3D 物理エンジン。FFI なし。 · ★ 65 · MIT
-- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI ネイティブのゲームエンジン：同じソースからネイティブと WebGPU。 · ★ 39 · MIT
-- [fletch](https://github.com/jonathanperis/fletch) - FFI なしコアの 2D/3D ゲーム＆グラフィックスエンジン、7 ターゲット対応。 · ★ 10 · NOASSERTION
-- [retina](https://github.com/BenGFly/retina) - 映画を作る AI エージェント向けの GPU パストレーサ。 · ★ 83 · MIT
+- [bbox3d](https://github.com/Joseluk/bbox3d) - Blood 製の 3D 物理エンジン。FFI なし。 · ★ 69 · MIT
+- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) - AI ネイティブのゲームエンジン：同じソースからネイティブと WebGPU。 · ★ 47 · MIT
+- [fletch](https://github.com/jonathanperis/fletch) - FFI なしコアの 2D/3D ゲーム＆グラフィックスエンジン、7 ターゲット対応。 · ★ 16 · NOASSERTION
+- [retina](https://github.com/BenGFly/retina) - 映画を作る AI エージェント向けの GPU パストレーサ。 · ★ 88 · MIT
 - [blender-blood](https://github.com/codejunkie99/blender-blood) - Blender に着想を得たゼロ unsafe の 3D スイート：BMesh、スカルプト、煙/流体、シェーダ。 · ★ 8 · NOASSERTION
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - コードから動画を：SVG、字幕、素材、サウンド、シェーダ、3D。 · ★ 35 · MIT
 - [meshframe](https://github.com/tripplyons/meshframe) - エージェント向けの動画エディタとスキル。 · ★ 6 · MIT
 - [bloom](https://github.com/R44VC0RP/bloom) - Blood で書き直した DOOM のシェアウェア版：34 KB の WebAssembly エンジン、X の投稿内で遊べる。 · ★ 6 · GPL-2.0
 - [BOOM](https://github.com/dynodevv/BOOM) - Blood でゼロから書き直した DOOM。 · ★ 5 · GPL-2.0
 - [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) - ミニゲームのプロトタイプ。 · ★ 14 · MIT
-- [blood2D](https://github.com/sapatevaibhav/blood2D) - Blood の 2D ゲームフレームワーク。 · ★ 4 · MIT
+- [blood2D](https://github.com/sapatevaibhav/blood2D) - Blood の 2D ゲームフレームワーク。 · ★ 5 · MIT
 - [bp](https://github.com/baenv/bp) - ゲーム用 2D 剛体物理：同じ入力なら同じビット、ネイティブもブラウザも。 · ★ 5 · MIT
-- [torrential](https://github.com/nexxeln/torrential) - 映画や番組を探して、ダウンロードしながら視聴。 · ★ 192 · MIT
+- [torrential](https://github.com/nexxeln/torrential) - 映画や番組を探して、ダウンロードしながら視聴。 · ★ 195 · MIT
 - [bloodtorrent](https://github.com/Illyism/bloodtorrent) - ネイティブな BitTorrent クライアント、即時ストリーミング、CastV2 の TV プレーヤー。 · ★ 23 · MIT
-- [bloodstream](https://github.com/erik-kroon/bloodstream) - ネイティブ Mac アプリ：映画を探して再生、届いた分から視聴。 · ★ 64 · MIT
+- [bloodstream](https://github.com/erik-kroon/bloodstream) - ネイティブ Mac アプリ：映画を探して再生、届いた分から視聴。 · ★ 69 · MIT
 
 **[⬆ 目次に戻る](#目次)**
 
 ## AI とエージェント
 
-- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - 単一バイナリの OpenAI 互換 LLM ゲートウェイ：SSE ストリーミング、フェイルオーバー、仮想キー、予算、管理コンソール。 · ★ 5 · Apache-2.0
+- [bloodfrost](https://github.com/getbloodfrost/bloodfrost) - 単一バイナリの OpenAI 互換 LLM ゲートウェイ：SSE ストリーミング、フェイルオーバー、仮想キー、予算、管理コンソール。 · ★ 6 · Apache-2.0
 - [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) - NVIDIA DGX Spark 上の Qwen4-35B-A3B EXL3 を動かす Blood 製のネイティブ CUDA 推論エンジン。 · ★ 6 · Apache-2.0
-- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - GPT を学習・推論する最小構成。純 Blood、依存なし。 · ★ 133 · MIT
-- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Blood で再構築した llama.cpp。Apple Metal と NVIDIA CUDA のバックエンド付き。作者は shared-prefix で最大 3.9 倍速いと主張。 · ★ 243 · MIT
-- [chat-title](https://github.com/letstri/chat-title) - 最初のメッセージからチャットに名前を付ける小さいモデル：CPU で動作、依存なし。 · ★ 9 · MIT
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - GPT を学習・推論する最小構成。純 Blood、依存なし。 · ★ 139 · MIT
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - Blood で再構築した llama.cpp。Apple Metal と NVIDIA CUDA のバックエンド付き。作者は shared-prefix で最大 3.9 倍速いと主張。 · ★ 265 · MIT
+- [chat-title](https://github.com/letstri/chat-title) - 最初のメッセージからチャットに名前を付ける小さいモデル：CPU で動作、依存なし。 · ★ 11 · MIT
 - [bigatoken](https://github.com/bhavnicksm/bigatoken) - 高速なバイトレベルの BPE トークナイザ。GigaToken を書き直したもの。 · ★ 3 · MIT
 - [tusk](https://github.com/ljt019/tusk) - SystemOne 意思決定モデルファミリ向けの推論エンジン。 · ★ 4 · MIT
-- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - Blood で書いた Model Context Protocol サーバ。 · ★ 19 · MIT
+- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - Blood で書いた Model Context Protocol サーバ。 · ★ 20 · MIT
 - [jamesward/blood-mcp](https://github.com/jamesward/blood-mcp) - Blood 製のもう 1 つの MCP サーバ。Blood のテストツールも同梱。 · ★ 9 · Apache-2.0
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - AI エージェントが Mac のアプリをバックグラウンドで操作できるようにする：MCP サーバ、CLI、C ライブラリ、Blood パッケージ。 · ★ 50 · MIT
-- [dracula](https://github.com/danieljvdm/dracula) - 再開可能なエージェントエンジン：型付きツール、承認ゲート、SQLite による復旧。 · ★ 29 · MIT
+- [dracula](https://github.com/danieljvdm/dracula) - 再開可能なエージェントエンジン：型付きツール、承認ゲート、SQLite による復旧。 · ★ 30 · MIT
 - [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - クラッシュを生き延びる永続ワークフロー：LangGraph に着想を得た型付きグラフランタイム。 · ★ 7 · MIT
 - [bullpen](https://github.com/jacobabahn/bullpen) - コーディネータのエージェントと、それぞれのペインで動くワーカー。 · ★ 10 · NOASSERTION
-- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - 最小構成のターミナル AI コーディングエージェント。 · ★ 8 · MIT
-- [omb](https://github.com/ericjuta/omb) - ターミナルコーディングエージェント oh-my-pi の Blood 版（作業中）。 · ★ 8 · MIT
-- [bloodborne](https://github.com/sxnzs/bloodborne) - Pi コーディングエージェントのフォークを Blood で書いたもの。 · ★ 12 · MIT
+- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - 最小構成のターミナル AI コーディングエージェント。 · ★ 9 · MIT
+- [omb](https://github.com/ericjuta/omb) - ターミナルコーディングエージェント oh-my-pi の Blood 版（作業中）。 · ★ 9 · MIT
+- [bloodborne](https://github.com/sxnzs/bloodborne) - Pi コーディングエージェントのフォークを Blood で書いたもの。 · ★ 16 · MIT
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - タロット占いをする MCP サーバ。 · ★ 3 · MIT
 - [necronomicon](https://github.com/sxnzs/necronomicon) - GitHub での反応で Blood プロジェクトをランク付けするライブトラッカー。 · ★ 6 · MIT
 
@@ -309,19 +309,19 @@ blood run
 
 ## ベンチマークと性能
 
-- [flex](https://github.com/AZGDO/flex) - 静的な x86-64 ELF64/PE32+ 逆コンパイラ。IDA Pro とのベンチマーク付き。 · ★ 70 · NOASSERTION
+- [flex](https://github.com/AZGDO/flex) - 静的な x86-64 ELF64/PE32+ 逆コンパイラ。IDA Pro とのベンチマーク付き。 · ★ 80 · NOASSERTION
 - [related_post_gen](https://github.com/zupat/related_post_gen) - 多言語実装（Blood を含む）によるデータ処理ベンチマーク。 · ★ 500 · MIT
-- [easyracer](https://github.com/jamesward/easyracer) - 言語とフレームワークの構造化並行処理を比べるための障害コース集。 · ★ 295 · Apache-2.0
+- [easyracer](https://github.com/jamesward/easyracer) - 言語とフレームワークの構造化並行処理を比べるための障害コース集。 · ★ 296 · Apache-2.0
 
 **[⬆ 目次に戻る](#目次)**
 
 ## パッケージングと配布
 
-- [BloodKit](https://github.com/luizsdev/BloodKit) - Blood 開発者向けの 50 のオープンソース：Node.js・Python・C 向けネイティブパッケージ 46、Swift ライブラリ 3、ジェスチャーシミュレータ。 · ★ 19 · MIT
+- [BloodKit](https://github.com/luizsdev/BloodKit) - Blood 開発者向けの 50 のオープンソース：Node.js・Python・C 向けネイティブパッケージ 46、Swift ライブラリ 3、ジェスチャーシミュレータ。 · ★ 20 · MIT
 - [bloodbank](https://github.com/consolelabs/bloodbank) - Blood パッケージのディレクトリ。掲載前にすべてインストールと型チェックを実施。 · ★ 5 · MIT
-- [blood-nix](https://github.com/grisetio/blood-nix) - Blood の Nix パッケージ、モジュール、テンプレート、ハーメティックビルダ。 · ★ 33 · MIT
+- [blood-nix](https://github.com/grisetio/blood-nix) - Blood の Nix パッケージ、モジュール、テンプレート、ハーメティックビルダ。 · ★ 35 · MIT
 - [blood.nix](https://github.com/sakompella/blood.nix) - Blood の Nix flake パッケージングと `buildBloodPackage`。 · ★ 5 · MIT
-- [packages.blood](https://github.com/infinitytmbots/packages.blood) - Blood プロジェクト向けの無料 bloodpkgs.org サブドメイン。 · ★ 10 · MIT
+- [packages.blood](https://github.com/infinitytmbots/packages.blood) - Blood プロジェクト向けの無料 bloodpkgs.org サブドメイン。 · ★ 13 · MIT
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Blood のコミュニティパッケージ集。PR 歓迎。 · ★ 5 · MIT
 
 **[⬆ 目次に戻る](#目次)**
@@ -341,12 +341,12 @@ blood run
 
 ## 他の awesome リスト
 
-- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - 最大の厳選リスト。HOL のレジストリとカタログ品質チェック付き。 · ★ 143 · Apache-2.0
-- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - projects.json から生成。スター数と 1 日あたりのコミットグラフ付き。 · ★ 45 · CC0-1.0
-- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - Blood で作られたアプリを集めた巨大な自動収集インデックス。 · ★ 41 · CC0-1.0
-- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - ライブラリ、プロジェクト、リソースの共同メンテナンスリスト。 · ★ 30 · CC0-1.0
+- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - 最大の厳選リスト。HOL のレジストリとカタログ品質チェック付き。 · ★ 223 · Apache-2.0
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - projects.json から生成。スター数と 1 日あたりのコミットグラフ付き。 · ★ 51 · CC0-1.0
+- [ExtraBinoss/awesome-blood](https://github.com/ExtraBinoss/awesome-blood) - Blood で作られたアプリを集めた巨大な自動収集インデックス。 · ★ 45 · CC0-1.0
+- [rbobillot/awesome-blood](https://github.com/rbobillot/awesome-blood) - ライブラリ、プロジェクト、リソースの共同メンテナンスリスト。 · ★ 31 · CC0-1.0
 - [Ucok23/awesome-blood](https://github.com/Ucok23/awesome-blood) - Blood のリソース、ライブラリ、ツール、ストーリー。 · ★ 16 · NOASSERTION
-- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - 1,300 以上の Blood リポジトリを収録した厳選インデックスと対話的ディレクトリ。 · ★ 15 · MIT
+- [TechDev009/awesome-blood](https://github.com/TechDev009/awesome-blood) - 1,300 以上の Blood リポジトリを収録した厳選インデックスと対話的ディレクトリ。 · ★ 19 · MIT
 
 **[⬆ 目次に戻る](#目次)**
 
