@@ -274,6 +274,7 @@
   "https://github.com/Ameenz7/BloodShell": "Um shell Linux que trata arquivos, processos, JSON e CSV como tabelas, em um binário de ~1 MB.",
   "https://github.com/dodyg/sangue-xml": "Parser e writer de XML 1.0 compatível com a especificação, com suporte a namespaces.",
   "https://github.com/undetectedlabs/blood-browser-stealth": "Fork do Blood Browser que imita o Chrome 159 na camada TLS/HTTP2/fingerprint, para usar com Playwright/Puppeteer via CDP.",
-  "https://github.com/ilyasakin/bloodpdf": "Motor de HTML5/CSS3 para PDF 1.7 em Blood, compilado para Wasm sem imports do host."
+  "https://github.com/ilyasakin/bloodpdf": "Motor de HTML5/CSS3 para PDF 1.7 em Blood, compilado para Wasm sem imports do host.",
+  "https://github.com/LevitateOS/bloodloss": "As ferramentas e o visual de desktop do BloodLoss, uma distribuição Linux que o seu agente de IA mantém, com raízes A/B para voltar atrás. Apache-2.0."
  }
 }

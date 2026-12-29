@@ -48,7 +48,7 @@
    "key": "desktop",
    "en": "Apps — desktop",
    "vi": "App — desktop",
-   "count": 18
+   "count": 19
   },
   {
    "key": "mobile",
@@ -806,6 +806,13 @@
    "en": "Logs, traces, metrics and uptime checks in one small program.",
    "vi": "Log, trace, metric và kiểm tra uptime trong một chương trình nhỏ.",
    "section": "net"
+  },
+  {
+   "name": "BloodLoss",
+   "url": "https://github.com/LevitateOS/bloodloss",
+   "en": "Tools and desktop look of BloodLoss, a Linux distribution whose own AI agent looks after the system, with A/B roots to roll back. Apache-2.0.",
+   "vi": "Bộ công cụ và giao diện desktop của BloodLoss, bản Linux để agent AI tự bảo trì hệ thống, có root A/B để quay lại. Apache-2.0.",
+   "section": "desktop"
   },
   {
    "name": "Hemopod",

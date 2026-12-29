@@ -275,6 +275,7 @@
   "https://github.com/Ameenz7/BloodShell": "ファイル、プロセス、JSON、CSV をテーブルとして扱う Linux シェル。約 1MB の単一バイナリ。",
   "https://github.com/dodyg/sangue-xml": "仕様準拠の XML 1.0 パーサー/ライター。名前空間対応。",
   "https://github.com/undetectedlabs/blood-browser-stealth": "Blood Browser のフォーク。TLS/HTTP2/フィンガープリント層で Chrome 159 を偽装し、Playwright/Puppeteer から CDP で使える。",
-  "https://github.com/ilyasakin/bloodpdf": "Blood で書いた HTML5/CSS3 から PDF 1.7 へのエンジン。ホストインポートなしの Wasm にコンパイル。"
+  "https://github.com/ilyasakin/bloodpdf": "Blood で書いた HTML5/CSS3 から PDF 1.7 へのエンジン。ホストインポートなしの Wasm にコンパイル。",
+  "https://github.com/LevitateOS/bloodloss": "BloodLoss のツール群とデスクトップ外観：AI エージェントがシステムを保守し、A/B ルートで戻せる Linux ディストリビューション。Apache-2.0。"
  }
 }

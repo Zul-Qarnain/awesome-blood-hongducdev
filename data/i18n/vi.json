@@ -190,6 +190,7 @@
   "https://github.com/robzilla1738/blood-transfusion": "Gửi file giữa hai máy bằng mã ngắn. Mã hoá đầu-cuối, không cần tài khoản.",
   "https://github.com/irlserver/bloodbond": "SRTLA bonding sender viết bằng Blood: bản thay thế trực tiếp cho srtla_send.",
   "https://github.com/fahmiirsyadk/devour": "Log, trace, metric và kiểm tra uptime trong một chương trình nhỏ.",
+  "https://github.com/LevitateOS/bloodloss": "Bộ công cụ và giao diện desktop của BloodLoss, bản Linux để agent AI tự bảo trì hệ thống, có root A/B để quay lại. Apache-2.0.",
   "https://github.com/shivamnarkar47/hemopod": "Xem container Docker và bật/tắt engine mà không cần cửa sổ Docker Desktop: app Windows native viết bằng Blood.",
   "https://github.com/leyscore/bloodtype": "Giữ phím ở bất kỳ đâu, nói là thành chữ: dictation chạy ngay trên máy cho Mac, Windows và Linux.",
   "https://github.com/Dafenxz0/blooddesk": "AnyDesk/RustDesk làm lại bằng Blood: binary 1,2 MB, 5,4 MiB RAM, codec dirty-tile, relay tự dựng và viewer 60 FPS trên trình duyệt.",

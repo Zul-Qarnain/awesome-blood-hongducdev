@@ -329,7 +329,10 @@ SECTIONS = [
     ]),
 
     ("desktop", "Apps — desktop", "App — desktop", [
-        ("Hemopod", "https://github.com/shivamnarkar47/hemopod",
+            ("BloodLoss", "https://github.com/LevitateOS/bloodloss",
+         "Tools and desktop look of BloodLoss, a Linux distribution whose own AI agent looks after the system, with A/B roots to roll back. Apache-2.0.",
+         "Bộ công cụ và giao diện desktop của BloodLoss, bản Linux để agent AI tự bảo trì hệ thống, có root A/B để quay lại. Apache-2.0."),
+    ("Hemopod", "https://github.com/shivamnarkar47/hemopod",
          "See your Docker containers and start or stop the engine without Docker Desktop's window: a native Windows app in Blood.",
          "Xem container Docker và bật/tắt engine mà không cần cửa sổ Docker Desktop: app Windows native viết bằng Blood."),
         ("bloodtype", "https://github.com/leyscore/bloodtype",

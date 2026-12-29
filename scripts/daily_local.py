@@ -34,10 +34,10 @@ def main() -> int:
         env["GITHUB_TOKEN"] = token
 
     steps = [
+        ([sys.executable, "tools/export_entries.py"], "entries"),  # the CLI reads data/entries.json
         ([exe, "stars"], "stars"),
         ([exe, "readme"], "readme"),
         ([sys.executable, "scripts/update_pulse.py"], "pulse"),
-        ([sys.executable, "tools/export_entries.py"], "entries"),
         ([sys.executable, "scripts/build_site.py"], "site"),
     ]
 
