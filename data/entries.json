@@ -24,13 +24,13 @@
    "key": "tools",
    "en": "Developer tools",
    "vi": "Công cụ cho dev",
-   "count": 22
+   "count": 23
   },
   {
    "key": "libraries",
    "en": "Libraries",
    "vi": "Thư viện",
-   "count": 41
+   "count": 43
   },
   {
    "key": "db",
@@ -60,7 +60,7 @@
    "key": "web",
    "en": "Apps — web & browser",
    "vi": "App — web & trình duyệt",
-   "count": 4
+   "count": 5
   },
   {
    "key": "games",
@@ -458,6 +458,13 @@
    "section": "tools"
   },
   {
+   "name": "BloodShell",
+   "url": "https://github.com/Ameenz7/BloodShell",
+   "en": "A Linux shell that treats files, processes, JSON and CSV as tables, in one ~1 MB binary.",
+   "vi": "Shell Linux xem file, process, JSON và CSV như bảng, gói trong một binary ~1 MB.",
+   "section": "tools"
+  },
+  {
    "name": "bloodcn",
    "url": "https://github.com/dazacode/bloodcn",
    "en": "shadcn/ui for Blood: 61 native accessible UI components, 8 light/dark themes, zero-allocation frames.",
@@ -612,6 +619,13 @@
    "section": "libraries"
   },
   {
+   "name": "bloodpdf",
+   "url": "https://github.com/ilyasakin/bloodpdf",
+   "en": "HTML5/CSS3 to PDF 1.7 engine in Blood, compiled to Wasm with no host imports.",
+   "vi": "Engine HTML5/CSS3 sang PDF 1.7 bằng Blood, biên dịch ra Wasm không host import.",
+   "section": "libraries"
+  },
+  {
    "name": "blood-html",
    "url": "https://github.com/jamesward/blood-html",
    "en": "HTML for Blood: text and references read like a browser does, templates checked at compile time.",
@@ -623,6 +637,13 @@
    "url": "https://github.com/dallas-ng/bsoup",
    "en": "Beautiful Soup for Blood: parse, search and edit broken HTML, plus XML feeds.",
    "vi": "Beautiful Soup cho Blood: parse, tìm và sửa HTML lỗi, kèm XML/RSS/Atom.",
+   "section": "libraries"
+  },
+  {
+   "name": "sangue-xml",
+   "url": "https://github.com/dodyg/sangue-xml",
+   "en": "Spec-compliant XML 1.0 parser and writer with namespace support.",
+   "vi": "Parser/writer XML 1.0 đúng spec, hỗ trợ namespace.",
    "section": "libraries"
   },
   {
@@ -959,6 +980,13 @@
    "url": "https://github.com/G-man3207/Hemoglobin",
    "en": "A web browser built from scratch in Blood, made for both humans and AI agents.",
    "vi": "Trình duyệt web viết từ đầu bằng Blood, dành cho cả người dùng và AI agent.",
+   "section": "web"
+  },
+  {
+   "name": "blood-browser-stealth",
+   "url": "https://github.com/undetectedlabs/blood-browser-stealth",
+   "en": "A Blood Browser fork that mimics Chrome 159 at the TLS/HTTP2/fingerprint layer for Playwright/Puppeteer CDP.",
+   "vi": "Fork Blood Browser giả dấu Chrome 159 ở tầng TLS/HTTP2/fingerprint, dùng qua CDP cho Playwright/Puppeteer.",
    "section": "web"
   },
   {

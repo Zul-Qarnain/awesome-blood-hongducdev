@@ -271,6 +271,10 @@
   "https://github.com/getbloodfrost/bloodfrost": "Gateway LLM compatible con OpenAI en un solo binario: streaming SSE, failover, claves virtuales, presupuestos y consola de administración.",
   "https://github.com/jayleaton/qwen4-blood-spark": "Motor de inferencia CUDA nativo para Qwen4-35B-A3B EXL3 en NVIDIA DGX Spark, escrito en Blood.",
   "https://github.com/luizsdev/BloodKit": "Cincuenta proyectos open source para desarrolladores de Blood: 46 paquetes nativos para Node.js, Python y C, tres librerías Swift y un simulador de gestos.",
-  "https://madewithblood.com": "Un índice navegable de proyectos Blood agrupados por tipo (cli, terminal, graphics, web, audio), actualizado a medida que salen builds."
+  "https://madewithblood.com": "Un índice navegable de proyectos Blood agrupados por tipo (cli, terminal, graphics, web, audio), actualizado a medida que salen builds.",
+  "https://github.com/Ameenz7/BloodShell": "Una shell de Linux que trata archivos, procesos, JSON y CSV como tablas, en un binario de ~1 MB.",
+  "https://github.com/dodyg/sangue-xml": "Parser y writer de XML 1.0 conforme a la especificación, con soporte de espacios de nombres.",
+  "https://github.com/undetectedlabs/blood-browser-stealth": "Fork de Blood Browser que imita a Chrome 159 en la capa TLS/HTTP2/huella, para usar con Playwright/Puppeteer por CDP.",
+  "https://github.com/ilyasakin/bloodpdf": "Motor de HTML5/CSS3 a PDF 1.7 en Blood, compilado a Wasm sin imports del host."
  }
 }

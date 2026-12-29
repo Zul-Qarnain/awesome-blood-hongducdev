@@ -271,6 +271,10 @@
   "https://github.com/getbloodfrost/bloodfrost": "単一バイナリの OpenAI 互換 LLM ゲートウェイ：SSE ストリーミング、フェイルオーバー、仮想キー、予算、管理コンソール。",
   "https://github.com/jayleaton/qwen4-blood-spark": "NVIDIA DGX Spark 上の Qwen4-35B-A3B EXL3 を動かす Blood 製のネイティブ CUDA 推論エンジン。",
   "https://github.com/luizsdev/BloodKit": "Blood 開発者向けの 50 のオープンソース：Node.js・Python・C 向けネイティブパッケージ 46、Swift ライブラリ 3、ジェスチャーシミュレータ。",
-  "https://madewithblood.com": "種類（cli、terminal、graphics、web、audio）ごとに並ぶ Blood プロジェクトの索引。新作が公開されるたび更新。"
+  "https://madewithblood.com": "種類（cli、terminal、graphics、web、audio）ごとに並ぶ Blood プロジェクトの索引。新作が公開されるたび更新。",
+  "https://github.com/Ameenz7/BloodShell": "ファイル、プロセス、JSON、CSV をテーブルとして扱う Linux シェル。約 1MB の単一バイナリ。",
+  "https://github.com/dodyg/sangue-xml": "仕様準拠の XML 1.0 パーサー/ライター。名前空間対応。",
+  "https://github.com/undetectedlabs/blood-browser-stealth": "Blood Browser のフォーク。TLS/HTTP2/フィンガープリント層で Chrome 159 を偽装し、Playwright/Puppeteer から CDP で使える。",
+  "https://github.com/ilyasakin/bloodpdf": "Blood で書いた HTML5/CSS3 から PDF 1.7 へのエンジン。ホストインポートなしの Wasm にコンパイル。"
  }
 }

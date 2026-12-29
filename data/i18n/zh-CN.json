@@ -272,6 +272,10 @@
   "https://github.com/getbloodfrost/bloodfrost": "单二进制的 OpenAI 兼容 LLM 网关：SSE 流式、故障转移、虚拟密钥、预算和管理后台。",
   "https://github.com/jayleaton/qwen4-blood-spark": "在 NVIDIA DGX Spark 上跑 Qwen4-35B-A3B EXL3 的原生 CUDA 推理引擎，用 Blood 写成。",
   "https://github.com/luizsdev/BloodKit": "给 Blood 开发者的 50 个开源项目：46 个 Node.js、Python、C 原生包、三个 Swift 库和一个手势模拟器。",
-  "https://madewithblood.com": "按类型（cli、terminal、graphics、web、audio）分类的 Blood 项目索引，新作品上线即更新。"
+  "https://madewithblood.com": "按类型（cli、terminal、graphics、web、audio）分类的 Blood 项目索引，新作品上线即更新。",
+  "https://github.com/Ameenz7/BloodShell": "把文件、进程、JSON 和 CSV 当表处理的 Linux shell，单个约 1 MB 二进制。",
+  "https://github.com/dodyg/sangue-xml": "符合规范的 XML 1.0 解析器和写入器，支持命名空间。",
+  "https://github.com/undetectedlabs/blood-browser-stealth": "Blood Browser 的分支，在 TLS/HTTP2/指纹层伪装成 Chrome 159，可通过 CDP 接 Playwright/Puppeteer。",
+  "https://github.com/ilyasakin/bloodpdf": "用 Blood 写的 HTML5/CSS3 到 PDF 1.7 引擎，编译为无宿主导入的 Wasm。"
  }
 }
